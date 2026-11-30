@@ -1,0 +1,2635 @@
+---
+url: /install.md
+---
+# `x install`
+
+配環境總是一件麻煩事。同一個工具，Mac 上用 brew，Ubuntu 上用 apt，CentOS 上用 yum，還有些軟件只能靠 `curl | sh` 安裝——命令各不相同，還容易忘。
+
+`x install` 把這些繁瑣都藏在了簡單的別名後面。不管底層用的是什麼包管理器，你記住一個統一的格式就行：
+
+```bash
+x install <軟件名>
+```
+
+## 支持的軟件列表
+
+### AI & LLM
+
+- [9router](/9router): 本地 AI 路由網關，聚合 40+ Provider、100+ 模型，自動 fallback、RTK 壓縮省 20-40% token，統一接入 Claude Code / Codex / Cursor 等編程工具。
+- [AionUi](/aionui): 面向 OpenClaw、Hermes Agent、Claude Code、Codex、OpenCode、Gemini CLI 等 20+ CLI 的免費本地開源 7x24 協同應用，支持自定義助手
+- [Anthropic-Cybersecurity-Skills](/anthropic-cybersecurity-skills): 社區開源的 AI Agent 網絡安全技能庫，817 項結構化技能映射 MITRE ATT&CK、NIST CSF 2.0、ATLAS、D3FEND、AI RMF 與 F3 六大框架，兼容 Claude Code、Codex、Cursor 等 26+ 平台
+- [AstrBot](/astrbot): 對接多種 IM 平台、LLM、插件與 AI 能力的 Agent 助手開發框架，可作為 OpenClaw 替代方案
+- [BentoML](/bentoml): 構建 AI 應用與模型的最簡方式，支持模型推理 API、任務隊列、LLM 應用與多模型流水線
+- [CLIProxyAPI](/cliproxyapi): 將 Gemini CLI、Antigravity、ChatGPT Codex、Claude Code、Grok Build 封裝為 OpenAI/Gemini/Claude/Codex 兼容的 API 服務
+- [Chat2DB](/chat2db): AI 驅動的資料庫工具與 SQL 客户端，支持 MySQL、Oracle、PostgreSQL、DB2、SQL Server、SQLite、H2、ClickHouse 等
+- [CliRelay](/clirelay): 將 Gemini CLI、Antigravity、ChatGPT Codex、Claude Code、Qwen Code、iFlow 封裝為 OpenAI/Gemini/Claude/Codex 兼容的 API 服務
+- [ClickUi](/clickui): 在本地使用 AI 的最佳方式，支持本地或付費 API 模型，ctrl+k 切換聊天界面
+- [CodeGPT](/codegpt): Go 編寫的 CLI，藉助 ChatGPT（gpt-4.1、gpt-4o）生成 git 提交信息或代碼評審摘要，並自動安裝 prepare-commit-msg 鈎子
+- [ComfyUI](/comfyui): 功能最強、模組化的擴散模型 GUI/API/後端，採用圖/節點式界面
+- [ECC](/ecc): Agent 框架的性能優化系統，為 Claude Code、Codex、OpenCode、Cursor 等提供技能、直覺、記憶、安全與研究優先開發
+- [Flowise](/flowise): 可視化構建 AI Agent
+- [Fooocus](/fooocus): 專注於提示詞與圖像生成
+- [GhidraMCP](/ghidramcp): Ghidra 的 MCP Server
+- [IRIS-Mini](/iris-mini): 面向 Agent 的 CLI 助手，從終端直接搭建代碼骨架、操作本地文件系統並自動化開發工作流，純執行零摩擦
+- [KiroGate](/kirogate): OpenAI 與 Anthropic 兼容的 Kiro IDE API 代理網關，支持 Claude Code CLI
+- [KoboldAI-Client](/koboldai-client): KoboldAI 客户端，GGUF 支持請使用 KoboldCPP
+- [LLM2CLIP](/llm2clip): 顯著提升 CLIP 模型效果（在已有 SOTA 基礎上）
+- [Langchain-Chatchat](/langchain-chatchat): 基於 Langchain 與 ChatGLM、Qwen、Llama 等語言模型的本地知識 RAG 與 Agent 應用（原 Langchain-ChatGLM）
+- [LightRAG](/lightrag): EMNLP2025 論文：簡單快速的檢索增強生成方案
+- [LlamaFactory](/llamafactory): 100+ LLM 與 VLM 的統一高效微調框架（ACL 2024）
+- [MetaGPT](/metagpt): 多 Agent 框架，打造首家 AI 軟件公司，邁向自然語言編程
+- [MoneyPrinterTurbo](/moneyprinterturbo): 藉助 AI 大模型一鍵生成高清短視頻
+- [NextChat](/nextchat): 輕量快速的 AI 助手，支持 Web/iOS/macOS/Android/Linux/Windows
+- [OfficeCLI](/officecli): 專為 AI Agent 打造的 Office 套件，可讀寫自動化 Word、Excel、PowerPoint 文件，免費開源單二進制，無需安裝 Office
+- [Open-ClaudeCode](/open-claudecode): Claude Code 相關倉庫
+- [OpenAI-CLIP](/openai-clip): 用 PyTorch 簡潔實現 OpenAI CLIP 模型
+- [OpenHands](/openhands): OpenHands：AI 驅動的開發平台
+- [PDFMathTranslate](/pdfmathtranslate): 保留排版的 PDF 科學論文雙語翻譯（EMNLP 2025 Demo），支持 Google/DeepL/Ollama/OpenAI 等，提供 CLI/GUI/MCP/Docker/Zotero
+- [Windows-MCP](/windows-mcp): 面向 Windows 計算機使用的 MCP Server
+- [abtop](/abtop): abtop 是一個類似 top 的 CLI 工具，用於實時監控多個 AI 編程助手（Claude Code、Codex CLI 等）的 Token 用量、上下文窗口和速率限制。
+- [adk-go](/adk-go): Agent Development Kit（ADK）是一款靈活且模組化的框架，用於開發和部署人工智能代理（AI agents）。
+- [agent-reach](/agent-reach): 給 AI Agent 裝上互聯網之眼，一鍵安裝並打通多個平台的內容閲讀與搜索能力
+- [agents-cli](/agents-cli): 將任意編碼助手變為在 Google Cloud 上創建、評估與部署 AI Agent 專家的 CLI 與技能集
+- [agentsview](/agentsview): 瀏覽、搜索並追蹤各類 AI 編程 Agent 的會話與成本，所有數據保存在本地
+- [ai-renamer](/ai-renamer): 基於 Node.js 的 CLI，使用 Ollama 與 LM Studio 模型（Llava、Gemma、Llama 等）按內容智能重命名文件
+- [ai-shell](/ai-shell): 將自然語言轉換為 shell 命令的 CLI
+- [ai.cli](/ai.cli): 支持多供應商、工具調用、流式輸出與視覺輸入的 AI 驅動 CLI 聊天機器人，基於 C++20
+- [aichat](/aichat): 全功能 LLM CLI 工具，集成 Shell 助手、Chat-REPL、RAG、AI 工具與 Agent，可接入 OpenAI、Claude、Gemini、Ollama、Groq 等
+- [aicommit2](/aicommit2): 響應式 CLI，使用 Ollama、ChatGPT、Gemini、Claude、Mistral 等 AI 為 Git 與 Jujutsu 生成提交信息
+- [aicommits](/aicommits): 用 AI 為你生成 git 提交信息的 CLI
+- [aider](/aider): aider 是一個終端中的 AI 配對編程工具。
+- [ainovel-cli](/ainovel-cli): 多 Agent 實現的全自動 AI 小説生成工具
+- [aiwitch](/aiwitch): AI CLI（Codex、Claude Code）多賬號管理器
+- [anthropic-cli](/anthropic-cli): Claude API 的 CLI
+- [anything-llm](/anything-llm): 本地優先的強大 Agent 體驗，讓你擁有自己的智能而非租用
+- [apm](/apm): APM（Agent Package Manager）是面向 AI 編碼代理的社區驅動依賴管理器，通過一份 apm.yml 清單即可在 Copilot、Claude Code、Cursor、OpenCode、Codex、Gemini、Windsurf、Kiro 等客户端之間聲明、同步並治理指令、技能、插件與 MCP 服務器。
+- [architecture-diagram-generator](/architecture-diagram-generator): Cocoon-AI 開源的 Claude Skill，向 Claude 描述系統即可生成專業深色主題架構圖（自包含 HTML 文件），內置 Copy/PNG/PDF 導出，零設計基礎也能迭代。
+- [bark](/bark): 通過簡單 HTTP API 將任意自定義推送發送至 iPhone 的 iOS 通知 App，支持分組、自定義圖標/聲音、時效性提醒、加密與自託管服務器。
+- [beads](/beads): 為您的編碼代理提供內存升級
+- [brabble](/brabble): Star Trek 式的對話 Agent，可在觸發命令後運行鈎子，完全本地運行
+- [browser-use-py](/browser-use-py): 讓 AI 代理可以訪問網站。輕鬆實現在線任務自動化
+- [byterover-cli](/byterover-cli): ByteRover CLI（brv），面向自主編碼 Agent 的便攜記憶層（原 Cipher）
+- [camsnap](/camsnap): 針對 RTSP/ONVIF 攝像頭抓取快照、短視頻並執行運動檢測的 CLI
+- [canvas-cli](/canvas-cli): 純 Rust 實現的類 Canvas API 繪圖庫，讓無法直接生成圖像的 AI 模型也能產出圖片
+- [career-ops](/career-ops): 基於 Claude Code 的 AI 求職系統，含 14 種技能模式、Go 儀表盤、PDF 生成與批量處理
+- [catai](/catai): Llama 模型的聊天 UI 和本地 API
+- [caveman](/caveman): Claude Code 技能，用穴居人風格説話可減少 65% 的 token 用量
+- [cc-connect](/cc-connect): 本地 AI 編碼代理（Claude Code / Cursor / Gemini CLI / Codex / Kimi CLI / OpenCode 等 10+ 種）到即時通訊平台（飛書、釘釘、Slack、Telegram、Discord、企微、個人微信、QQ、LINE 等 13 種）的橋接服務，可通過聊天遠程驅動本地代理執行代碼審查、調試與自動化任務，大多數平台無需公網 IP
+- [cc-switch-cli](/cc-switch-cli): 面向 Claude Code、Codex、Gemini CLI 的跨平台 All-in-One CLI 助手工具
+- [cc-switch](/cc-switch): CC-Switch 是一款跨平台桌面應用，用於統一管理和一鍵切換多個 AI CLI 編程助手（Claude Code、Codex、Gemini CLI 等）的 API 配置、MCP 服務器和 Skills。
+- [ccmanager](/ccmanager): 面向 Claude Code、Gemini CLI、Codex CLI、Cursor Agent、Copilot CLI、Cline CLI、OpenCode、Kimi CLI 的編碼 Agent 會話管理器
+- [ccstatusline](/ccstatusline): 高度可自定義的 Claude Code CLI 狀態行格式化器，支持主題、Powerline 分隔符與漸變色，可展示模型、Git 分支、Token 用量、緩存命中率等指標
+- [ccxt](/ccxt): 一個統一 100+ 加密貨幣交易所公開與私有 API 的跨語言庫，覆蓋 JavaScript、Python、PHP、C#、Go、Java。
+- [chatblade](/chatblade): Chatblade 是一個多功能的命令列界面 (CLI) 工具，用於與 OpenAI 的 ChatGPT 交互。
+- [chatbox](/chatbox): 強大的 AI 客户端
+- [chatgpt](/chatgpt): 適用於 ChatGPT 的命令列界面
+- [chroma](/chroma): 面向 AI 的搜索基礎設施
+- [clanker](/clanker): 通過終端自然語言命令查詢、創建與管理 AWS、Kubernetes 等雲基礎設施
+- [claude-code-router](/claude-code-router): 一個為 Claude Code 提供多模型支持的路由器，可將請求分配到不同的模型後端，實現靈活切換、自動路由與多模型協作
+- [claude-code](/claude-code): Claude Code 是一種代理編碼工具，它存在於您的終端中，可以理解您的代碼庫，並通過執行常規任務、解釋複雜代碼和處理 git 工作流程來幫助您更快地編寫代碼 - 所有這些都通過自然語言命令完成。
+- [claude-conversation-extractor](/claude-conversation-extractor): 從 Claude Code 內部存儲中提取乾淨的對話記錄
+- [claude-gym](/claude-gym): 監視本地日誌，在長時間運行任務中提醒 Claude Code 用户做桌邊鍛鍊
+- [claude-hud](/claude-hud): 實時展示 Claude Code 狀態的插件：上下文用量、活動工具、運行中 Agent 與待辦進度
+- [claude-mem](/claude-mem): 為每個 Agent 提供跨會話持久上下文，記錄會話行為並用 AI 壓縮後注入後續會話
+- [claude-scholar](/claude-scholar): 面向學術研究與軟件開發的半自動化研究助手，支持 Claude Code、Codex CLI、Kimi Code CLI、OpenCode，覆蓋創意、編碼、實驗、寫作與發表
+- [claude-squad](/claude-squad): 管理多個 AI 終端 Agent，如 Claude Code、Codex、OpenCode、Amp
+- [claude-tap](/claude-tap): 攔截並檢查 Claude Code、Codex CLI、Gemini CLI、Cursor CLI、OpenCode、Kimi、Hermes 等編碼 Agent 的 API 流量
+- [claude-usage](/claude-usage): 掃描本地日誌並在瀏覽器或 VS Code 中展示儀表盤，可視化 Claude token 用量並估算成本
+- [claude_code_src](/claude_code_src): 2026.3.31 Claude Code 意外將含源碼文件上傳至 npm（版本 2.1.88），其中 cli.js.map 達 57MB，源碼位於 sourcesContent 字段，解壓還原後約 70 萬行
+- [claudecodeui](/claudecodeui): 通過 CloudCLI（即 Claude Code UI）在移動端和網頁端使用 Claude Code、OpenCode、Cursor CLI 與 Codex 的開源 WebUI
+- [claudex](/claudex): 通過本地 Anthropic 兼容代理將 Claude Code 橋接到 ChatGPT Codex
+- [claurst](/claurst): 面向交付型開發者的智能體編碼工具
+- [cli-anything](/cli-anything): 港大數據科學實驗室開源的 agent-native 工具,通過 7 階段自動流水線為任意軟件(GIMP、Blender、LibreOffice、Draw.io 等)生成結構化 CLI,讓 AI agent 無需脆弱的 GUI 自動化或受限的 API 即可驅動真實專業軟件。
+- [cli-pulse](/cli-pulse): 實時追蹤 50+ AI CLI 工具的用量、成本與配額，並支持手機遠程控制 Mac 上的 AI 編碼會話
+- [cli](/cli): Bito CLI，為 Bito AI 聊天功能提供命令列界面
+- [clickclickclick](/clickclickclick): 藉助任意 LLM（本地或遠程）實現 Android 與電腦的自主操控
+- [cline](/cline): 以 SDK、IDE 擴展或 CLI 助手形式提供的自主編碼智能體
+- [clipsketch-ai](/clipsketch-ai): 將視頻瞬間轉化為手繪故事的工具
+- [cloudflare-agents](/cloudflare-agents): Cloudflare 官方的有狀態 AI Agent SDK——基於 Durable Objects,支持持久狀態、可調用 RPC、調度、WebSocket、MCP、工作流、語音、郵件與 React Hooks,空閒時休眠、按需喚醒。
+- [clypra](/clypra): Tauri + React + TypeScript 構建的開源桌面視頻編輯器，提供多軌時間線、幀精確剪輯、專業音頻波形、FFmpeg 後端導出與跨平台原生性能。
+- [code2prompt](/code2prompt): 將代碼庫轉換為單一 LLM 提示詞的 Rust CLI，支持源碼樹、Handlebars 模板、token 計數、Git 集成，並提供 Python SDK 與 MCP Server
+- [codegraph](/codegraph): 將代碼庫索引為本地知識圖譜，用高效的圖查詢替代文件遍歷，讓 AI 編碼智能體更快更省
+- [codewhale](/codewhale): 開源、社區驅動的智能體框架
+- [codex](/codex): OpenAI Codex CLI - 在您的終端中運行的輕量級編碼代理
+- [conductor](/conductor): 基於 GitHub Copilot SDK 與 Anthropic Agents SDK 定義並運行多智能體工作流的 CLI 工具
+- [confucius4-tts](/confucius4-tts): 網易有道開源的基於 LLM 的多語言零樣本語音克隆 TTS 引擎，支持 14 種語言的無口音跨語言遷移與情感保持，無需參考文本即可克隆音色。
+- [context-mode](/context-mode): AI agent 上下文沙箱與持續會話引擎：攔截大輸出工具結果、提供 11 個 MCP 工具把原始數據留在 sandbox 外，並通過 SQLite + FTS5 索引追蹤會話事件實現壓縮後無損恢復。
+- [continue](/continue): 開源編碼智能體
+- [copilot](/copilot): GitHub Copilot CLI 將 Copilot 編碼代理的功能直接帶到您的終端
+- [crawl4ai](/crawl4ai): 開源的 LLM 友好型 Web 爬蟲與抓取器，把網頁內容轉成乾淨的、可直接餵給大模型的 Markdown，服務於 RAG、智能體與數據管道。
+- [cross-platform-llm-client](/cross-platform-llm-client): 統一跨平台 AI 客户端，支持在標準雲 API 與設備端離線運行自定義、無審查語言模型間無縫切換
+- [crush](/crush): 由 Charm 團隊提供的終端的 AI 編碼代理
+- [ctx](/ctx): 開源的本地編碼代理歷史檢索 CLI，基於 Rust 與本地 SQLite 索引，自動發現並導入 Claude Code、Codex、Cursor、Pi 等四十餘種代理的本地會話，供當前與未來的代理以 50 倍更少的 token 複用歷史決策、命令與失敗記錄
+- [cursor](/cursor): 深度集成了 AI 輔助編程功能的現代化代碼編輯器
+- [deadend-cli](/deadend-cli): 智能體化滲透測試工具，完全自託管，支持 LiteLLM 上的各類模型
+- [deepseek-harness](/deepseek-harness): DeepSeek 官方開源的 Agent Harness（dsh），採用"一切皆插件"的架構並由 Cordis 驅動，統一管理 profile 啓動、插件加載與 Web UI，可通過 npx 一鍵拉起本地 Web 界面
+- [deepseek-reasonix](/deepseek-reasonix): 為 DeepSeek 前綴緩存專門優化、最小化 API 成本的終端低成本 AI 編碼智能體
+- [design-extract](/design-extract): 從在線網站提取完整設計語言，生成多平台代碼與設計令牌，並審計系統一致性
+- [determined](/determined): 開源機器學習平台，簡化分佈式訓練、超參調優、實驗追蹤與資源管理，支持 PyTorch 和 TensorFlow
+- [dexter](/dexter): 自主深度金融研究代理（Claude Code 的金融研究特化版），基於 TypeScript + Bun 與實時市場數據，將複雜金融問題拆解為多步研究計劃，自主選擇工具、自檢並迭代，最終輸出帶數據支撐的研究結論
+- [dify](/dify): 面向智能體工作流開發的生產級平台
+- [easy-llm-cli](/easy-llm-cli): 兼容多種 LLM 模型的開源 AI 智能體
+- [eightctl](/eightctl): Eight Sleep 數據獲取與設備控制的 CLI
+- [elia](/elia): elia 是一個與大型語言模型（LLM）交互的應用程序，完全在終端中運行，旨在以鍵盤為中心，既高效又有趣。
+- [evo](/evo): 通過並行 LLM 子代理自動跑實驗、發現可優化指標、迭代改進代碼庫的"自主研究"編排器；植根於 Karpathy autoresearch，擴展為樹搜索+共享狀態+gate+遠程沙箱。
+- [excel-mcp-server](/excel-mcp-server): 用於操作 Excel 文件的 MCP 服務器
+- [fara](/fara): 微軟首個 7B 參數的視覺感知型計算機使用智能體（CUA），通過鼠標鍵盤操控網頁完成多步任務
+- [firecrawl-mcp-server](/firecrawl-mcp-server): Firecrawl 官方 MCP 服務器，為 Cursor、Claude 等 LLM 客户端提供強大的網頁抓取與搜索能力
+- [firecrawl](/firecrawl): 用於搜索、抓取、交互 Web 的 API 與 SDK，輸出乾淨的 Markdown 或結構化數據，供 AI Agent 直接使用
+- [fireworks-tech-graph](/fireworks-tech-graph): yizhiyanhua-ai 開源的 Claude Code Skill——用自然語言（中/英）描述系統即可生成 8 種風格、14 種 UML / AI Agent 架構圖的 SVG + 1920px PNG，專為 AI/RAG/Mem0/Multi-Agent 等場景內置領域知識，無需寫 DSL、無需拖拽。
+- [flowtrace](/flowtrace): 把 AI Agent 的工作流跑成可審計、可檢查、可重用的步驟序列，每步輸出落到 git 倉庫裏供驗證與回放
+- [fox](/fox): 高速本地 LLM 推理服務引擎，作為 Ollama 的直接替代品，通過前綴緩存與連續批處理獲得更低的 TTFT 與更高吞吐
+- [gastown](/gastown): 多代理工作空​​間管理器
+- [gemini-cli](/gemini-cli): Google 官方推出的 Gemini 命令列工具。它是一款面向開發者的 AI 助手，能夠連接本地工具、理解代碼內容、加速工作流程，提升終端操作效率。
+- [gemini-mcp-tool](/gemini-mcp-tool): 讓 AI 助手對接 Google Gemini CLI 的 MCP 服務器，藉助超大 token 窗口分析大文件與理解代碼庫
+- [gemini-web2api](/gemini-web2api): 將 Google Gemini 網頁端轉換為免費、自託管、兼容 OpenAI 的 API
+- [get-shit-done](/get-shit-done): 編排 AI 智能體完成從規劃研究到代碼執行驗證的規格驅動軟件開發
+- [gifgrep](/gifgrep): 用 grep 的方式搜索 GIF
+- [github-mcp-server](/github-mcp-server): GitHub 官方 MCP 服務器
+- [gpt-cli](/gpt-cli): ChatGPT、Claude 和 Bard 的命令列界面
+- [gpt-engineer](/gpt-engineer): gpt-engineer 是一個通過自然語言與 AI 交互來自動生成 web 應用程序的商業項目
+- [gpt_academic](/gpt_academic): 為 GPT/GLM 等 LLM 提供實用交互接口，優化論文閲讀、潤色與寫作，模組化設計並支持多模型並行問詢
+- [gptcommit](/gptcommit): 用 LLM 撰寫提交信息的 git prepare-commit-msg 鈎子
+- [gptme](/gptme): 終端中的智能體，配備本地工具：寫代碼、用終端、瀏覽網頁，可構建持久自主智能體
+- [gptscript](/gptscript): GPTScript 是一種新的腳本語言，可自動與大型語言模型 (LLM)（即 OpenAI）進行交互
+- [gptui](/gptui): GPTUI 是一個在終端中運行的 GPT 對話 TUI 工具
+- [graphrag](/graphrag): 基於圖的模組化檢索增強生成（RAG）系統
+- [grok-cli](/grok-cli): 面向 Grok API 的開源編碼智能體
+- [gtt](/gtt): Google Translate TUI（最初版本）目前支持 Apertium、Bing、ChatGPT、DeepL、DeepLX、Google、LibreTranslate 和 Reverso 等翻譯服務。
+- [guardian-cli](/guardian-cli): 基於 Google Gemini 與 LangChain 的生產級 AI 滲透測試自動化 CLI
+- [handler](/handler): 終端中的 A2A 協議客户端
+- [harbor](/harbor): 用於運行代理評估以及創建和使用 RL 環境的框架（依賴 git 和 Docker）
+- [headroom-desktop](/headroom-desktop): 讓你的 Claude Code 與 Codex 用量翻倍
+- [headroom](/headroom): 在工具輸出、日誌、文件與 RAG 片段送達 LLM 前進行壓縮，節省 60-95% token
+- [hermes-agent](/hermes-agent): Nous Research 開發的自學習型 AI 智能體， 是唯一一款內置學習循環的智能體
+- [hermes-control-interface](/hermes-control-interface): Hermes AI 智能體棧的自託管 Web 儀表板，統一管理聊天、終端、文件、token 分析、MCP 服務器與多智能體協作
+- [hermes-web-ui](/hermes-web-ui): 部署自託管 Web 儀表板管理 Hermes Agent 聊天會話、配置渠道、監控用量與調度任務
+- [hermes-webui](/hermes-webui): 提供自託管 Web 界面與持久自我進化的 Hermes AI 智能體交互，支持持續學習與任務自動化
+- [hermes-workspace](/hermes-workspace): 用統一工作區管理 AI 智能體的聊天、文件、記憶、技能與終端
+- [hindsight](/hindsight): 開源的智能體記憶系統，用「世界 / 經驗 / 心智模型」三層擬生結構組織長期記憶，retain/recall/reflect 三步法讓 AI Agent 真正學會而不僅是檢索歷史。
+- [horizon](/horizon): 自託管的 AI 新聞雷達：從 Hacker News / Reddit / RSS / Telegram / GitHub 等多源聚合、抓取、評分、去重、生成每日簡報（中英雙語），並支持 Pages 發佈、郵件訂閲、Feishu/Slack/Webhook 推送與 MCP 集成。
+- [how2](/how2): 使用外部 AI 服務器來查找最佳的 unix 命令列建議
+- [huggingface](/huggingface): Huggingface Hub 的官方 Python 客户端
+- [hummingbot](/hummingbot): 為中心和去中心化加密貨幣交易所構建並部署自動化交易機器人
+- [hyperframes](/hyperframes): 通過 CLI 與對智能體友好的框架，從 HTML、CSS、JavaScript 動畫渲染確定性 MP4 視頻
+- [insforge](/insforge): 對智能體友好的後端平台，讓 AI 直接配置資料庫、認證、存儲與 Serverless 函數
+- [inspector](/inspector): MCP 服務器可視化測試工具
+- [jcode](/jcode): 最省內存且最智能的 AI 編碼代理終端，支持 Claude、OpenAI、Gemini、Copilot、Azure、MCP、TUI 等
+- [junie](/junie): JetBrains 開發的 AI 編碼助手
+- [khoj](/khoj): 你的 AI 第二大腦，可自託管，支持聯網或本地文檔問答、自定義智能體與深度研究
+- [kimi-cli](/kimi-cli): MoonshotAI 推出的 AI Agent，可幫助您完成軟件開發任務和終端操作
+- [kimi-code](/kimi-code): MoonshotAI 推出的下一代 AI 編程 Agent，可在終端中使用，支持讀取和編輯代碼、執行 Shell 命令、搜索文件，幫助您更快地完成軟件開發任務
+- [kolosal-cli](/kolosal-cli): 超輕量的 Ollama 與 Qwen Code 替代品，可運行 Llama 3.3、DeepSeek-R1、Phi-4、Gemma 3 等大模型
+- [kuku](/kuku): 在 macOS 上管理本地 Markdown 筆記庫，支持個人 wiki、AI 編輯、圖譜導航與可選加密同步
+- [lacy](/lacy): 與你的 shell 對話：命令直接執行，問題交給 AI，無需前綴
+- [langchain](/langchain): 智能體工程平台
+- [langflow](/langflow): 構建與部署 AI 智能體和工作流的強力工具
+- [last30days-skill](/last30days-skill): AI 智能體技能，跨 Reddit、X、YouTube、HN、Polymarket 與全網研究任意話題併合成有據總結
+- [lightpanda](/lightpanda): 專為人工智能和自動化設計的無頭瀏覽器
+- [lightweight-charts](/lightweight-charts): TradingView 官方的輕量高性能金融圖表庫，用 HTML5 canvas 渲染交互式 K 線、折線、面積圖。
+- [linkedin-cli](/linkedin-cli): 對 AI 智能體友好的 CLI，用於控制 LinkedIn 賬號並獲取實時數據
+- [linkedin-mcp-server](/linkedin-mcp-server): LinkedIn 開源 MCP 服務器，讓 Claude 等兼容 MCP 的 AI 智能體訪問檔案、公司、職位與消息
+- [litecode](/litecode): 面向 8k 上下文 AI 模型的 CLI 工具
+- [litellm](/litellm): 使用 OpenAI 格式調用所有 LLM API。使用 Bedrock、Azure、OpenAI、Cohere、Anthropic、Ollama、Sagemaker、HuggingFace、Replicate（100+ LLMs）
+- [llama.cpp](/llama.cpp): C/C++ 實現的 LLM 推理
+- [llamafile](/llamafile): 用單一文件分發並運行 LLM
+- [llm-checker](/llm-checker): 掃描硬件並明確告訴你能在本地運行哪些 LLM 或 sLLM 模型的高級 CLI，深度集成 Ollama
+- [llm-course](/llm-course): 通過路線圖與 Colab notebook 系統入門大語言模型（LLM）的課程
+- [llm-pid-tuner](/llm-pid-tuner): 基於 LLM 的極簡 PID 自動調參系統（CLI 版）
+- [llm-wiki-compiler](/llm-wiki-compiler): 知識編譯器：原始素材輸入，互鏈 wiki 輸出，靈感源自 Karpathy 的 LLM Wiki 模式
+- [llm-workflow-engine](/llm-workflow-engine): LLM 的強力 CLI 與工作流管理器（核心包）
+- [llm](/llm): 用於與大語言模型進行交互的 CLI
+- [llm_client](/llm_client): 面向本地 LLM 的最簡 Rust 接口，並從概率性 LLM 輸出中提取確定性信號
+- [llmfit](/llmfit): 數百個模型和提供商，一個命令找到能在你的硬件上運行的模型
+- [lobehub](/lobehub): LobeHub 是你的首席智能體運營官，將智能體編排為 7×24 全天候運營團隊
+- [longcat-video](/longcat-video): 美團開源的 13.6B 參數視頻生成基礎模型，統一支持文本/圖像/音頻到視頻與視頻續寫，擅長分鐘級長視頻生成，多獎勵 RLHF 後性能對標商業方案。
+- [lottie](/lottie): 開源框架，讓編碼智能體從文本提示生成可直接上線的 Lottie 動畫，並提供熱重載播放器實時預覽
+- [maigret](/maigret): 僅憑用户名即可跨 3000+ 站點探測賬號並生成詳細 OSINT 檔案，用於自查數字足跡、安全研究與授權調查。
+- [many-ai-cli](/many-ai-cli): 用於審批管理與監控並行 AI 編碼 CLI 會話的本地 Web 儀表板
+- [markdansi](/markdansi): 基於 Micro-Mark 的 TypeScript Markdown 轉 ANSI 工具，支持 URL、表格、列表等
+- [mcp-atlassian](/mcp-atlassian): 面向 Atlassian 工具（Confluence、Jira）的 MCP 服務器
+- [mcp-cli](/mcp-cli): 一個輕量級的、基於 Bun 的 CLI，用於與 MCP（模型上下文協議） 服務器交互
+- [mcp-client-cli](/mcp-client-cli): 運行 LLM 提示並實現 MCP 客户端的簡易 CLI
+- [mcp-client-for-ollama](/mcp-client-for-ollama): 面向 Ollama 的 TUI MCP 客户端，支持完整 MCP 原語、智能體模式、多服務器與流式響應
+- [mcp-server-browserbase](/mcp-server-browserbase): 讓 LLM 通過 Browserbase 與 Stagehand 控制瀏覽器的 MCP 服務器
+- [mcp-server](/mcp-server): 用於對接 Financial Datasets 股市 API 的 MCP 服務器
+- [mcp](/mcp): 瀏覽器 MCP 服務器，讓 AI 應用可以控制你的瀏覽器
+- [mcphost](/mcphost): 一個 CLI 主機應用程序，支持大型語言模型 (LLM) 通過模型上下文協議 (MCP) 與外部工具交互。
+- [mcpm.sh](/mcpm.sh): MCPM 是一個開源的服務和命令列界面(CLI)，用於管理模型上下文協議（MCP）服務器。
+- [meetily](/meetily): 以隱私為先的本地 AI 會議助手，基於 Rust 構建，集成 4x 更快的 Parakeet/Whisper 實時轉寫、説話人分離與 Ollama 本地摘要，macOS / Windows 一鍵安裝，數據全程不離本機
+- [mempalace](/mempalace): 基準測試領先的開源 AI 記憶系統，完全免費
+- [mercury-agent](/mercury-agent): 具備權限加固工具、token 預算和多通道訪問的靈魂驅動型 AI Agent，可通過 CLI 或 Telegram 7x24 小時運行
+- [milvus](/milvus): 為可擴展向量 ANN 檢索打造的高性能雲原生向量資料庫
+- [mission-control](/mission-control): 面向 AI Agent 集羣的自託管編排與監控面板，調度任務、追蹤成本、審計安全
+- [mistral-vibe](/mistral-vibe): Mistral 的開源 CLI 編碼助手
+- [ml-intern](/ml-intern): Hugging Face 官方推出的 ML 智能體，能自主調研、編寫並交付高質量機器學習代碼，深度接入 HF 文檔、論文、數據集與雲端算力。
+- [mlx-knife](/mlx-knife): 類似 ollama 的 CLI，用於在 HuggingFace 上管理 MLX 模型（pull/rm/list/show/serve 等）
+- [mmx-cli](/mmx-cli): MiniMax AI 平台的官方 CLI 工具，支持文本對話、圖像生成、視頻生成、語音合成、音樂創作、圖像理解和網頁搜索等全模態能力調用
+- [mods](/mods): 命令列的 AI，為管道構建
+- [moltbot](/moltbot): Moltbot 是一款在你個人設備上運行的私人 AI 助手。
+- [moss-tts-nano](/moss-tts-nano): MOSI.AI 與 OpenMOSS 團隊開源的 0.1B 參數多語言 TTS 模型，純自迴歸（Audio Tokenizer + LLM）架構，48kHz 立體聲、流式推理可在 4 核 CPU 上跑，支持 20 種語言與零樣本語音克隆。
+- [motion-canvas](/motion-canvas): 用 TypeScript 生成器編程式驅動矢量動畫,並配實時預覽編輯器,可與旁白音頻同步
+- [n8n-mcp](/n8n-mcp): 把 n8n 全量節點庫（816 核心 + 1029 社區）、操作、2352 個模板與工作流管理 API 暴露給 AI 助手的 MCP 服務器，支持檢索、校驗、生成和部署 n8n 工作流。
+- [nanobot](/nanobot): 面向工具、聊天和工作流的輕量開源 AI Agent
+- [new-api](/new-api): 聚合分發各類 LLM 的統一 AI 模型中心，可轉換為 OpenAI/Claude/Gemini 兼容格式
+- [next-ai-draw-io](/next-ai-draw-io): 通過 Web 或桌面應用用自然語言生成和編輯 draw.io 圖表，包括複雜雲架構和流程圖
+- [nika](/nika): 面向 AI 的工作流引擎：單一 .nika.yaml DAG（LLM 步驟、Shell 步驟、工具調用），執行前靜態校驗（schema/permits/cost floor），執行後生成可驗證的執行軌跡（nika trace verify）。本地優先，mock 與 Ollama 路徑無需 API key。
+- [no-mistakes](/no-mistakes): 本地 git 代理，把 git push no-mistakes 攔在 disposable worktree 中，走通 review → test → docs → lint → push → PR → CI 的 AI 校驗流水線；所有 gate 全綠後才會把分支轉發到真實 remote 並自動開乾淨的 PR。
+- [notebooklm-mcp-cli](/notebooklm-mcp-cli): 通過命令列、MCP 服務器和 AI Agent 技能以編程方式訪問 Google NotebookLM
+- [notion-mcp-server](/notion-mcp-server): Notion 官方 MCP 服務器
+- [oh-my-claudecode](/oh-my-claudecode): 面向團隊的 Claude Code 多 Agent 編排工具
+- [oh-my-openagent](/oh-my-openagent): 面向複雜代碼庫的編碼 Agent 框架，支持 Codex 和 OpenCode
+- [oh-my-pi](/oh-my-pi): 極簡 Agent Pi 的開箱即用分叉，補齊 LSP、調試適配器、持久化運行時、瀏覽器/桌面自動化與子 Agent，把終端變成完整的 AI 編程工作台
+- [ollama](/ollama): 啓動並運行 Llama 2、 Mistral 和其他大型語言模型
+- [open-design](/open-design): 開源的 Claude Design 替代品——把 Claude Code / Codex / Cursor 等本地 CLI 變成設計引擎，一句話產出 UI 原型、Deck、視頻、設計稿，150 套品牌級 DESIGN.md 系統 + 100+ skills + 261 插件開箱即用。
+- [open-interpreter](/open-interpreter): OpenAI 代碼解釋器的一個開源的、本地運行的實現
+- [open-notebook](/open-notebook): 可私有化部署的 Google NotebookLM 開源替代方案，支持 18+ AI 提供商、多模態資料庫、上下文聊天與專業級多説話人播客生成。
+- [open-webui](/open-webui): 友好的 AI 界面，支持 Ollama、OpenAI API 等
+- [openagent](/openagent): 面向終端的開源 Agent 編碼 CLI，多模型供應商、節省 token，支持 Web 搜索和 MCP 服務器
+- [openai-cli](/openai-cli): OpenAI API 的命令列客户端
+- [openai_realtime_client](/openai_realtime_client): 用於在 Python 中與 OpenAI Realtime API 交互的簡單客户端與工具集
+- [openalice](/openalice): 一人即華爾街的 AI 交易代理——覆蓋股票、加密、商品、外匯與宏觀，從研究到下單、持倉管理、退出全流程，UTA 隔離券商憑證、Trading-as-Git 留審計痕跡、所有交易需人工顯式確認。
+- [openapi-tui](/openapi-tui): 用於列出、瀏覽和運行 OpenAPI v3.0 和 v3.1 規範定義的 API 的終端 UI
+- [openclaude](/openclaude): 隨處運行，調用任意模型
+- [openclaw](/openclaw): 一款在你個人設備上運行的私人 AI 助手
+- [opencli](/opencli): 用 AI Agent 把任意網站變為 CLI，並複用你已登錄的瀏覽器
+- [opencode-anthropic-login-via-cli](/opencode-anthropic-login-via-cli): 讓你用 Claude Pro/Max 訂閲調用 Anthropic 模型的 OpenCode 插件
+- [opencode](/opencode): 為終端構建的人工智能編碼代理
+- [openfang](/openfang): 按計劃運行自主 Agent，執行研究、線索生成、社交媒體管理等持續性任務
+- [openharness](/openharness): 支持任意 LLM 的開源本地終端 CLI
+- [openhuman](/openhuman): 在桌面運行個人 AI Agent，自動從 Gmail、Slack、Notion 等關聯應用構建私有知識庫
+- [openspec](/openspec): 面向規範驅動開發（spec-driven development）的 AI 原生系統
+- [openwolf](/openwolf): 開源的 Claude Code 中間件，更精煉的上下文，更少的 token
+- [orca](/orca): Orca 是面向多 AI 編碼代理的並行開發環境（ADE），可在獨立 worktree 中同時運行 Codex、Claude Code、OpenCode、Pi 等 CLI 代理，提供桌面、移動端與 VPS 多端支持。
+- [ordercli](/ordercli): Foodora 和 Deliveroo 的命令列工具
+- [oterm](/oterm): ollama 的基於文本的終端客户端
+- [paddleocr](/paddleocr): 從圖片和 PDF 中提取結構化文本、表格和公式，使其適配 LLM 處理
+- [pal-mcp-server](/pal-mcp-server): 讓 Claude Code/GeminiCLI/CodexCLI 與 Gemini/OpenAI/OpenRouter/Azure/Grok/Ollama 等模型協同工作
+- [patent](/patent): 跨 19 個來源搜索開發工具創意的既有實現，以本地語義相似度排序，並用可選 LLM 評估擁擠程度
+- [personal_ai_infrastructure](/personal_ai_infrastructure): 自託管個人 AI 助手基礎設施：以文件系統為上下文、記憶與技能為底，把 Claude Code 打造成長期理解你目標與工作流的"數字助理"。
+- [pi](/pi): AI Agent 工具集：統一 LLM API、Agent 循環、TUI 與編碼 Agent CLI
+- [pixel2motion](/pixel2motion): nolangz 開源的 Codex/Claude Skill，把靜態像素 logo 轉成乾淨 SVG，再生成可審查、可回放的 SVG 動效與 HTML 展示頁。
+- [playwright-mcp](/playwright-mcp): 微軟官方的 MCP 服務器，把 Playwright 瀏覽器自動化以結構化可訪問性快照的形式暴露給 LLM
+- [pocketpaw](/pocketpaw): 30 秒部署自託管的個人 AI Agent，開源、帶桌面安裝器、多 Agent 指揮中心和七層安全防護
+- [ponytail](/ponytail): 讓你的 AI Agent 像最懶的高級工程師一樣思考，最好的代碼是不寫的代碼
+- [popnow-cli](/popnow-cli): PopNow 官方命令列客户端，通過商業 API 生成視頻、圖像、音樂和語音；計費操作先報價確認。需要 Node.js 22.12 或更新版本。
+- [praisonai](/praisonai): 用 5 行代碼搭建 7x24 小時多智能體 AI 團隊的 Python/YAML 框架，支持 100+ LLM、MCP 協議、深度研究、可視化編排與自反思。
+- [prime-agent](/prime-agent): Prime Agent 是一款自進化的 RLM 編程與研究代理，基於持久化 IPython 控制環境與可持續改進的 harness，專為長任務與後台運行而設計。
+- [qdrant](/qdrant): 面向下一代 AI 的高性能大規模向量資料庫和向量檢索引擎
+- [quivr](/quivr): 面向 GenAI 集成的 RAG 框架，專注於產品本身而非 RAG 細節，支持 GPT4、Groq、Llama 等多種 LLM
+- [rea](/rea): REA 是面向 AI 編程代理的 MCP 工具面，可對原生二進制、Electron、.NET、APK、固件與網站等做端到端逆向工程，結果附帶證據與侷限説明。
+- [remotion](/remotion): 用 React 組件、CSS、Canvas、SVG、WebGL 等網頁技術以編程方式創建視頻。
+- [repomix](/repomix): 將整個倉庫打包成單個對 AI 友好的文件，便於交給 LLM 等 AI 工具處理
+- [repowise](/repowise): 索引代碼庫的依賴、Git 歷史和架構，為 AI 編碼 Agent 提供深度上下文，提升回答質量並節省 token
+- [rtk](/rtk): 單文件 Rust 二進制、零依賴的 CLI 代理，可將常見開發命令的 LLM token 消耗降低 60-90%
+- [rust-anything](/rust-anything): 通過記錄和重放原程序行為，協助編碼 Agent 將應用逐步遷移到 Rust，並驗證行為一致
+- [sag](/sag): 類似 macOS say 命令，但使用現代化語音
+- [semantica](/semantica): 為 AI Agent 系統添加可審計的知識圖譜和決策智能層，提升治理、推理和可解釋性
+- [semble](/semble): 為 AI 編碼 Agent 提供快速準確的代碼搜索，相比 grep+read 約減少 99% 的 token 消耗
+- [sentry-for-ai](/sentry-for-ai): Sentry 官方為 AI 編碼助手打造的技能庫——35 項 Agent Skills,教 Claude Code / Cursor / Codex / Grok 學會配置 Sentry、排查生產事故、做帶 Sentry 上下文的代碼評審。
+- [server](/server): Triton 推理服務器，提供優化的雲端和邊緣推理方案
+- [sgpt](/sgpt): SGPT（也稱為 shell-gpt）是一個強大的命令列界面（CLI）工具，旨在通過終端直接與 OpenAI 模型進行無縫交互。
+- [shell-ai](/shell-ai): 基於 LangChain 的 shell 命令生成與執行 CLI
+- [shell_gpt](/shell_gpt): 由 GPT-5 等 AI 大模型驅動的命令列生產力工具，助你更快更高效地完成任務
+- [short-video-maker](/short-video-maker): 從文本提示生成短視頻，自動配音、加字幕、配素材和背景音樂
+- [skill-seekers](/skill-seekers): 一款自動化工具，可將文檔網站、GitHub 代碼庫和 PDF 文件轉換為可用於生產環境的 Claude AI 技能
+- [skills-31](/skills-31): 從終端運行模組化的 AI 腳本，自動化項目規劃、TDD、代碼重構、工具配置等軟件開發任務
+- [skills](/skills): 提供一組開源即插即用的模組，用於構建與區塊鏈協議和去中心化應用交互的 AI Agent
+- [skillspector](/skillspector): NVIDIA 出品的安全掃描器，安裝 AI agent skill 前檢測漏洞、惡意代碼與安全風險。
+- [snow-cli](/snow-cli): 運行在終端的 AI 編程智能體，同時兼容 OpenAI、Gemini 和 Claude
+- [sonoscli](/sonoscli): 從終端控制 SONOS 音箱
+- [squeez](/squeez): 基於 hook 的 token 壓縮器，支持 Claude Code、Copilot CLI、OpenCode、Gemini CLI、Codex CLI 5 款 AI CLI 主機，bash 輸出壓縮率最高 95%
+- [stable-diffusion-webui](/stable-diffusion-webui): Stable Diffusion 的 Web 界面
+- [std-ai](/std-ai): 跨 11 款工具同步 AI CLI 配置（rules/skills/commands/references/MCP），涵蓋 Claude Code、Codex、Cursor 等
+- [sukgo](/sukgo): 決策的藝術 CLI：匯聚 Claude Pro、ChatGPT Plus、Gemini，通過比較、綜合、圓桌討論幫你更深入地思考
+- [superx](/superx): 通過 Grok Build CLI 查詢 X/Twitter 數據，並將帖子緩存為 Markdown 文件供 AI Agent 使用
+- [sweet-cookie](/sweet-cookie): 瀏覽器 cookie 提取庫，inline 優先 + 本地盡力讀取；無原生 Node 插件，TypeScript 實現，跨 macOS/Windows/Linux
+- [taste-skill](/taste-skill): 為你的 AI 賦予良好品味，避免生成平庸、套路化的內容
+- [tencentdb-agent-memory](/tencentdb-agent-memory): 為 AI Agent 添加分層長期記憶與符號短期記憶，降低 token 消耗並提升任務成功率
+- [tenere](/tenere): 用 Rust 編寫的用於大語言模型（LLMs）的 TUI 界面
+- [terminal-bench](/terminal-bench): 終端環境中人工智能代理的基準測試（依賴 git 和 Docker）
+- [terminalGPT](/terminalgpt): 在終端中體驗類似 ChatGPT 的對話
+- [tgpt](/tgpt): tgpt 是一個跨平台的命令列界面（CLI）工具，允許你在終端中使用 AI 聊天機器人，無需 API 密鑰。
+- [tlm](/tlm): 基於 Ollama 的本地 CLI Copilot
+- [tmuxwatch](/tmuxwatch): 用於監視 tmux 會話的簡潔 TUI
+- [tokscale](/tokscale): tokscale 在終端 TUI 中統計各家 AI 編碼代理——Claude Code、Codex、Cursor、Gemini CLI、OpenCode 等數十種——的 token 用量與花費，按天給出成本報告，並可選上報全球排行榜。
+- [tolaria](/tolaria): Tauri + React + TypeScript 構建的開源 Markdown 個人知識庫桌面應用（macOS / Windows / Linux），筆記以 Markdown 文件直接存盤、原生 Git 倉庫管理，AI 智能體友好
+- [twitter-cli](/twitter-cli): 從命令列讀寫 Twitter/X 時間線、書籤、推文與用户資料，無需官方 API Key
+- [ui-tars-desktop](/ui-tars-desktop): 字節跳動開源的桌面端 GUI Agent，用自然語言驅動視覺語言模型自動操作本地與遠程的桌面及瀏覽器界面
+- [understand-anything](/understand-anything): 分析代碼庫或 Wiki，生成交互式知識圖譜，支持可視化探索、搜索和影響分析
+- [vercel-agent-browser](/vercel-agent-browser): AI 代理的無頭瀏覽器自動化 CLI。快速 Rust CLI，帶 Node.js 後備。
+- [vimax](/vimax): 港大數據智能實驗室（HKUDS）開源的多 Agent 視頻生成框架，從創意、劇本或整本小説出發，自動完成腳本、角色、分鏡、鏡頭與多鏡頭視頻的全流程製作。
+- [vllm-cli](/vllm-cli): 基於 vLLM 提供 LLM 服務的命令列工具
+- [vllm](/vllm): 面向 LLM 的高吞吐、低內存佔用的推理與服務引擎
+- [voice-pro](/voice-pro): 免費自託管的 Web 應用，支持語音克隆，可對音視頻內容進行轉錄、翻譯和配音
+- [voicebox](/voicebox): 開源本地優先的 AI 語音工作室，支持語音克隆、多語言語音合成和任意應用內聽寫
+- [wandb](/wandb): AI 開發者平台，用於訓練、微調模型並管理從實驗到生產的全流程
+- [weaviate](/weaviate): 開源向量資料庫，同時存儲對象和向量，將向量檢索與結構化過濾相結合
+- [websum](/websum): 用可插拔的 LLM 後端（Ollama、OpenAI）總結網頁和 YouTube 視頻，提供 CLI、庫與 Gradio 界面
+- [wechat-cli](/wechat-cli): 查詢本地微信數據的 CLI 工具，包括聊天記錄、聯繫人、會話、收藏等，專為 LLM 集成設計
+- [whatsapp-mcp](/whatsapp-mcp): WhatsApp 的 MCP 服務器
+- [whatsapp](/whatsapp): 一個基於 WhatsApp Web 多設備協議構建的獨立 WhatsApp 命令列界面
+- [whichllm](/whichllm): 根據基準測試和硬件規格對 HuggingFace 模型排序，幫你找出能在本機運行的最優本地 LLM
+- [whisper.cpp](/whisper.cpp): OpenAI Whisper 模型的 C/C++ 移植版
+- [whispercpp](/whispercpp): OpenAI 的 Whisper 模型在 C/C++ 中的移植
+- [whisperlivekit](/whisperlivekit): 超低延遲、自託管的語音轉文本功能，並且能夠區分音頻中不同説話人
+- [yai](/yai): 使用 OpenAI ChatGPT 為您構建和運行命令的助手。
+
+### GUI APP
+
+- [7-Zip](/7-zip): 7-Zip 是一款擁有極高壓縮比的開源壓縮軟件
+- [BaiduNetdisk](/baidunetdisk): 百度網盤是百度公司推出的一款雲服務產品,用户可以將照片、文檔、音樂、通訊錄數據在各類設備中使用，在眾多朋友圈裏分享與交流
+- [CPU-X](/cpu-x): CPU-X 是一個系統分析和監控應用程序(類似於 Windows 中的 CPU-Z) ，但是 CPU-X 是一個為 GNU/Linux 和 FreeBSD 設計的免費開源軟件
+- [CapCut](/capcut): 剪映專業版,全能易用的視頻編輯工具
+- [Chrome](/chrome): Google Chrome 是一款由 Google 公司開發的網頁瀏覽器
+- [Discord](/discord): Discord 是一款聊天軟件
+- [Geeknote](/geeknote): Geeknote 是 Evernote 的命令列客户端，可以在 Linux、 FreeBSD 和 OSX 上使用
+- [GitHub-Desktop](/github-desktop): GitHub Desktop 是一個基於 Electron 的開源 GitHub 應用程序
+- [Krita](/krita): Krita 是一個免費和開源的數字繪畫應用程序
+- [Microsoft-Office](/microsoft-office): Microsoft Office 是微軟公司開發的一套基於 Windows 操作系統的辦公軟件套裝
+- [OBS-Studio](/obs-studio): 免費和開源的視頻錄製和現場流媒體軟件
+- [Obsidian-CLI](/obsidian-cli): Obsidian 是一個功能強大且可擴展的知識庫應用程序，可以在純文本註釋的本地文件夾之上工作
+- [PowerToys](/powertoys): MicrosoftPowerToys 是一組工具，供高級用户優化和簡化 Windows 體驗，以提高生產力
+- [Raspberry-Pi-Imager](/raspberry-pi-imager): Raspberry Pi Imager 是一種將 Raspberry Pi 操作系統和其他操作系統安裝到 microSD 卡上的快速簡便方法，可隨時與 Raspberry Pi 一起使用
+- [Slack](/slack): Slack 是一個工作效率管理平台，讓每個人都能夠使用無代碼自動化和 AI 功能，還可以無縫連接搜索和知識共享，並確保團隊保持聯繫和參與
+- [Steam](/steam): Steam 是 Valve 公司在推出的電子遊戲數字發行平台
+- [Telegram](/telegram): Telegram 是一種即時通訊應用程序，它允許用户通過互聯網發送和接收消息、照片、音頻、視頻和其他類型的文件
+- [Tencent_QQ](/tencent_qq): QQ（ Tencent QQ）是 騰訊公司 借鑑於 ICQ 開發的一款 基於 Internet 的 即時通信 軟件
+- [ToDesk](/todesk): ToDesk 是一款安全免費不限速的遠程控制軟件
+- [VLC](/vlc): VLC 是一款自由、開源的跨平台多媒體播放器及框架，可播放大多數多媒體文件，以及 DVD、音頻 CD、VCD 及各類流媒體協議
+- [VSCodium](/vscodium): VSCodium 是 Microsoft 編輯器 VS Code 的社區驅動、免費許可的二進制發行版
+- [Visual-Studio-2022](/visual-studio-2022): 適用於 Windows 上 .NET 和 C++ 開發人員的最全面 IDE
+- [Visual-Studio-Code](/visual-studio-code): Visual Studio Code 是一個輕量級但功能強大的源代碼編輯器，可以在桌面上運行，適用於 Windows、 macOS 和 Linux
+- [WPS-Office](/wps-office): WPS Office 是一個輕量級、功能豐富、具有高兼容性的綜合辦公套件
+- [WeChat-Work](/wechat-work): 企業微信是由騰訊科技(深圳)有限公司開發的高效企業級辦公平台
+- [WeChat](/wechat): 微信（WeChat）是騰訊公司推出的一個為智能終端提供即時通訊服務的免費應用程序
+- [aDrive](/adrive): 阿里雲盤是一款速度快、不打擾、夠安全、易於分享的網盤
+- [aliyundrive-webdav](/aliyundrive-webdav): 阿里雲盤 WebDAV 服務
+- [aliyunpan](/aliyunpan): 阿里雲盤命令列客户端，支持 JavaScript 插件，支持同步備份功能
+- [bilibili](/bilibili): 嗶哩嗶哩官方客户端
+- [blender](/blender): 免費、開源、跨平台的專業 3D 創作軟件
+- [bottles](/bottles): Bottles 是一個應用程序，可以讓你在喜歡的 Linux 發行版上輕鬆管理 Windows 應用程序。
+- [chrome-cli](/chrome-cli): 從命令列控制 Google Chrome
+- [darktable](/darktable): darktable 是一個開源的攝影工作流應用程序和 RAW 圖像開發工具。
+- [duck](/duck): 一款適用於 macOS 和 Windows 的自由文件傳輸客户端
+- [flameshot](/flameshot): 功能強大但易於使用的屏幕截圖軟件
+- [immich](/immich): 高性能的照片和視頻自託管解決方案
+- [iterm2](/iterm2): iTerm2 是一個適用於 macOS 的終端模擬器，具有強大的功能。
+- [lunacy](/lunacy): 免費的設計軟件，通過人工智能工具和內置圖形讓您順順利利。
+- [onedrive-cli](/onedrive-cli): OneDrive 的跨平台命令列界面(個人)
+- [qtcreator](/qtcreator): Qt Creator 是一個跨平台的集成開發環境（IDE），供應用程序開發人員為多個桌面、嵌入式和移動設備平台創建應用程序
+- [seelen-ui](/seelen-ui): SeelenUI 是一個專注於自定義和生產力的工具，旨在增強您的 Windows 桌面體驗
+- [sunlogin-cli](/sunlogin-cli): 貝鋭向日葵遠程控制軟件，支持移動設備、Windows、Mac、Linux 等系統遠程控制。
+- [telegram-cli](/telegram-cli): Telegram 的命令列界面
+- [tgt](/tgt): Telegram 的終端用户界面
+- [vc-redist](/vc-redist): Visual C++ Redistributable 安裝 Microsoft C 和 C++ （MSVC） 運行時庫
+- [zen-browser](/zen-browser): 一款基於 Firefox 引擎的類 Arc 開源瀏覽器
+
+### asdf
+
+- [clusterawsadm](/clusterawsadm): 用於 asdf 版本管理器的 Clusterawsadm 插件
+- [conduit](/conduit): Conduit 是一個面向軟件工程師的數據集成工具
+- [copper](/copper): Copper 是驗證配置文件的簡單工具
+- [critest](/critest): Kubelet 容器運行時接口(CRI)的 CLI 和驗證工具
+- [crossplane-cli](/crossplane-cli): Crossplane 是一個構建雲本地控制平面的框架，不需要編寫代碼
+- [gator](/gator): Gatekeeper 是一個驗證和變異的 Webhook，它強制執行由開放策略代理執行的基於 CRD 的策略，開放策略代理是 CNCF 作為畢業項目託管的雲原生環境的策略引擎
+- [kcctl](/kcctl): Kafka Connect 的現代且直觀的命令列客户端
+- [kubeval](/kubeval): Kubeval 是用於驗證 Kubernetes YAML 或 JSON 配置文件的工具
+- [kubevela](/kubevela): KubeVela 是一個現代化的軟件交付平台，它使得在當今的混合、多雲環境中部署和操作應用程序更加容易、快速和可靠
+- [kubie](/kubie): Kubie 是 kubectx、 kubens 和 k on 提示修改腳本的替代品
+- [kustomize](/kustomize): Kustomize 允許您為多種目的自定義原始的、沒有模板的 YAML 文件，使原始的 YAML 保持不變並且可以使用
+- [kuttl](/kuttl): KUbernetes 測試工具(KUTTL)是一個工具包，它使得僅使用 YAML 就可以很容易地測試 KUbernetes 操作符(打開新窗口)
+- [kwt](/kwt): Kwt (Kubernetes Workstation Tools) CLI 為應用程序開發人員用 Kubernetes 開發應用程序提供了一組有用的命令
+- [linkerd](/linkerd): Linkerd 是 Kubernetes 的服務網
+- [liqoctl](/liqoctl): Liqo 是一個開源項目，支持動態和無縫的 Kubernetes 多集羣拓撲，支持異構的內部、雲和邊緣基礎設施
+- [oc](/oc): OpenShift 命令列，OKD 的一部分
+- [odo](/odo): Odo 是一個快速、迭代和直觀的 CLI 工具，適用於在 Kubernetes 上編寫、構建和部署應用程序的開發人員
+- [okteto](/okteto): Okteto 是一個平台，它簡化了啓動雲開發環境的過程，而不需要自己動手的專業知識
+- [operator-sdk](/operator-sdk): 一個管理 Kubernetes 本地應用程序的開源工具包，稱為 Operators，以一種有效的自動化方式
+- [pipectl](/pipectl): 一個 gitOps 風格的持續交付平台，為任何應用程序提供一致的部署和操作體驗
+- [polaris](/polaris): Polaris 是 Kubernetes 的開源策略引擎，用於驗證和補救資源配置
+- [popeye](/popeye): Popeye 是一個實用程序，它掃描實時 Kubernetes 集羣，並報告已部署資源和配置的潛在問題
+- [rbac-lookup](/rbac-lookup): RBAC 查找是一個 CLI，可讓您輕鬆找到與任何用户，服務帳户或組名稱綁定的 Kubernetes 角色和集羣角色。每個版本都用 goreleaser 生成二進制文件，以進行簡單安裝
+- [rke](/rke): Rancher Kubernetes Engine（RKE），這是一種非常簡單的快速 kubernetes 發動機，完全在容器內運行
+- [skaffold](/skaffold): Skaffold 是一種命令列工具，可促進基於容器的＆ Kubernetes 應用程序的連續開發
+- [sonobuoy](/sonobuoy): Sonobuoy 是一種診斷工具，可以通過以易於訪問和無損的方式運行配置測試來更容易理解 Kubernetes 羣集的狀態
+- [starboard](/starboard): kubernetes-native 安全工具包
+- [steampipe](/steampipe): SteamPipe 是直接從 API 和服務獲取數據的 zero-ETL 解決方案
+- [stern](/stern): STERN 使您可以在吊艙內的 Kubernetes 和多個容器上尾部多個 POD
+- [talhelper](/talhelper): talhelper 是一種工具，可以聲明地創建 Talos 配置文件
+- [talos](/talos): Talos Linux 是為 Kubernetes 設計的 Linux - 安全，不可變和最少
+- [talosctl](/talosctl): Talos Linux 控制應用程序的設計和使用
+- [tanka](/tanka): Grafana Tanka 是您的 Kubernetes 羣集的強大配置實用程序，由唯一的 JSONNET 語言提供支持
+- [tekton-cli](/tekton-cli): 與 Tekton 互動的 CLI
+- [teleport-community](/teleport-community): Teleport 社區由使用 Teleport 在工作，家庭或任何需要提供安全的基礎設施訪問的情況組成
+- [telepresence](/telepresence): Tepresence 是 Kubernetes 應用程序開發人員的開源工具，可讓您在將該服務連接到遠程 Kubernetes 羣集時本地運行單個服務
+- [teller](/teller): Teller 是支持雲本地應用程序和多個雲提供商的開發人員的生產力秘密管理器
+- [tfctl](/tfctl): Weave Gitops 的 Terraform 控制器（又名 Weave TF-Controller）是通量以 Gitops 方式調和 Terraform 資源的控制器
+- [tilt](/tilt): 用於解決微服務開發難題的工具包
+- [timoni](/timoni): Timoni 是 Kubernetes 的包管理器，由 CUE 提供支持並受到 Helm 的啓發
+- [tonnage](/tonnage): Tonnage 是一個小型實用程序，用於總結 Kubernetes 集羣的資源容量和分配
+- [tridentctl](/tridentctl): 容器的存儲編排
+- [vcluster](/vcluster): 虛擬集羣正在完全工作的 kubernetes 集羣，它們在其他 Kubernetes 集羣之上運行
+- [vela](/vela): Kubevela 是一個現代的軟件交付平台，它使當今混合，多雲環境中的部署和操作應用程序更容易，更快，更可靠
+- [velad](/velad): VelaD 是一個輕量級部署工具，能幫助你快速搭建 KubeVela 環境
+- [velero](/velero): Velero 是安全備份和恢復，執行災難恢復和遷移 Kubernetes 集羣資源和持續量的開源工具
+- [weave-gitops](/weave-gitops): Weave Gitops 是 Flux 的強大擴展，這是領先的 Gitops Engine and CNCF 項目
+
+### AWK
+
+- [dpkg-awk](/dpkg-awk): 解析 /var/lib/dpkg/{status,available} 和 Packages 的 Gawk 腳本
+- [gawk](/gawk): Awk 實用程序解釋了一種特殊用途的編程語言，它可以用幾行代碼處理簡單的數據重新格式化工作
+- [nawk](/nawk): "真正的 awk" 源自 UNIX V7
+- [original-awk](/original-awk): “AWK 編程語言” 中描述的最初 AWK
+
+### 區塊鏈
+
+- [bitcoin](/bitcoin): 比特幣核心連接到比特幣對等網絡以下載並完全驗證塊和交易
+- [cointop](/cointop): cointop 是一個基於快速且輕巧的交互式終端的 UI 應用程序，用於實時跟蹤和監視加密貨幣硬幣統計信息
+- [kaspa-miner](/kaspa-miner): Kaspa 的快速 CPU 礦工
+- [lighthouse](/lighthouse): 一個開源以太網共識客户端，用 Rust 語言編寫，由 Sigma Prime 維護
+- [ord](/ord): ord 是一個索引、區塊瀏覽器和命令列錢包
+
+### 構建
+
+- [appium](/appium): Appium 是用於本機，混合，移動網絡和桌面應用的開源，跨平台測試自動化工具
+- [bazel](/bazel): Bazel 是一款與 Make、Maven 和 Gradle 類似的開源構建和測試工具
+- [ccache](/ccache): CCACHE 是編譯器緩存
+- [cmake](/cmake): CMake 是一種管理源代碼構建的工具。最初，CMake 被設計為各種 Makefile 方言的生成器，如今 CMake 生成現代構建系統，比如 Ninja，以及用於諸如 Visual Studio 和 Xcode 等集成開發環境的項目文件。
+- [esbuild](/esbuild): 極快的 JavaScript 打包器和壓縮器
+- [fastlane](/fastlane): Fastlane 是 iOS 和 Android 開發人員的一個工具，可以自動完成諸如生成屏幕截圖、處理配置文件和發佈應用程序等乏味的任務
+- [jake](/jake): JavaScript 構建工具, 類似於 Make 或 Rake。與 Node.js 一起構建
+- [just](/just): just 是保存和運行項目特定命令的便捷方法
+- [llvm](/llvm): LLVM 項目是模組化和可重用的編譯器和工具鏈技術的集合
+- [meson](/meson): Meson 是一種開源構建系統，既要快，又更重要的是，儘可能用户友好
+- [ninja](/ninja): Ninja 是一個注重速度的小型構建系統
+- [pkg](/pkg): 將您的 Node.js 項目打包成可執行文件，即使在沒有安裝 Node.js 的設備上也可以運行
+- [pkgconf](/pkgconf): pkgconf 是一個幫助配置開發庫的編譯器和鏈接器標誌的程序。
+- [rollup](/rollup): 將多個小型 JavaScript 模組打包成一個大型應用或庫
+- [rspack](/rspack): 基於 Rust 的高性能 Web 構建工具
+- [tsup](/tsup): 由 Esbuild 提供支持, 捆綁您的 TypeScript 庫
+- [vite](/vite): Vite 是一種新的前端構建工具，可顯着改善前端開發體驗
+- [webpack](/webpack): 一個用於 JavaScript 和友好的資源打包工具
+- [xmake](/xmake): Xmake 是一個基於 Lua 的輕量級跨平台構建工具
+
+### C/C++
+
+- [abseil](/abseil): Abseil 是一個開源的 C + + 代碼集合(兼容 C + + 14) , 旨在增強 C++標準程式庫
+- [assimp](/assimp): Open Asset Import Library 是一個將各種 3d 文件格式加載到共享內存格式的庫
+- [ceres-solver](/ceres-solver): Ceres Solver 是一個開源的 C + + 庫，用於建模和解決大型、複雜的優化問題
+- [cgal](/cgal): 計算幾何算法庫(cgAL)是一個 c + + 庫，旨在提供方便的訪問高效可靠的計算幾何算法的途徑
+- [cppman](/cppman): 適用於 Linux 的 C++ 98/11/14/17/20 手冊頁
+- [cppunit](/cppunit): CppUnit 是著名的 JUnit 框架 for unit 的 C + + 端口測試
+- [doxygen](/doxygen): 對於從帶註釋的 c + + 源代碼中生成文檔，doxy 是一個行業標準的工具
+- [fmt](/fmt): {fmt} 是一個開放源碼的格式化庫，提供了一個快速而安全的 C stdio 和 C + + iostream 的替代品
+- [gcc](/gcc): GCC 包括 C、 C + + 、 Objective-C、 Fortran、 Ada、 Go 和 d 的前端，以及這些語言的庫(libstdc + + ，...)
+- [thrift](/thrift): Thrift 是一個輕量級的、獨立於語言的用於點對點 RPC 實現的軟件棧
+- [uchardet](/uchardet): 編碼檢測器庫
+
+### CI/CD
+
+- [circleci](/circleci): circleci 是 CircleCI 的控制台應用
+- [fluentci](/fluentci): FluentCI 是一個 CI/CD 工具，允許您構建、測試和部署代碼
+- [jx](/jx): Jenkins X 為雲上的開發人員自動化並加速持續集成和持續交付，以便他們可以專注於構建出色的軟件
+- [wrkflw](/wrkflw): 本地驗證並運行 GitHub Actions
+
+### 公有云資源
+
+- [aliyun](/aliyun): 阿里雲 CLI 是一種通過命令列界面管理和使用阿里雲資源的工具
+- [athenacli](/athenacli): AthenaCLI 是 AWS Athena 服務的一個 CLI 工具，可以自動補全和語法突顯。
+- [aws-cdk](/aws-cdk): AWS 雲開發工具包是一個用於在代碼中定義雲基礎設施的框架
+- [awscli](/awscli): Amazon Web Services 的通用命令列界面
+- [azure-cli](/azure-cli): Azure 命令列接口，可連接到 Azure 並對 Azure 資源執行管理命令
+- [cf-cli](/cf-cli): Cloud Foundry 的官方命令列客户端
+- [create-cloudflare](/create-cloudflare): Cloudflare Workers 的 CLI
+- [doctl](/doctl): DigitalOcean API 的官方命令列工具。
+- [drive](/drive): 用於命令列的 Google Drive 客户端
+- [eas-cli](/eas-cli): Expo 應用服務(EAS)是世博會背後的團隊為世博會和 React 本地應用提供的深度集成雲服務
+- [fastly](/fastly): fastly 是一個開源命令列工具，用於與 Fastly API 交互。使用它來創建服務、管理後端和域、上傳 VCL 或構建和部署計算包
+- [firebase-tools](/firebase-tools): Firebase 命令列界面 (CLI) 工具可用於從命令列測試、管理和部署 Firebase 項目
+- [flarectl](/flarectl): 用於與 Cloudflare 帳户交互的 CLI 應用程序
+- [gcloud](/gcloud): Google Cloud 命令列工具，用於管理 Google Cloud 上託管的資源和應用
+- [hcloud](/hcloud): hcloud 是用於與 Hetzner Cloud 交互的命令列工具。
+- [heroku](/heroku): Heroku CLI 用於從命令列管理 Heroku 應用程序
+- [ibmcloud](/ibmcloud): IBM Cloud 的命令列客户端
+- [influx](/influx): 用於管理 InfluxDB v2 中資源的 CLI
+- [jdcloud_cli](/jdcloud_cli): 京東雲 CLI
+- [koocli](/koocli): 華為雲命令列工具，提供了一種通過 CLI 調用雲服務 API 的方法
+- [ksyun](/ksyun): 金山雲軟件安裝工具
+- [linode-cli](/linode-cli): Linode 命令列界面
+- [oci-cli](/oci-cli): Oracle 雲基礎設施的命令列界面
+- [ovhcli](/ovhcli): OVH 命令列界面
+- [qingcloud-cli](/qingcloud-cli): qingcloud-cli 是管理青雲資源的命令列接口
+- [qshell](/qshell): 使用七牛雲 API 服務的命令列工具
+- [scw](/scw): Scaleway CLI 是一款幫助您直接從終端試用 Scaleway 基礎設施的工具
+- [tccli](/tccli): tccli 是管理騰訊雲資源的命令列工具
+- [ucloud](/ucloud): UCloud 命令列界面
+- [vultr-cli](/vultr-cli): Vultr 服務的官方命令列工具
+- [wrangler](/wrangler): Cloudflare Workers 的 CLI
+
+### 雲管理工具
+
+- [ansible](/ansible): Ansible 是一個極其簡單的 IT 自動化平台，使您的應用程序和系統更易於部署和維護
+- [awsesh](/awsesh): AWS 會話與憑證管理器及 SDK
+- [cloudlist](/cloudlist): Cloudlist 是一個用於從雲提供商獲取資產的多雲工具，只需很少的配置工作即可維護跨多個雲的集中資產列表
+- [cueitup](/cueitup): 簡潔有序地查看 AWS SQS 隊列中的消息
+- [gws](/gws): Google Workspace CLI——一款命令列工具，可用於管理雲端硬盤、Gmail、日曆、表格、文檔、聊天、管理後台等。它基於 Google Discovery Service 動態構建，並包含 AI 代理功能
+- [opentofu](/opentofu): OpenTofu 是一種基礎架構即代碼工具，可讓您在人類可讀的配置文件中定義雲資源和本地資源，您可以對其進行版本控制、重用和共享。它是 Terraform 0.11.14 的分叉，由 Linux 基金會支持。
+- [planor](/planor): Planor 是一個針對雲服務的文本用户界面
+- [pyinfra](/pyinfra): 一個多功能的 CLI 工具和 python 庫，用於自動化基礎設施
+- [rclone](/rclone): 一個用於管理雲存儲文件的命令列工具
+- [s3cmd](/s3cmd): 適用於 Linux 和 Mac 的命令列 S3 客户端和備份工具
+- [s4cmd](/s4cmd): 超級 S3 命令列工具
+- [s5cmd](/s5cmd): 一款非常快速的 S3 和本地文件系統執行工具
+- [saws](/saws): 採用 python 編寫的增強 aws-cli
+- [terraform](/terraform): 使用 Terraform 可以在任何雲上實現基礎架構自動化
+- [vscli](/vscli): 簡化 VSCode 項目啓動的 CLI/TUI，專注開發容器
+
+### 常用
+
+- [7za](/7za): 7za 是一個開源的文件壓縮和解壓工具，是 7-Zip 的命令列版本
+- [7zz](/7zz): 7-Zip 是一款擁有極高壓縮比的開源壓縮軟件
+- [ack](/ack): ack 是一個類似 grep 的源代碼搜索工具
+- [archiver](/archiver): 跨平台、多格式的歸檔實用程序和 Go 庫
+- [busybox](/busybox): 一個集成了多個常用命令和工具的單個可執行文件，旨在為嵌入式系統和資源受限的環境提供常用的命令和實用程序
+- [chsrc](/chsrc): 全平台命令列換源工具
+- [dnote](/dnote): Dnote 是一款面向程序員的簡單命令列筆記本
+- [has](/has): has 檢查 PATH 上是否存在各種命令列工具，並報告其安裝版本
+- [jrnl](/jrnl): 無需離開命令列即可收集您的想法和筆記
+- [lha](/lha): lha 是經典 LZH 壓縮工具 jca02266/lha（原 LHa for UNIX 1.14i）。上游 license 限制二進制再分發，主流發行版已不再打包；推薦改用 lhasa（x install lhasa）或從上游源碼自編譯。
+- [lhasa](/lhasa): Lhasa 是用於解析 LHA（.lzh）、LArc（.lzs）和 PMarc（.pma）檔案的庫與 CLI 工具，Unix LHA 工具的純 FOSS（ISC）替代品。CLI 二進制名字故意是 `lha`（upstream Makefile.am `bin_PROGRAMS=lha`），與原 LHa for UNIX 命令接口兼容；安裝後運行 `lha` 而不是 `lhasa`。
+- [ouch](/ouch): 用於壓縮和解壓縮各種格式的 CLI 工具
+- [reviewdog](/reviewdog): reviewdog 提供了一種通過輕鬆與任何 linter 工具集成來自動將審閲評論發佈到代碼託管服務（例如 GitHub）的方法
+- [tealdeer](/tealdeer): 用 Rust 實現的非常快速的 tldr 版本
+- [unzip](/unzip): UnZip 是壓縮為.zip 格式(也稱為“ zipfiles”)的檔案的提取工具
+- [zip](/zip): Zip 是一個壓縮和文件打包/歸檔實用程序
+- [zstd](/zstd): 一種基於 Zstandard 算法的高效文件壓縮工具
+
+### 容器
+
+- [argocd](/argocd): Argo CD 是一個聲明性的、針對庫伯內特的 gitOps 持續交付工具
+- [bwrap](/bwrap): bwrap 是 Flatpak 和類似項目使用的低級非特權沙盒工具
+- [colima](/colima): 安裝最少的 macOS (和 Linux)上的容器運行時
+- [container](/container): Apple 官方工具，通過輕量級虛擬機在 macOS 上原生創建和運行 Linux 容器，針對 Apple Silicon 優化
+- [copacetic](/copacetic): copa 是一個用 Go 編寫的 CLI 工具，基於 buildkit，可根據 Trivy 等流行工具的漏洞掃描結果直接修補容器鏡像
+- [cosign](/cosign): Cosign 是作為 sigstore 項目的一部分開發的
+- [ctop](/ctop): 簡潔的命令列容器監控
+- [dcv](/dcv): docker-compose 的 TUI 查看器
+- [devcontainer-features](/devcontainer-features): Anthropic 開發容器特性，包含 Claude Code CLI
+- [dive](/dive): 一個用於探索 Docker 圖像、圖層內容和發現縮小 Docker/OCI 圖像大小的方法的工具
+- [dockbridge](/dockbridge): DockBridge 是一個基於 Go 語言的客户端-服務器系統，用於為 Docker 容器配置 Hetzner Cloud 服務器，並具有筆記本電腦鎖定檢測和保持連接的功能。
+- [docker-compose-v2](/docker-compose-v2): Compose 是用於定義和運行多容器 Docker 應用程序的工具
+- [docker-desktop](/docker-desktop): 面向開發人員和團隊的排名第一的容器化軟件
+- [docker-machine](/docker-machine): 以容器為中心的機器管理
+- [docker-slim](/docker-slim): 優化您的容器體驗。讓您的容器更優質、更小巧、更安全，並減少工作量
+- [docker-test](/docker-test): Docker 安裝腳本
+- [docker](/docker): 將任何應用程序打包、運輸並作為輕量級容器運行
+- [dockle](/dockle): 容器鏡像安全 Linter，幫助構建最佳實踐的 Docker 鏡像，易於上手
+- [docuum](/docuum): 對於持續集成(CI)工作人員、開發人員工作站或任何其他 Docker 映像隨時間累積在磁盤上的環境等用例來説，Docum 是理想的
+- [dry](/dry): Dry 是一個用於管理 Docker 和 Docker Swarm 的終端應用程序
+- [dtop](/dtop): 高性能的 Docker 容器管理終端 UI，支持實時監控與日誌查看
+- [ducker](/ducker): 受 K9s 啓發的用於管理 docker 容器的終端應用程序
+- [e1s](/e1s): 在終端中輕鬆管理 AWS ECS 資源（類似 k9s）
+- [envd](/envd): envd 是面向 AI/ML 的可復現容器化開發環境：在 build.envd 中聲明依賴，`envd up` 用 BuildKit 構建隔離環境併產出兼容 OCI 規範的鏡像；安裝後需執行一次 `envd bootstrap`。
+- [firejail](/firejail): Firejail 是一個 SUID 沙箱程序，通過使用 Linux 命名空間、seccomp-bpf 和 Linux 功能來限制不受信任的應用程序的運行環境，從而降低安全漏洞的風險
+- [gollama](/gollama): 管理 Ollama 模型的 Go 工具
+- [hadolint](/hadolint): Dockerfile linter，能分析 Dockerfile 並給出建議（能基於 shellcheck 對 RUN 指令內的 bash 代碼進行檢查）
+- [landrun](/landrun): 輕量級的安全沙盒，用於運行 Linux 進程。類似 Firejail，但具備內核級安全性，且開銷極小。
+- [lazydocker](/lazydocker): Docker 和 Docker Compose 的多功能終端看板
+- [lima](/lima): Lima 啓動具有自動文件共享和端口轉發功能的 Linux 虛擬機(類似於 WSL2)
+- [nono](/nono): 為 AI 代理、MCP 和 LLM 工作負載提供安全、內核強制執行的沙箱
+- [nvidia-container-toolkit](/nvidia-container-toolkit): NVIDIA Container Toolkit 是一套庫和工具，幫助用户構建和運行 GPU 加速的容器。
+- [one-api](/one-api): 支持 OpenAI、Azure、Anthropic、Gemini 等主流模型的 LLM API 管理與分發系統，單文件部署
+- [orbstack](/orbstack): OrbStack 是一種快速、輕量且易於使用的 Docker 容器和 Linux 運行工具。它是 Docker Desktop 的替代方案，旨在幫助開發人員以光速進行開發。
+- [oxker](/oxker): 一個簡單的 tui 來查看和控制 docker 容器
+- [pocker](/pocker): 一個用於管理 Docker 任務的 TUI 工具。
+- [podman](/podman): Podman 是一個開源容器、 pod 和容器映像管理引擎
+- [process-compose](/process-compose): 用於管理非容器化應用的輕量靈活調度與編排工具
+- [purple](/purple): Rust 編寫的終端 SSH 管理器與配置編輯器，支持 16 家雲服務商同步
+- [pvetui](/pvetui): Proxmox VE 終端 UI
+- [reqlog](/reqlog): 跨文件、Docker 容器與遠程主機，按請求 ID 與鍵值搜索日誌的快速 CLI
+- [sandbox-runtime](/sandbox-runtime): 輕量級的沙箱工具，可以在操作系統級別對任意進程強制執行文件系統和網絡限制，而無需容器
+- [sen](/sen): 容器的終端用户界面
+- [skopeo](/skopeo): skopeo 是一個命令列實用程序，可對容器鏡像和鏡像存儲庫執行各種操作
+- [slick](/slick): 使用 Caddy 以聲明方式部署容器的 CLI 工具
+- [slim](/slim): Slim（工具包）：不更改容器映像中的任何內容，並將其縮小最多 30 倍（對於編譯語言甚至更多），使其也更安全！ （免費且開源）
+- [sou](/sou): 一個具有直觀界面的現代 TUI 工具，用於瀏覽容器鏡像層
+- [superseedr](/superseedr): 終端中的 BitTorrent 客户端
+- [sydbox](/sydbox): Rock-solid 應用沙箱內核，為 Linux 應用提供強隔離。
+- [syft](/syft): 一個 CLI 工具和 Go 庫，用於從容器映像和文件系統生成軟件材料清單(SBOM)。
+- [tinifier](/tinifier): 使用 TinyPNG 壓縮圖片的 CLI 工具
+- [tori](/tori): 單二進制、僅 SSH 的 Docker 服務監控工具，提供指標、日誌與告警
+- [wine](/wine): Wine 是一個允許運行 MicrosoftWindows 程序的程序(包括 DOS、 Windows 3.x、 Win32 和 Win64 可執行文件)
+
+### Kubernetes
+
+- [aks-engine](/aks-engine): Azure 上的 Kubernetes 舊版工具（查看狀態）
+- [argo-rollouts](/argo-rollouts): Argo Rollouts 是一個 Kubernetes 控制器和一組 CRD，為 Kubernetes 提供高級部署功能，例如  blue-green, canary, canary analysis,實驗和漸進式交付功能
+- [argo-workflows](/argo-workflows): Argo Workflow 是一個開源容器-本地工作流引擎，用於編排 Kubernetes 上的並行作業
+- [argo](/argo): 適用於 Kubernetes 的開源工具，用於運行工作流、管理集羣和正確執行 GitOps
+- [aws-iam-authenticator](/aws-iam-authenticator): 使用 AWS IAM 憑據對 Kubernetes 集羣進行身份驗證的工具
+- [b4n](/b4n): Rust 編寫的 Kubernetes API 終端界面 (TUI)
+- [brig](/brig): Brigade 是一個建立在 Kubernetes 之上的功能齊全、事件驅動的腳本平台
+- [calicoctl](/calicoctl): Calico 是一個網絡和安全解決方案，使 Kubernetes 工作負載和非 Kubernetes/遺留工作負載能夠無縫和安全地通信
+- [carvel](/carvel): Carvel 提供了一組可靠、單一用途、可組合的工具，可幫助您構建、配置應用程序並將其部署到 Kubernetes
+- [click](/click): Click 是 Kubernetes 的命令列交互控制器。它的目的是快速有效地管理大量的 Kubernetes 集羣/對象
+- [clusterctl](/clusterctl): 集羣 API 是一個 Kubernetes 子項目，主要提供聲明性 API 和工具來簡化多個 Kubernetes 集羣的供應、升級和操作
+- [cmctl](/cmctl): 在 Kubernetes 中自動配置和管理 TLS 證書
+- [crictl](/crictl): Kubelet 容器運行時接口(CRI)的 CLI 和驗證工具
+- [ctlptl](/ctlptl): ctlptl 是一個用於聲明性地設置本地 Kubernetes 集羣的 CLI
+- [datree](/datree): Datree 通過阻止配置錯誤的資源的部署來保護您的 Kubernetes
+- [devspace](/devspace): DevSpace 是一個面向 Kubernetes 的開源開發工具，可以讓您更快地開發和部署雲本地軟件
+- [draft](/draft): Draft 是一個工具，為用户誰是剛剛開始與 Kubernetes，或用户誰想簡化他們的經驗與 Kubernetes
+- [e2c](/e2c): 管理 AWS EC2 實例的終端 UI 應用
+- [eksctl](/eksctl): Eksctl 是一個簡單的 CLI 工具，用於在 EKS 上創建集羣——亞馬遜為 EC2 提供的新的託管 Kubernetes 服務
+- [fission](/fission): Fission 是 Kubernetes 上無服務器功能的框架
+- [flux](/flux): Flux 是一套連續和漸進的交付解決方案，是開放和可擴展的 Kubernetes
+- [flux2](/flux2): Flux 是一套開放、可擴展的 Kubernetes 持續漸進式交付解決方案
+- [furyctl](/furyctl): Furyctl 是 Kubernetes Fury 發行版的命令列伴侶，用於管理 Kubernetes Fury 集羣的整個生命週期
+- [helm](/helm): helm 是 Kubernetes 的包管理器
+- [k2tf](/k2tf): 用於將 Kubernetes API 對象（YAML 格式）轉換為 HashiCorp 的 Terraform 配置語言的工具
+- [k3d](/k3d): k3d 是一個輕量級封裝工具，用於在 Docker 中運行 k3s（Rancher Lab 的精簡 Kubernetes 發行版）
+- [k3s](/k3s): K3s 是輕量級的 Kubernetes
+- [k3sup](/k3sup): k3sup 是一個輕量級實用程序，可在任何本地或遠程虛擬機上使用 k3s 從零到 KUBECONFIG
+- [k8s](/k8s): Kubernetes 是一個開源容器編排引擎，用於自動部署、擴展和管理容器化應用程序
+- [k9s](/k9s): K9s 是一個基於終端的 UI，用於與 Kubernetes 集羣交互
+- [kapp](/kapp): kapp 是一個簡單的部署工具，專注於“Kubernetes 應用程序”的概念——一組具有相同標籤的資源
+- [kardinal](/kardinal): Kardinal 是一個用於在共享 Kubernetes 集羣中創建極其輕量級的臨時開發環境的框架
+- [kat](/kat): Kubernetes 清單的 TUI 與基於規則的渲染引擎
+- [kcl](/kcl): KCL 是一種開源的基於約束的記錄和功能語言，主要用於配置和策略場景
+- [kconf](/kconf): 一種用於管理多個 kubeconfigs 的有用命令列工具
+- [kctx](/kctx): Kubernetes 上下文工具
+- [kdash](/kdash): 使用 Rust 構建的 Kubernetes 簡單終端儀表板
+- [kind](/kind): kind 是一個使用 Docker 容器 "nodes" 運行本地 Kubernetes 集羣的工具
+- [kl](/kl): 終端中的交互式 Kubernetes 日誌查看器
+- [kli](/kli): 快速的鍵盤驅動 Kubernetes TUI，可瀏覽資源、編輯對象、跟蹤日誌並進入 pod shell
+- [ko](/ko): ko 是用於 GO 應用程序的簡單快速的容器圖像構建器
+- [kompose](/kompose): Kompose 是 Docker Compose 到 Kubernetes（或 OpenShift）等容器編排器的轉換工具
+- [kops](/kops): Kubernetes 運營（KOPS） - 生產 K8S 的安裝，升級和管理
+- [kpt](/kpt): 自動化 Kubernetes 配置編輯
+- [krew](/krew): Krew 是 Kubectl 命令列工具的插件管理器
+- [ksonnet](/ksonnet): 一個 CLI 支持的框架，可簡化 Kubernetes 配置向多個集羣的寫入和部署
+- [ktop](/ktop): Kubernetes 集羣指標的 top 類監控工具
+- [kube-capacity](/kube-capacity): 一個簡單的命令列界面（CLI），用於提供 Kubernetes 集羣中資源請求、限制和利用率的概覽
+- [kube-code-generator](/kube-code-generator): Kubernetes 代碼生成器容器，該容器更容易生成 CRD 清單及其 GO 客户端
+- [kube-controller-tools](/kube-controller-tools): Kubernetes 控制器工具項目是一套用於建築控制器的 GO 庫
+- [kube-credential-cache](/kube-credential-cache): kubernetes 訪問的加速器緩存
+- [kube-linter](/kube-linter): Kubernetes YAML 文件和 Helm charts 的靜態分析工具
+- [kube-score](/kube-score): kube-score 是一個對 Kubernetes 對象定義執行靜態代碼分析的工具
+- [kube-shell](/kube-shell): 一個非常簡單的 CLI 來嘗試 python 包 - 從未如此簡單
+- [kubebuilder](/kubebuilder): Kubebuilder 是一個使用自定義資源定義 (CRD) 構建 Kubernetes API 的框架
+- [kubecm](/kubecm): 列表，切換，添加，刪除和更多的交互式操作來管理 KubeConfig
+- [kubecolor](/kubecolor): KubeColor 會着色您的 Kubectl 命令輸出，而無需做任何其他事情
+- [kubeconform](/kubeconform): KubeConform 是 Kubernetes 清單驗證工具
+- [kubectl-ai](/kubectl-ai): AI 驅動的 Kubernetes 助手
+- [kubectl-bindrole](/kubectl-bindrole): 總結指定主題的 RBAC 角色（ServiceAccount，用户和組）
+- [kubectl-buildkit](/kubectl-buildkit): Kubectl 的 BuildKit CLI 是使用 Kubernetes 羣集構建 OCI 和 Docker 圖像的工具
+- [kubectl-convert](/kubectl-convert): 在不同的 API 版本之間轉換配置文件
+- [kubectl-kots](/kubectl-kots): KOTS 是一個 kubectl 插件和管理控制台，以幫助管理 Kubernetes 現成的軟件
+- [kubectl](/kubectl): kubectl 是 Kubernetes 命令列工具
+- [kubectx](/kubectx): 可以輕鬆切換 kubectl 上下文並創建別名的工具
+- [kubefedctl](/kubefedctl): 用來管理和協調多個 kubernetes 集羣的聯邦（federation）
+- [kubefirst](/kubefirst): kubefirst CLI，用於在雲中構建 GitOps 雲管理和應用程序交付生態系統，其中包含自動化 Terraform 工作流程、Vault 機密管理、GitLab 或 GitHub 與 Argo 的集成
+- [kubelogin](/kubelogin): kubelogin 是一個實現 azure 身份驗證的客户端憑證 (exec) 插件
+- [kubemqctl](/kubemqctl): KubeMQ 是 Kubernetes 消息隊列代理
+- [kubent](/kubent): 輕鬆檢查集羣是否使用了已棄用的 API
+- [kubergrunt](/kubergrunt): Kubergrunt 是一個獨立的 go 二進制文件，包含一系列命令來填補 Terraform、Helm 和 Kubectl 之間的空白
+- [kubeseal](/kubeseal): Kubeseal 是一個 Kubernetes 控制器和工具，用於加密和解密 Kubernetes Secrets
+- [kubesec](/kubesec): Kubernetes 的安全秘密管理（使用 gpg、Google Cloud KMS 和 AWS KMS 後端）
+- [kubeshark](/kubeshark): Kubernetes API 流量分析器
+- [kubespy](/kubespy): kubespy 是一個小工具，可以輕鬆觀察 Kubernetes 資源如何實時變化，源自我們在 Pulumi 的 CLI 中使 Kubernetes 部署可預測的工作
+- [lfk](/lfk): 受 yazi 啓發的極速鍵盤操作 Kubernetes TUI，三欄 Miller 佈局
+- [minikube](/minikube): minikube 是一個用於在本地計算機上運行單節點 Kubernetes 集羣的工具
+- [nless](/nless): 支持表格數據、分隔符推斷與實時事件解析的 TUI 分頁器
+- [pluto](/pluto): Pluto 是一個實用工具，可以幫助用户在他們的代碼庫和舵手版本中找到不推薦的 Kubernetes apiVersions
+- [podman-desktop](/podman-desktop): Podman Desktop 是開發人員使用容器和 Kubernetes 的最佳免費開源工具
+- [resterm](/resterm): 支持 HTTP/GraphQL/gRPC、SSH 隧道、WebSocket、SSE、OpenAPI 及 K8s 端口轉發的終端 API 客户端
+- [skypilot](/skypilot): 在任意 AI 基礎設施上運行、管理和擴展 AI 工作負載的統一系統
+- [xpdig](/xpdig): 通過 TUI 深入查看 Crossplane 追蹤信息
+
+### 二進制數據處理
+
+- [bcal](/bcal): bcal ( 字節 CALculator ) 是一個 REPL CLI 實用程序，用於存儲表達式（例如 "(2GiB * 2) / (2KiB >> 2)" ）評估、SI/IEC 轉換、字節地址計算、基數轉換和 LBA/CHS 計算。
+- [bed](/bed): 用 Go 編寫的二進制編輯器
+- [binsider](/binsider): Binsider 可以執行靜態和動態分析、檢查字符串、檢查鏈接庫以及執行十六進制轉儲，所有這些都在用户友好的終端用户界面中完成！
+- [cargo-selector](/cargo-selector): Cargo 子命令用於選擇並執行二進制/示例目標
+- [elfutils](/elfutils): Elfutils 是一個實用程序和庫的集合，用於讀取、創建和修改 ELF 二進制文件，查找和處理 GNU/Linux 上進程和核心文件的 DWARF 調試數據、符號、線程狀態和堆棧跟蹤
+- [fq](/fq): 用於二進制格式的 jq  - 用於處理二進制和文本格式的工具、語言和解碼器
+- [hevi](/hevi): 一個簡單的十六進制查看器。
+- [hexabyte](/hexabyte): 一個現代化、模組化且強大的 TUI 十六進制編輯器。
+- [hexowl](/hexowl): 輕量級、靈活的程序員計算器，具有變量和函數
+- [hexpatch](/hexpatch): 使用 Rust 編寫的具有終端用户界面（TUI）的二進制修補器和編輯器。
+- [hexyl](/hexyl): 命令列十六進制查看器
+- [ktool](/ktool): MachO/ObjC 分析 + 編輯工具包
+- [protobuf](/protobuf): Protocol Buffers 是用於序列化結構化數據的語言中立、平台中立的可擴展機制
+- [qrc](/qrc): 文本終端的二維碼生成器，支持 ANSI 彩色、Unicode 與 Sixel
+- [sq](/sq): 將 jq 風格的查詢引入到結構化數據源（包括 SQL 資料庫和 CSV 或 Excel 等文檔格式）的命令列工具。
+- [tone](/tone): tone 是一個跨平台音頻標記器和元數據編輯器，用於轉儲和修改各種格式的元數據，包括 mp3、m4b、flac 等
+- [tran](/tran): 一個命令列工具和 TUI，允許在計算機之間安全地傳輸和發送文件和目錄。
+- [upx](/upx): UPX 是一款免費、安全、便攜、可擴展、高性能的可執行文件打包工具，適用於多種可執行文件格式。
+- [xxd](/xxd): 十六進制型實用程序 xxd
+
+### CSV/TSV 數據處理
+
+- [csview](/csview): 支持 cjk/emoji 的高性能 csv 查看器
+- [csvkit](/csvkit): csvkit 是一套命令列工具，用於轉換和使用 CSV（“表格文件格式之王”）
+- [csvlens](/csvlens): csvlens 是一個命令列 CSV 文件查看器
+- [miller](/miller): Miller 是一個命令列工具，用於查詢、調整和重新格式化各種格式的數據文件，包括 CSV、TSV、JSON 和 JSON Lines
+- [qsv](/qsv): 極速數據處理工具包
+- [sc-im](/sc-im): sc-im 是一個使用 ncurses 編寫的終端電子表格程序。
+- [sqly](/sqly): sqly 是一個強大的命令列工具，能夠對 CSV、TSV、LTSV、JSON 甚至 Microsoft Excel™ 文件執行 SQL 查詢。
+- [tabiew](/tabiew): Tabiew 是一個基於終端的輕量級應用程序，用於查看和查詢分隔符分隔值格式的文檔，例如 CSV 或 TSV 文件
+- [textql](/textql): 對 CSV 或 TSV 等結構化文本執行 SQL
+- [tidy-viewer](/tidy-viewer): Tidy Viewer (tv) 是一種跨平台 CSV 漂亮的打印機，它使用列造型來最大化觀看者的享受
+- [trdsql](/trdsql): trdsql 是一個 CLI 工具，可以對 CSV、 LTSV、 JSON、 YAML 和 TBLN 文件執行 SQL 查詢。
+- [visidata](/visidata): VisiData 是一個用於探索和整理數據的終端工具，支持多種數據格式。
+- [xan](/xan): 用於直接從 shell 處理 CSV 文件的命令列工具
+- [xled](/xled): 表格數據的 sed 和 awk：清洗、轉換 CSV 而不破壞數值。
+- [xsv](/xsv): xsv 是一個用於索引、切片、分析、拆分和連接 CSV 文件的命令列程序
+
+### JSON/YML 數據處理
+
+- [dasel](/dasel): 使用單個工具從 JSON、TOML、YAML、XML 和 CSV 文件中選擇、放置和刪除數據。支持格式之間的轉換，可以作為 Go 包使用。
+- [domain-check](/domain-check): 支持 1200+ TLD 的通用域名可用性查詢器，含 RDAP/WHOIS 回退及 MCP 服務
+- [drivel](/drivel): drivel 是一個用 Rust 編寫的命令列工具，用於從示例 JSON（或 JSON 行）文件中推斷模式，並根據推斷的模式生成合成數據（所討論的 drivel）
+- [dyff](/dyff): 用於 YAML 文件（有時也用於 JSON）的 diff 工具
+- [fx](/fx): Fx 是為 JSON 量身定製的雙重用途命令列工具，它提供了基於終端的 JSON 查看器和 JSON 處理實用程序
+- [goji](/goji): Go 編寫的類 Commitizen Emoji 提交工具與 AI 提交信息生成器
+- [gojo](/gojo): jo 的另一個 Go 實現
+- [gojq](/gojq): 純用 Go 實現的 jq
+- [gron](/gron): gron 將 JSON 轉換為離散賦值，以便更輕鬆地“grep”查找您想要的內容並查看其絕對“路徑”。它簡化了對返回大量 JSON 但文檔很糟糕的 API 的探索
+- [hcl2json](/hcl2json): 將 hcl2 轉換為 json
+- [jc](/jc): 將常見命令列工具、文件類型和字符串的輸出 轉換為 JSON、YAML 或 dictionaries
+- [jellex](/jellex): 一個使用 Python 語法過濾 JSON 和 JSON Lines 數據的 TUI
+- [jiq](/jiq): 使用 jq 表達式的交互式 JSON 查詢工具
+- [jless](/jless): Jless 是一個命令列 JSON 查看器，用於讀取、探索和搜索 JSON 數據
+- [jnv](/jnv): jnv 專為瀏覽 JSON 而設計，提供了一個交互式的 JSON 查看器和 jq 過濾器編輯器
+- [jq](/jq): jq 是一個輕量級且靈活的命令列 JSON 處理器
+- [jqp](/jqp): 用於試驗 jq 的 TUI
+- [jwt-ui](/jwt-ui): 用於解碼/編碼 JSON Web Token 的終端用户界面
+- [motus](/motus): 極簡密碼生成器
+- [qq](/qq): jq，但具有許多互操作配置格式轉換和交互式查詢。
+- [strip-json-comments-cli](/strip-json-comments-cli): 從 JSON 中刪除註釋。允許您在 JSON 文件中使用註釋
+- [tv-cli](/tv-cli): 將 json 數據格式化表格進行查看
+- [yq](/yq): 一個可移植的命令列 YAML、JSON、XML、CSV、TOML 的數據處理工具
+- [ytt](/ytt): YAML 結構的模板工具，可以幫助您通過可重複使用的模板和用户提供的值輕鬆配置複雜的軟件
+
+### 行數據處理
+
+- [docfd](/docfd): TUI 多行模糊文檔查找器
+- [fsrx](/fsrx): 終端中的流狀態讀取
+- [fzf](/fzf): 通用命令列模糊查找器
+- [huniq](/huniq): 篩選出命令列上的副本
+- [igrep](/igrep): 交互式 Grep
+- [peco](/peco): 簡單的交互式過濾工具
+- [rg](/rg): rg 是面向行（line-oriented）搜索工具，以遞歸的方式在當前目錄中搜索與 regex 模式匹配的文本
+- [serpl](/serpl): 用於搜索和替換的簡單終端 UI，類似於 VS Code 界面風格
+- [skim](/skim): Rust 中的模糊查找器
+- [television](/television): 一個跨平台、快速且可擴展的 TUI 模糊查找器
+
+### 文本數據處理
+
+- [arrow](/arrow): ApacheArrow 是一個用於加速數據交換和內存處理的多語言工具箱
+- [asciidoctor](/asciidoctor): Asciidoctor 是一個快速、開源、基於 Ruby 的文本處理器
+- [chardet](/chardet): 通過 chardetng 檢測文本文件編碼的 CLI——先查 BOM 再用啓發式，輸出編碼名、置信度和路徑
+- [countryfetch](/countryfetch): 類似 Neofetch 的國家信息查詢命令列工具
+- [difftastic](/difftastic): 理解語法的結構化 diff 工具
+- [docutils](/docutils): Docutils 是一個開源的文本處理系統，用於將明文文檔處理成有用的格式
+- [feluda](/feluda): 檢測項目中的許可證使用限制
+- [gomplate](/gomplate): gomplate 是一個用於模板渲染的命令列工具，支持許多本地和遠程數據源
+- [goose3](/goose3): 用 Python 完全重寫的文章提取器
+- [grex](/grex): 命令列工具和 Rust 庫，用於從用户提供的測試用例生成正則表達式
+- [incplot](/incplot): 注重易用性與簡潔的終端與 HTML 繪圖 CLI 工具
+- [mcat](/mcat): 終端圖片、視頻與 Markdown 查看器
+- [pandoc](/pandoc): 一個開源的文檔轉換工具，支持將多種文檔格式相互轉換，包括 Markdown、HTML、PDF、DOCX 等
+- [pastel](/pastel): 生成、分析、轉換與操作顏色的命令列工具
+- [rga](/rga): rga 是一個面向行的搜索工具，允許你在多種文件類型中使用正則表達式進行查找。
+- [roff](/roff): 把 Unix man page（roff/mdoc）轉成結構化 JSON 或可讀 Markdown 的 CLI——適合文檔管線、LLM 上下文，或脱離 pager 快速查閲
+- [sd](/sd): sd 是一個直觀的查找和替換 CLI
+- [sig](/sig): 交互式的 grep 工具，用於流式數據。
+- [srgn](/srgn): 理解源碼語法並支持搜索與修改的 grep 類工具
+- [sttr](/sttr): sttr 是一款命令列軟件，允許你快速對字符串執行各種轉換操作。
+- [the_silver_searcher](/the_silver_searcher): 類似於 ack 的代碼搜索工具，但速度更快
+- [trzsz](/trzsz): trzsz 是一種簡單的文件傳輸工具，類似於 lrzsz ( rz / sz )，並且與 tmux 兼容
+- [typst](/typst): Typst 的 CLI(Typst 是一種新的基於標記的排版系統，其設計與 LaTeX 一樣強大，同時更易於學習和使用)
+- [ugrep](/ugrep): ugrep 是更友好、更快、更強的 grep 替代品，支持 TUI、Google 風格布爾查詢、模糊搜索、十六進制轉儲，以及在歸檔/壓縮/PDF/文檔內搜索。
+- [unidecode](/unidecode): 用 ASCII 轉譯 Unicode 文本
+- [xlsxsql](/xlsxsql): 一個 CLI 工具，可以對包括 xlsx 文件在內的各種文件執行 SQL 查詢，並將結果輸出到各種文件
+
+### 資料庫通用工具
+
+- [atlasgo](/atlasgo): Atlas 是使用現代 DevOps 原則管理和遷移資料庫模式的語言無關工具
+- [bibiman](/bibiman): 用於處理 BibLaTeX 資料庫的簡單 TUI
+- [datarig](/datarig): 終端裏的資料庫客户端與 SQL 編輯器（TUI）：瀏覽、查詢、編輯並監控你的資料庫
+- [datasette](/datasette): Datasette 是一個用於探索和發佈數據的工具。它可以幫助人們獲取任何形式的數據，分析和探索它，並將其作為交互式網站和相應的 API 發佈。
+- [datui](/datui): 終端中的數據探索工具
+- [dblab](/dblab): Dblab 是一個快速、輕量級的基於交互式終端的用於 PostgreSQL、 MySQL 和 SQLite3 的 UI 應用程序，用 Go 編寫，可以在 OSX、 Linux 和 Windows 機器上運行
+- [dbx](/dbx): 輕量級跨平台資料庫管理工具，單文件 ~20MB 二進制支持 MySQL、 PostgreSQL、 SQLite、 Redis、 MongoDB、 DuckDB、 SQL Server、 達夢等 80+ 資料庫，內置 AI、 MCP Server、 CLI、 桌面端與 Docker 部署
+- [ddh](/ddh): DDH  是一個快速的重複文件查找器
+- [ddv](/ddv): DDV 是一款 TUI 應用程序，可在終端中查看 Amazon DynamoDB。
+- [dolphie](/dolphie): 用於對 MySQL/MariaDB 和 ProxySQL 進行實時分析的單一管理平台。
+- [duckdb](/duckdb): DuckDB 是一個 in-process 資料庫管理系統
+- [edgedb](/edgedb): EdgeDB 是一個開源資料庫，被設計成 SQL 和關係範式的精神續作
+- [elasticsearch](/elasticsearch): Elasticsearch 是一個分佈式、RESTful 風格的搜索和數據分析引擎，同時是可擴展的數據存儲和矢量資料庫，能夠應對日益增多的各種用例
+- [etcd](/etcd): etcd 是一個具有強一致性的分佈式鍵值存儲，提供了一種可靠的方式來存儲需要被分佈式系統或機器集羣訪問的數據
+- [glues](/glues): 受 Vim 啓發、注重隱私的多後端 TUI 筆記應用
+- [gobackup](/gobackup): GoBackup 是一款專為應用服務器設計的備份工具，用於定期將您的資料庫( MySQL, PostgreSQL, Redis, MongoDB, SQLite, Microsoft SQL Server, InfluxDB, MariaDB, etcd)、文件備份到雲存儲（FTP、SCP、S3、GCS、阿里雲 OSS...）
+- [gomigrate](/gomigrate): (資料庫) 資料庫遷移工具 (MySQL PostgreSQL SQLite)
+- [harlequin](/harlequin): Harlequin 是一個 SQL IDE，適用於 DuckDB、SQLite 和在終端中運行的其他資料庫
+- [hbase](/hbase): Apache HBase™ 是 Hadoop 資料庫，一個分佈式、可伸縮的大型數據存儲
+- [holo](/holo): 面向 Android 開發者的終端 UI，監控性能、查看日誌與查詢資料庫
+- [houseplant](/houseplant): Houseplant 是一個命令列工具，幫助你管理 ClickHouse 資料庫的遷移。
+- [influxdb](/influxdb): 用於指標、事件和實時分析的可擴展數據存儲
+- [iredis](/iredis): Redis 的終端客户端，具有自動完成和語法功能突出顯示
+- [kure](/kure): 支持會話的 CLI 密碼管理器
+- [lazysql](/lazysql): 用 Go 編寫的跨平台 TUI 資料庫管理工具
+- [libsql](/libsql): libsql 軟件安裝工具
+- [marchat](/marchat): 面向開發者的終端聊天：Go WebSocket 服務端 + Bubble Tea TUI 客户端，支持端到端加密與多後端
+- [micasa](/micasa): 用於追蹤家居項目、維護計劃與家電報價的模態 TUI
+- [migrate](/migrate): 用 Go 編寫的資料庫遷移工具，用作 CLI 或導入為庫
+- [mssql-cli](/mssql-cli): SQL Server 命令列客户端，具有自動補全和語法突出顯示功能
+- [oxigraph](/oxigraph): 用 Rust 編寫的 SPARQL 圖資料庫（同時提供 RDF 解析/序列化、HTTP 服務與命令列工具）
+- [perch](/perch): Mastodon 與 Bluesky 的精美終端社交客户端
+- [pspg](/pspg): 專為表格設計的功能豐富的 Unix 分頁器，支持 PostgreSQL/MySQL 及 CSV/TSV 查看
+- [qo](/qo): 用 SQL 查詢 JSON 與 CSV 的極簡交互式 TUI
+- [rainfrog](/rainfrog): 終端中的資料庫工具
+- [redis](/redis): Redis 是一個開源(BSD 許可)的內存中數據結構存儲，用作資料庫、緩存、消息代理和流引擎
+- [rustormy](/rustormy): 極簡的 neofetch 風格天氣 CLI
+- [scap-workbench](/scap-workbench): SCAP Workbench 是一個圖形化實用程序，它提供了一種執行常見 oscap 任務的簡單方法
+- [simtool](/simtool): 管理 iOS 模擬器的精美強大 TUI
+- [sleek](/sleek): Sleek 是一個用於格式化 SQL 的 CLI 工具。它可以幫助您在 SQL 代碼中保持一致的樣式，從而提高可讀性和生產力
+- [sqlfluff](/sqlfluff): SQL linter 和格式化工具，支持多種 SQL ，如  MySQL、Oracle 等
+- [squall](/squall): SQLite 的 TUI 查看器與編輯器
+- [squix](/squix): 用 Go 編寫、基於 BubbleTea 的跨多資料庫 SQL 查詢管理 CLI
+- [superdb](/superdb): SuperDB 是一個新的分析型資料庫，支持關係表和 JSON 數據結構，並且在這兩者之間提供平等的支持。
+- [taskdog](/taskdog): 智能調度優化的終端任務管理器，純鍵盤操作
+- [termdbms](/termdbms): 用於查看和編輯資料庫的圖形用户界面（TUI）
+- [twig](/twig): 快速、交互、注重隱私的終端 JSON 與 YAML 查看 TUI
+- [usql](/usql): 用於與 SQL 資料庫交互的通用命令列界面
+- [uuinfo](/uuinfo): 調試唯一標識符（UUID、ULID、Snowflake 等）的工具
+- [vi-mongo](/vi-mongo): 簡化 MongoDB 數據可視化與快速操作的 TUI 管理器
+- [yozefu](/yozefu): 探索 Kafka 集羣數據的交互式終端 UI
+
+### MySQL 資料庫
+
+- [mycli](/mycli): MySQL、MariaDB 和 Percona 的命令列界面，具有自動完成和語法功能突出顯示
+- [mysql-workbench](/mysql-workbench): Workbench 是一個可視化的資料庫建模、管理和排隊工具
+- [mysql](/mysql): 開源關係資料庫管理系統
+
+### PostgreSQL 資料庫
+
+- [backupdrill](/backupdrill): 把 Supabase 項目的 Postgres 資料庫（添加 Storage 的 S3 密鑰後也包括 Storage 文件）備份到你自己的 S3 兼容存儲桶，並在臨時的 Docker Postgres 裏做恢復演練，確認備份能恢復。
+- [pgcli](/pgcli): postgres 的 CLI，具有自動補全和語法突出顯示功能
+- [pigsty](/pigsty): Pigsty 是一個更好的本地開源 RDS for PostgreSQL 替代
+- [postgresql](/postgresql): PostgreSQL 是一個功能強大的開源對象關係資料庫系統
+- [supabase](/supabase): 管理 postgres 遷移，本地運行 Supabase, 部署邊緣函數。Postgres 備份。從資料庫模式生成類型
+- [vcli](/vcli): Vertica 是一個基於 pgcli 的自動完成和語法突顯的客户端
+
+### SQLite 資料庫
+
+- [goose](/goose): goose 是一個數據庫遷移工具。通過創建增量 SQL 更改和/或 Go 函數來管理資料庫架構
+- [litecli](/litecli): 用於 SQLite 資料庫的 CLI，具有自動完成和語法突出顯示功能
+- [litestream](/litestream): Litestream 是 SQLite 的獨立災難恢復工具
+- [sqlean](/sqlean): sqlean 是 sqlite 的擴展集合
+- [sqlit](/sqlit): Python 編寫的友好 SQL 資料庫 TUI，支持多種資料庫
+- [sqlite3](/sqlite3): SQLite 是一個 C 語言庫，它實現了一個小型、快速、自包含、高可靠、功能齊全的 SQL 資料庫引擎
+- [sqlpkg](/sqlpkg): sqlpkg 管理 SQLite 擴展，就像 pip 對 Python 包所做的操作或 brew 對 macOS 程序所做的操作一樣
+- [ws4sqlite](/ws4sqlite): ws4sqlite 是一個服務器端應用程序，應用於一個或多個 SQLite 文件，允許通過 REST（或更好地説，通過 HTTP 上的 JSON）對它們執行 SQL 查詢和語句
+
+### 編輯器
+
+- [1j01-textual-paint](/1j01-textual-paint): 在終端裏復刻 MS Paint 的字符藝術編輯器，基於 Textual 框架
+- [amp](/amp): 為你的終端提供的完整文本編輯器
+- [blesh](/blesh): 用 Bash 編寫的命令列編輯器，具有語法高亮、自動建議、vim 模式等功能
+- [caps-log](/caps-log): 小巧的 TUI 日記工具
+- [cgdb](/cgdb): cgdb 是一個非常輕量級的控制台前端，用於 GNU 調試器（GDB）。
+- [context7](/context7): 為 LLM 與 AI 代碼編輯器提供最新代碼文檔的平台
+- [csvi](/csvi): 終端 CSV 編輯器
+- [dasht](/dasht): dasht 是一組用於搜索、瀏覽和管理 API 文檔的 shell 腳本（提供 200 多個離線文檔集，感謝 macOS 上的 Dash），讓你可以在終端中輕鬆訪問和使用這些文檔。
+- [dawn](/dawn): 無干擾的寫作環境，隨時開始創作
+- [desed](/desed): sed 腳本調試器，在終端中解析並調試 sed 腳本
+- [docsify-cli](/docsify-cli): 文檔生成器，支持熱加載
+- [druk](/druk): 終端代碼編輯器：單文件二進制、tree-sitter 語法高亮與 LSP、git 標記、文件樹與多標籤
+- [dte](/dte): 一個小型、可配置的終端文本編輯器
+- [ec](/ec): 類 Vim 工作流的終端原生 git 三方合併工具
+- [edamame](/edamame): 編輯時持續渲染 Markdown 的終端編輯器，僅當前行顯示原始源碼，支持表格、圖片、Mermaid 和 LaTeX 數學
+- [edit](/edit): 微軟開源的輕量級命令列文本編輯器，向 MS-DOS Editor 致敬，界面類似 VS Code
+- [ekphos](/ekphos): 受 Obsidian 啓發的輕量快速終端 Markdown 研究工具
+- [elio](/elio): 功能齊全的終端文件管理器，支持豐富預覽、內聯圖片與批量操作
+- [emacs](/emacs): GNU Emacs 是一個可擴展、可定製、免費的文本編輯器
+- [epiq](/epiq): 本地優先、基於 git 的分佈式 CLI 原生 issue 跟蹤器
+- [euporie](/euporie): 終端中的 Jupyter 筆記本
+- [fend](/fend): 支持任意精度與單位換算的計算器
+- [fex](/fex): 注重快速導航的命令列文件瀏覽器
+- [flow-control](/flow-control): 程序員的文本編輯器
+- [flowcontrol](/flowcontrol): Flow Control：面向程序員的文本編輯器
+- [fresh](/fresh): 一款易於使用、強大且快速的現代終端 IDE 與文本編輯器
+- [gaze](/gaze): 在保存文件後立即運行相關命令
+- [genji](/genji): Markdown Genji 是創作交互式文檔的 Markdown 擴展
+- [gorae](/gorae): 整理 PDF/EPUB 文檔的終端 TUI，支持類 Vim 導航與全文搜索
+- [gotip](/gotip): Go 測試交互式選擇器
+- [hackernews-tui](/hackernews-tui): 瀏覽 Hacker News 的終端 UI
+- [heh](/heh): 按 nibble 編輯字節的終端 UI
+- [helix](/helix): 一款後現代的多模態文本編輯器，支持多窗口編輯
+- [hexapoda](/hexapoda): 多彩的模態式十六進制編輯器
+- [hexhog](/hexhog): 十六進制查看器/編輯器
+- [hygg](/hygg): 極簡的 Vim 風格 TUI 文檔閲讀器,讓閲讀更簡單
+- [iamb](/iamb): 面向 Vim 用户的 Matrix 客户端
+- [kakoune](/kakoune): 面向更優代碼編輯器的實驗性項目
+- [kibi](/kibi): 用 Rust 編寫的不超過 1024 行代碼的文本編輯器
+- [kite-tui](/kite-tui): Kagi News 的終端閲讀器
+- [lazykiq](/lazykiq): Sidekiq 的富終端 UI
+- [mandown](/mandown): 受 man 啓發的 Markdown 查看器
+- [micro](/micro): 一款直觀且現代化的基於終端的文本編輯器
+- [moe](/moe): 一個受到 Vim 啓發、用 Nim 語言編寫的基於命令列的編輯器
+- [nano](/nano): Nano 是一個小而簡單的文本編輯器，用於終端
+- [neovide](/neovide): Neovim 的 Rust 圖形客户端，在保持 TUI 行為一致的前提下提供更現代的圖形體驗
+- [nvim](/nvim): Neovim 是 Vim 傳統上的一次重構，有時也是一次重寫（redactor），它並不是一次完全的重寫，而是對 Vim 的延續和擴展。
+- [obs](/obs): 在終端中與 Obsidian 交互。打開、搜索、創建、更新、移動和刪除筆記
+- [orbiton](/orbiton): Orbiton 是一款文本編輯器和簡易的集成開發環境（IDE）。
+- [ov](/ov): 功能豐富的終端文本查看器
+- [ox](/ox): Ox 是一款文本編輯器，可以用來編寫從文本到代碼的各種內容。
+- [oyui](/oyui): 面向 Jujutsu (jj) 和 Git 的現代 TUI 合併工具與交互式 diff 編輯器
+- [podliner](/podliner): 任意終端中的播客工具,快速、清爽、離線可用
+- [reddix](/reddix): 為終端優化的 Reddit 客户端
+- [rgx](/rgx): 終端中的 regex101:實時匹配、三引擎、捕獲組、替換、語法高亮、英文釋義、撤銷/重做與鼠標支持
+- [rura](/rura): 用於構建 shell 管道的交互式 TUI 草稿本
+- [rusticon](/rusticon): Rust 編寫的終端中鼠標驅動的 SVG favicon 編輯器
+- [rustlens](/rustlens): 解析 Rust 源碼,在終端中交互瀏覽函數、結構體、枚舉、trait 等
+- [see-tui](/see-tui): 基於 TUI 的服務日誌查詢工具(systemd)
+- [sheets](/sheets): 基於終端的電子表格工具
+- [siggy](/siggy): 支持 Vim 鍵位的終端 Signal 客户端
+- [sops](/sops): 加密文件編輯器
+- [sphinx](/sphinx): Sphinx 可以輕鬆創建智能且美觀的文檔。
+- [taws](/taws): 基於終端的 AWS 資源查看與管理工具
+- [textual-paint](/textual-paint): 在終端裏復刻 MS Paint 的字符藝術編輯器，基於 Textual 框架
+- [tuios](/tuios): 終端 UI 操作系統(終端複用器)
+- [vim](/vim): Vim 是舊的 UNIX 編輯器 Vi 的一個大大改進的版本
+- [wordgrinder](/wordgrinder): 讓你專注寫作、不擋道的文字處理器
+- [ytm-player](/ytm-player): 支持 Vim 鍵位、同步歌詞和跨平台媒體鍵的 YouTube Music TUI 客户端
+- [zf](/zf): 用於過濾文件路徑的命令列模糊查找器和 zig 模組
+
+### 電子郵件
+
+- [himalaya](/himalaya): 用於管理基於 email-lib 電子郵件的命令列工具
+- [lark-cli](/lark-cli): 飛書/Lark 開放平台命令列工具
+- [matcha](/matcha): 基於 Go 和 Bubble Tea 構建的終端郵件客户端,收發郵件無需離開命令列
+- [neomutt](/neomutt): 為老牌郵件客户端注入新特性的終端郵件工具
+- [pop](/pop): 從你的終端發送電子郵件
+- [rail](/rail): 面向 Gmail 和 Microsoft 365 的終端郵件客户端，郵件保存在本地 SQLite 並由後台守護進程同步，內置供 AI 代理使用的 MCP 服務器
+- [wecom-cli](/wecom-cli): 企業微信開放平台命令列工具
+
+### 娛樂
+
+- [anidbcli](/anidbcli): Anidbcli 是一個簡單的命令列界面，用於在本地計算機或 NAS 上管理動漫集合（僅使用 SSH）
+- [astroterm](/astroterm): 終端中的天文館:探索恆星、行星、星座等,無需望遠鏡
+- [chess-tui](/chess-tui): 在任意終端下棋:Rust TUI、Stockfish、Lichess
+- [dwarf-fortress](/dwarf-fortress): 《Dwarf Fortress》（矮人要塞），一款極具深度的建造與模擬遊戲，以複雜的系統與自由度聞名
+- [frotz](/frotz): Infocom 遊戲和其他 Z-machine 遊戲的解釋器
+- [genact](/genact): 一個無意義的活動發生器
+- [golazo](/golazo): 終端裏的足球賽事追蹤工具,Go 編寫的極簡 TUI,關注實時和近期比賽
+- [lutris](/lutris): Lutris 是 Linux 平台上的開源遊戲平台，致力於幫助玩家安裝和暢玩各個時代和平台的電子遊戲
+- [nethack](/nethack): 一款經典的開源 roguelike 地牢探險遊戲，以其深度、複雜性和極高的重玩價值聞名
+- [pokete](/pokete): 類似口袋妖怪的遊戲
+- [poketex](/poketex): 基於 TUI（終端用户界面）的簡單圖鑑
+- [rebels-in-the-sky](/rebels-in-the-sky): 太空海盜穿越銀河打籃球的 P2P 終端遊戲
+- [shtris](/shtris): 一個由 shell 實現的俄羅斯方塊遊戲
+- [tetrigo](/tetrigo): 俄羅斯方塊的 Golang 實現，遵循官方 2009 年俄羅斯方塊設計指南 。
+- [ttyper](/ttyper): ttyper 是一個使用 Rust 和 Ratatui 構建的基於終端的打字測試
+- [tukai](/tukai): 基於終端的打字練習應用程序
+- [typeinc](/typeinc): Typeinc 是一個基於 ncurses 的炫酷打字速度測試工具，允許你在終端中享受打字體驗，並提供不同的難度等級。
+- [typioca](/typioca): 終端中舒適的打字速度測試器。
+- [wumpus](/wumpus): 古代 BASIC 狩獵的精確克隆 Wumpus 遊戲
+
+### 文件系統
+
+- [bat](/bat): `cat` 命令的克隆，帶有 git 集成，支持語法高亮顯示
+- [bfs](/bfs): UNIX find 命令的廣度優先版本
+- [ca-certificates](/ca-certificates): 雲本機構建包，將自定義 CA 證書添加到構建和創建的圖像
+- [chezmoi](/chezmoi): 跨多個不同的機器安全地管理您的 dotfiles
+- [croc](/croc): 允許任意兩台計算機簡單安全地傳輸文件和文件夾的工具
+- [cscope](/cscope): Cscope 是一個用於瀏覽源代碼的開發人員工具
+- [diffoscope](/diffoscope): 文件、檔案和目錄的深入比較。
+- [difft](/difft): Difftastic 是一種結構差異工具，可根據語法對文件進行比較。
+- [drft](/drft): 差異查看器通過文件以樹的形式進行導航，因此較大的補丁不再難以閲讀。
+- [dskditto](/dskditto): 超快易用的重複文件查找器,配 TUI/GUI 管理結果
+- [dysk](/dysk): Linux 文件系統信息工具,比 df 更好用
+- [fclones](/fclones): 高效的重複文件查找器和刪除器
+- [fd](/fd): `find` 命令的現代化替代品，用於在文件系統中進行快速查找文件和目錄
+- [ffsend](/ffsend): 一個功能齊全的 Firefox Send 客户端，可以通過安全、私密和加密的鏈接，從命令列輕鬆、安全地共享文件和目錄
+- [fselect](/fselect): find 命令的現代化替代品，用於在文件系統中進行快速查找文件和目錄
+- [gomi](/gomi): 一個用 Go 語言編寫的簡單命令列工具，為命令列添加垃圾桶功能
+- [hf](/hf): 跨平台隱藏文件庫與工具
+- [magika](/magika): Magika 是使用深度學習檢測常見文件內容類型的工具
+- [ncp](/ncp): 異步遞歸文件複製實用程序
+- [pathpicker](/pathpicker): Facebook PathPicker 是一個簡單的命令列工具，它解決了從 bash 輸出中選擇文件的永久性問題
+- [renux](/renux): 帶 TUI 的終端批量文件重命名工具
+- [rsync](/rsync): Rsync 是一個用於遠程和本地文件的快速且通用的文件複製工具
+- [rsyncy](/rsyncy): 用於 rsync 的狀態/進度條
+- [scooter](/scooter): 終端中的交互式查找替換工具
+- [smartcat](/smartcat): 在 `cat` 背後放置一個大腦 將語言模型融入 Unix 命令生態系統，通過文本流進行集成
+- [syncthing](/syncthing): Syncthing 是一個連續文件同步程序
+- [systeroid](/systeroid): systeroid 是使用 procfs 實現的，procfs 是虛擬文件系統，通常在啓動時映射到名為 /proc 的安裝點
+- [tere](/tere): Tere 是一個終端文件瀏覽器。它比使用 cd 和 ls 在終端中瀏覽文件夾更快的替代方案。
+- [termscp](/termscp): termscp 是一個功能豐富的終端文件傳輸和瀏覽器，支持 SCP/SFTP/FTP/S3
+- [trash-cli](/trash-cli): trash-cli 用於移動文件到回收站，同時會記錄文件的原地址和刪除日期
+- [tre](/tre): 樹狀結構命令的現代替代方案
+- [tree](/tree): 以樹的形式顯示當前目錄的內容
+- [unoconv](/unoconv): 在 LibreOffice/OpenOffice 支持的任何文檔格式之間進行轉換
+- [vignore](/vignore): 一個強大的工具，用於可視化被忽略的文件
+- [walk](/walk): Walk 是一個基於終端的導航器，可以替代傳統的 ls 和 cd 命令
+- [zfs](/zfs): OpenZFS 是一個先進的文件系統和卷管理器，最初為 Solaris 開發，現在由 OpenZFS 社區維護。
+- [zoxide](/zoxide): 更智能的 cd 命令。支持所有主要 shell。
+
+### 磁盤
+
+- [bkp](/bkp): 用於備份文件/目錄的實用程序。
+- [borg](/borg): BorgBackup (簡稱: Borg)是一個去重複的備份程序。它可以選擇支持壓縮和認證加密
+- [caligula](/caligula): 用户友好的輕量級磁盤鏡像 TUI
+- [cfdisk](/cfdisk): 一個用於使用 Curss ui 的硬盤上管理分區表和分區的程序
+- [diskonaut](/diskonaut): 終端磁盤空間導航器
+- [diskus](/diskus): Diskus 是一個非常簡單的計算工作目錄總大小的程序
+- [diskusage](/diskusage): 顯示磁盤使用情況的工具（Linux、MacOS 和 Windows），它是查找最大目錄或文件的非常快速的實用程序
+- [diskwatch](/diskwatch): diskwatch 是單主機、只讀的磁盤診斷 TUI：通過 8 個標籤頁（概覽、設備、卷、文件系統、IO、SMART、熱文件、洞察）檢查磁盤活動、容量、健康度與異常。
+- [dua](/dua): dua（-> Disk Usage Analyzer）是一個可以方便地瞭解給定目錄的磁盤空間使用情況的工具
+- [duc](/duc): Duc 是一組用於索引、檢查和可視化磁盤使用情況的工具。
+- [duf](/duf): `df` 命令的現代化替代品， 用於查看磁盤空間使用情況和磁盤文件系統信息
+- [dust](/dust): `du` 命令的現代化替代品， 用於查看磁盤空間使用情況
+- [excise](/excise): excise 是"外科手術式"終端存儲導航器：交互式存儲地圖 TUI，外加 JSON/表格輸出；具備精確空間計算、硬鏈接處理、範圍受限的掃描，並在永久刪除前留出確認步驟。
+- [gdu](/gdu): 用 Go 編寫的磁盤使用分析器
+- [godu](/godu): 用於發現大文件或文件夾的 golang 程序
+- [kopia](/kopia): 適用於 Windows、macOS 和 Linux 的跨平台備份工具，具有快速增量備份、客户端端到端加密、壓縮和重複數據刪除功能
+- [ncdu](/ncdu): Ncdu 是一個帶有 ncurses 接口的磁盤使用分析器
+- [pdu](/pdu): pdu 是一個命令列程序，用於渲染文件和目錄的磁盤使用情況圖表，是 dust 和 dutree 的替代工具。
+- [redu](/redu): redu 是您的 restic repo 的 ncdu
+- [restic](/restic): Restic 是一個快速，高效且安全的備份程序
+- [rmlint](/rmlint): 極快的命令列工具，可查找重複文件、空目錄、壞軟鏈接等文件系統冗餘，並生成可審查的清理腳本
+- [smartctl](/smartctl): smartctl 是類 Unix 系統下實施 SMART 任務命令列套件或工具
+- [unar](/unar): unar 是 The Unarchiver 的命令列解壓引擎，支持 Zip、RAR、7z、Tar 等數十種歸檔格式，具備文件名編碼自動檢測功能。
+
+### 文件管理器
+
+- [broot](/broot): `broot` 是一款用於快速定位、操作文件和目錄的終端文件管理器，可以按照多種標準排序、過濾、操作文件和目錄
+- [bt](/bt): 交互式樹狀終端文件管理器
+- [clifm](/clifm): Clifm 是一個類似 shell 的基於文本的終端文件管理器，運行在命令列界面上。
+- [exa](/exa): `ls` 命令的現代化替代品，更具特色且更為用户友好
+- [eza](/eza): ls 的現代、維護替代品，構建於 exa 之上，功能更加豐富
+- [felix](/felix): 一個具有 Vim 風格鍵映射的 TUI 文件管理器，使用 Rust 編寫。
+- [fman](/fman): TUI 文件管理器
+- [g](/g): ls 命令替代品
+- [joshuto](/joshuto): 受 Ranger 啓發的終端文件管理器
+- [kondo](/kondo): 用於從項目中清除 node_modules、target、build 以及相關依賴項的命令列工具。
+- [laser](/laser): lsr 本質上就是 ls 但添加了顏色和排序功能，但可用 lua 進行配置
+- [lf](/lf): 終端文件管理器
+- [lfm](/lfm): Last File Manager 是 UNIX 控制台的一個強大的文件管理器。它有一個 curses 接口，並且是用 Python v3.4 + 編寫的
+- [lla](/lla): 一個快速的 ls 命令替代品，具有強大的功能。
+- [lsd](/lsd): 下一代 ls 命令
+- [midnight-commander](/midnight-commander): 可視化文件管理器，提供了類似 Norton Commander 的界面和功能, 左右兩側顯示文件系統的不同目錄，支持多種文件操作以及內置的文本編輯器和文件查看器。它是一個跨平台的工具，支持多種操作系統，包括 Linux 和 macOS。
+- [nnn](/nnn): 全功能終端文件管理器
+- [ranger](/ranger): 受 VIM 啓發的用於控制台的文件管理器
+- [superfile](/superfile): 非常漂亮和現代的終端文件管理器
+- [vifm](/vifm): Vifm 是一個帶 curses 接口的文件管理器，它提供了類似於 Vim 的環境，用於管理文件系統中的對象，擴展了 mutt 的一些有用的想法
+- [xplr](/xplr): xplr 是一個基於終端 UI 的文件瀏覽器，旨在通過成為與文件系統一起使用的不斷增長的出色命令列實用程序的靈活、交互式編排器來提高我們的終端生產力
+- [yazi](/yazi): 超快終端文件管理器
+
+### 金融
+
+- [alphai-tui](/alphai-tui): 開源的 Bloomberg 風格終端股票看板：實時行情與 K 線圖，旁邊是 AI 評分的新聞、SEC Form 4 內部人交易和財報解讀。基於 ratatui 的單個 Rust 二進制。
+- [bagels](/bagels): 一個強大的終端費用跟蹤器，可在您的終端中使用。
+- [cashd](/cashd): 快速温馨的個人財務管理 TUI
+- [finceptterminal](/finceptterminal): 開源桌面終端分析金融市場,提供 CFA 級分析、100+ 數據連接器和 AI 研究助手
+- [freqtrade](/freqtrade): 用 Python 編寫的開源加密貨幣交易機器人，支持回測、策略優化、機器學習與自動交易，可通過 WebUI 或 Telegram 控制
+- [hledger-ui](/hledger-ui): 穩健快速的純文本記賬工具,支持 CLI、TUI 和 Web 界面
+- [hledger](/hledger): 純文本記賬工具，提供 CLI、TUI 和 Web 界面
+- [invoice](/invoice): 命令列發票生成器
+- [lean](/lean): 使用開源引擎本地開發、回測並部署算法交易策略,支持 C# 和 Python
+- [moneyterm](/moneyterm): 一個用於在終端中管理支出和跟蹤預算的 TUI 工具。
+- [mop](/mop): 一個命令列工具，用於在終端中顯示市場和個股信息。
+- [openbb](/openbb): 通過統一 API 將公開、私有和授權來源的金融數據接入 Python、Excel 或自定義應用
+- [portfolio_rs](/portfolio_rs): 用 Rust 編寫的用於管理金融投資組合的命令列工具
+- [ticker](/ticker): 在終端實時追蹤股票、加密貨幣和衍生品價格與持倉
+- [tickrs](/tickrs): 終端中的實時行情數據
+
+### 字體
+
+- [0xProto-Nerd-Font](/0xproto-nerd-font): 0xProto 字體
+- [3270-Nerd-Font](/3270-nerd-font): 3270 字體
+- [Agave-Nerd-Font](/agave-nerd-font): Agave 字體
+- [AnonymousPro-Nerd-Font](/anonymouspro-nerd-font): AnonymousPro 字體
+- [Arimo-Nerd-Font](/arimo-nerd-font): Arimo 字體
+- [AurulentSansMono-Nerd-Font](/aurulentsansmono-nerd-font): AurulentSansMono 字體
+- [BigBlueTerminal-Nerd-Font](/bigblueterminal-nerd-font): BigBlueTerminal 字體
+- [BitstreamVeraSansMono-Nerd-Font](/bitstreamverasansmono-nerd-font): BitstreamVeraSansMono 字體
+- [CascadiaCode-Nerd-Font](/cascadiacode-nerd-font): CascadiaCode 字體
+- [CascadiaMono-Nerd-Font](/cascadiamono-nerd-font): CascadiaMono 字體
+- [CodeNewRoman-Nerd-Font](/codenewroman-nerd-font): CodeNewRoman 字體
+- [ComicShannsMono-Nerd-Font](/comicshannsmono-nerd-font): ComicShannsMono 字體
+- [CommitMono-Nerd-Font](/commitmono-nerd-font): CommitMono 字體
+- [Cousine-Nerd-Font](/cousine-nerd-font): Cousine 字體
+- [D2Coding-Nerd-Font](/d2coding-nerd-font): D2Coding 字體
+- [DaddyTimeMono-Nerd-Font](/daddytimemono-nerd-font): DaddyTimeMono 字體
+- [DejaVuSansMono-Nerd-Font](/dejavusansmono-nerd-font): DejaVuSansMono 字體
+- [EnvyCodeR-Nerd-Font](/envycoder-nerd-font): EnvyCodeR 字體
+- [FantasqueSansMono-Nerd-Font](/fantasquesansmono-nerd-font): FantasqueSansMono 字體
+- [FiraCode-Nerd-Font](/firacode-nerd-font): FiraCode 字體
+- [FiraMono-Nerd-Font](/firamono-nerd-font): FiraMono 字體
+- [GeistMono-Nerd-Font](/geistmono-nerd-font): GeistMono 字體
+- [Go-Mono-Nerd-Font](/go-mono-nerd-font): Go-Mono 字體
+- [Gohu-Nerd-Font](/gohu-nerd-font): Gohu 字體
+- [Hack-Nerd-Font](/hack-nerd-font): Hack 字體
+- [Hasklig-Nerd-Font](/hasklig-nerd-font): Hasklig 字體
+- [HeavyDataMono-Nerd-Font](/heavydatamono-nerd-font): HeavyData 字體
+- [Hermit-Nerd-Font](/hermit-nerd-font): Hermit 字體
+- [IBMPlexMono-Nerd-Font](/ibmplexmono-nerd-font): IBMPlexMono 字體
+- [Inconsolata-Nerd-Font](/inconsolata-nerd-font): Inconsolata 字體
+- [InconsolataGo-Nerd-Font](/inconsolatago-nerd-font): InconsolataGo 字體
+- [InconsolataLGC-Nerd-Font](/inconsolatalgc-nerd-font): InconsolataLGC 字體
+- [IntelOneMono-Nerd-Font](/intelonemono-nerd-font): IntelOneMono 字體
+- [Iosevka-Nerd-Font](/iosevka-nerd-font): Iosevka 字體
+- [IosevkaTerm-Nerd-Font](/iosevkaterm-nerd-font): IosevkaTerm 字體
+- [IosevkaTermSlab-Nerd-Font](/iosevkatermslab-nerd-font): IosevkaTermSlab 字體
+- [JetBrainsMono-Nerd-Font](/jetbrainsmono-nerd-font): JetBrainsMono 字體
+- [Lekton-Nerd-Font](/lekton-nerd-font): Lekton 字體
+- [LiberationMono-Nerd-Font](/liberationmono-nerd-font): LiberationMono 字體
+- [Lilex-Nerd-Font](/lilex-nerd-font): Lilex 字體
+- [MPlus-Nerd-Font](/mplus-nerd-font): MPlus 字體
+- [MartianMono-Nerd-Font](/martianmono-nerd-font): MartianMono 字體
+- [Meslo-Nerd-Font](/meslo-nerd-font): Meslo 字體
+- [Monaspace-Nerd-Font](/monaspace-nerd-font): Monaspace 字體
+- [Monocraft-Nerd-Font](/monocraft-nerd-font): Monocraft 是一款專為太喜歡 Minecraft 的開發者設計的字體
+- [Monofur-Nerd-Font](/monofur-nerd-font): Monofur 字體
+- [Monoid-Nerd-Font](/monoid-nerd-font): Monoid 字體
+- [Mononoki-Nerd-Font](/mononoki-nerd-font): Mononoki 字體
+- [NerdFontsSymbolsOnly-Nerd-Font](/nerdfontssymbolsonly-nerd-font): NerdFontsSymbolsOnly 字體
+- [Noto-Nerd-Font](/noto-nerd-font): Noto 字體
+- [OpenDyslexic-Nerd-Font](/opendyslexic-nerd-font): OpenDyslexic 字體
+- [Overpass-Nerd-Font](/overpass-nerd-font): Overpass 字體
+- [ProFont-Nerd-Font](/profont-nerd-font): ProFont 字體
+- [ProggyClean-Nerd-Font](/proggyclean-nerd-font): ProggyClean 字體
+- [RobotoMono-Nerd-Font](/robotomono-nerd-font): RobotoMono 字體
+- [ShareTechMono-Nerd-Font](/sharetechmono-nerd-font): ShareTechMono 字體
+- [SourceCodePro-Nerd-Font](/sourcecodepro-nerd-font): SourceCodePro 字體
+- [SpaceMono-Nerd-Font](/spacemono-nerd-font): SpaceMono 字體
+- [Terminus-Nerd-Font](/terminus-nerd-font): Terminus 字體
+- [Tinos-Nerd-Font](/tinos-nerd-font): Tinos 字體
+- [Ubuntu-Nerd-Font](/ubuntu-nerd-font): Ubuntu 字體
+- [UbuntuMono-Nerd-Font](/ubuntumono-nerd-font): UbuntuMono 字體
+- [VictorMono-Nerd-Font](/victormono-nerd-font): VictorMono 字體
+- [fnt](/fnt): 適用於字體的缺失字體管理器，適用於 macOS 和 Linux
+- [font-patcher](/font-patcher): Fontforge 是 Windows 的免費（Libre）字體編輯器，Mac OS X 和 GNU+Linux
+- [fontconfig](/fontconfig): Fontconfig 是一個用於配置和自定義字體訪問的庫
+- [fonttools](/fonttools): fontTools 是用 Python 編寫的操縱字體的庫
+- [homebrew-cask-fonts](/homebrew-cask-fonts): 字體桶
+- [iA-Writer-Nerd-Font](/ia-writer-nerd-font): iA-Writer 字體
+
+### IaC
+
+- [arduino-cli](/arduino-cli): Arduino CLI 是一個一體化的解決方案，它提供了 Boards/Library Manager、草圖生成器、板檢測、上傳器以及許多其他工具，這些工具可以通過命令列或機器界面使用任何與 Arduino 兼容的板和平台
+- [augeas](/augeas): Augeas 是一個配置編輯工具
+- [chef](/chef): Chef Infra 是一個功能強大的自動化平台，可將基礎設施轉換為代碼
+- [dagger](/dagger): Dagger 是一個集成平台，從頭到尾協調應用程序到雲的交付
+- [digger](/digger): Digger 是用於 Terraform 和 OpenTofu 的開源 IaC 自動化和協作軟件
+- [flowrs](/flowrs): Apache Airflow 的 TUI 應用,可在終端監控、檢查並觸發 Airflow DAG
+- [flyctl](/flyctl): Flyctl 是 fly.io 的命令列界面
+- [pipeform](/pipeform): pipeform 是 Terraform 運行時 TUI。
+- [pug](/pug): 用於高級 Terraform 用户的 TUI 工具。
+- [puppet](/puppet): Puppet 是太陽系中最強大的配置管理工具
+- [python-openstackclient](/python-openstackclient): OpenStack 的命令列客户端
+- [saltstack](/saltstack): Salt 是世界上最快，最聰明，最可擴展的自動化引擎
+- [tiron](/tiron): Tiron 是一種易於使用的自動化工具，其目標是儘可能快
+- [tuisky](/tuisky): 用於 Bluesky 的 TUI 客户端。
+
+### 輸入法
+
+- [fcitx5](/fcitx5): 小企鵝輸入法是一個支持擴展的輸入法框架
+- [ibus](/ibus): IBus 是一個 Linux/Unix 操作系統的開源輸入框架
+- [im-select](/im-select): 一個命令列工具，用於在 macOS 上切換輸入法
+
+### 日曆 & 備忘錄
+
+- [artui](/artui): 閲讀和追蹤近期 arXiv 論文的小型 TUI
+- [basalt](/basalt): 直接在終端管理 Obsidian 筆記的 TUI 應用
+- [basilk](/basilk): 一個使用最少看板邏輯管理任務的 TUI。
+- [bmm](/bmm): 一個命令列書籤管理器，它將鏈接存儲在本地。
+- [braindrop](/braindrop): Braindrop 是 raindrop.io 書籤服務的基於終端的客户端應用程序
+- [calcure](/calcure): 現代 TUI 日曆和任務管理器，界面可自定義。
+- [calcurse](/calcurse): 一款命令列日曆和日程安排應用。它可以幫助用户追蹤事件、約會和日常任務。
+- [calendar-cli](/calendar-cli): 簡單的命令列 Caldav 客户端，用於添加和瀏覽日曆項目，待辦事項列表項目
+- [dooit](/dooit): 出色的 TUI 待辦事項管理器
+- [dstask](/dstask): Dstask 是一款個人任務追蹤器，旨在幫助你集中注意力。它類似於 Taskwarrior 但使用 git 來同步而不是特殊協議。
+- [fuzpad](/fuzpad): 一個極簡的筆記管理解決方案
+- [gcalcli](/gcalcli): Google 日曆命令列界面
+- [hours](/hours): hours 是一個用於命令列的簡潔的時間跟蹤工具包
+- [kanban-tui](/kanban-tui): 用 Python 編寫的帶有 TUI 的任務管理器
+- [khal](/khal): Khal 是基於標準的 CLI（控制台）日曆程序，能夠通過 vdirsyncer 與 CalDAV 服務器同步
+- [nkt](/nkt): nkt 是一個命令列工具，可幫助您跟蹤和構建筆記、待辦事項列表、習慣等
+- [omm](/omm): 一個基於鍵盤的終端任務管理器。
+- [papis](/papis): Papis 是一個功能強大且高度可擴展的命令列文檔和參考文獻管理工具。
+- [plann](/plann): 簡單的命令列 CalDAV 客户端，可以添加日曆事件、瀏覽議程和進行任務管理
+- [pueue](/pueue): Pueue 是一個命令列任務管理工具，用於順序執行和並行執行長時間運行的任務
+- [taskbook](/taskbook): 命令列棲息地的任務、看板和註釋
+- [taskwarrior-tui](/taskwarrior-tui): Taskwarrior 的終端用户界面
+- [taskwarrior](/taskwarrior): Taskwarrior 是一個具有多種特性的命令列任務列表管理實用程序
+- [td-cli](/td-cli): 一個命令列待辦事項管理器
+- [tui-journal](/tui-journal): 一個在終端中書寫、管理和組織筆記的工具。
+- [yatto](/yatto): 命令列下版本可控的交互式待辦清單
+- [zeit](/zeit): 用於跟蹤任務和項目所花費時間的命令列工具
+
+### 編程語言
+
+- [amber](/amber): 可編譯為 Bash 的編程語言
+- [arturo](/arturo): arturo 編程語言
+- [bestline](/bestline): ANSI X3.64 標準的電傳命令會話庫
+- [cedar](/cedar): Cedar 是一種將權限定義為策略的語言，它描述了誰應該有權訪問什麼。它還是評估這些策略的規範
+- [cosmopolitan](/cosmopolitan): 一次構建處處運行的 C 庫
+- [crates-tui](/crates-tui): crates-tui 是一個基於 Ratatui 的、用於 crates.io 的簡潔終端用户界面瀏覽器。
+- [crystal](/crystal): Crystal 是人類和計算機的語言
+- [cue](/cue): CUE 是一門開源語言，有豐富的 API 和 工具鏈。可以用於定義、生成以及校驗各種各樣的數據：配置、API、資料庫結構、代碼等等，應有盡有
+- [d2](/d2): D2 是一個將文本轉換為圖表的圖表腳本語言，它代表了聲明性圖表
+- [dart-sass](/dart-sass): 將 Sass 編譯為 CSS
+- [dart-sdk](/dart-sdk): Dart 是一種客户端優化的語言，用於在任何平台上開發快速應用程序
+- [duktape](/duktape): Dukape 是一個可嵌入的 Javascript 引擎，側重於可移植性和緊湊的內存佔用
+- [erlang](/erlang): Erlang 是一種編程語言，用於構建對高可用性有要求的大規模可擴展軟實時系統
+- [go](/go): Go 是一種開源編程語言，它使得構建簡單、可靠和高效的軟件變得非常容易
+- [gop](/gop): Go+ 編程語言旨在工程、STEM 教育和數據科學領域應用。
+- [groovy](/groovy): Groovy 是用於 JVM 平台的一種強大的多方面編程語言
+- [haskell-language-server](/haskell-language-server): 通過語言服務器(LSP)對 haskell-ide 的官方支持
+- [haskell-stack](/haskell-stack): Stack 是一個用於開發 Haskell 項目的跨平台程序，適用於新手和有經驗的 Haskeller
+- [jart-zsh](/jart-zsh): 支持真正可移植可執行文件的 zsh 補丁版本
+- [java](/java): Java 是一種編程語言和計算平台，由 Sun Microsystems 於 1995 年首次發佈
+- [julia](/julia): Julia 是一種高性能，動態，多範式的編程語言，它專注於數值計算和數據分析。Julia 有着簡潔的語法，強大的多重派發機制，豐富的內置類型和函數，以及易於擴展的特性。Julia 也支持並行，分佈式，元編程等編程風格。
+- [kaitai](/kaitai): Kaitai 結構是一種特定領域的語言（DSL），其設計為一個特定任務：處理任意二進制格式
+- [kotlin](/kotlin): Kotlin 是一種現代但已經成熟的編程語言，旨在讓開發人員更快樂
+- [libc-test](/libc-test): musl libc 的測試套件——驗證 C 庫實現正確性的迴歸測試集。
+- [lua](/lua): Lua 是一種強大、高效、輕量級、可嵌入的腳本語言。它支持過程式編程、面向對象編程、函數式編程、數據驅動編程和數據描述。
+- [mawk](/mawk): Mawk 是 AWK 編程語言的解釋器。
+- [melt](/melt): melt 是一個用於開發 GCC 擴展的領域特定語言，它是一個 Lisp 方言，可以編譯成 C 代碼。melt 可以讓你用 Lisp 語法來編寫中間端的優化和分析過程，例如靜態單賦值形式、控制流圖、數據流分析等。
+- [moonbit](/moonbit): MoonBit 是一個用於雲計算和邊緣計算的 WebAssembly 端到端的編程語言工具鏈
+- [morton](/morton): Morton 編碼（Z 階曲線）庫——把多維座標映射成一維，加速空間索引與範圍查詢。
+- [php](/php): PHP 解釋器（PHP 是一種流行的通用腳本語言，特別適合 Web 開發。）
+- [pledge](/pledge): 通過 SECCOMP BPF 和 Landlock LSM 將 OpenBSD API 移植到 Linux 用户態
+- [python](/python): Python 是一種結合瞭解釋性、編譯性、互動性和麪向對象的腳本語言
+- [python3-venv](/python3-venv): python3 的 venv 模組（默認 python3 版本）
+- [python3](/python3): Python 是一種結合瞭解釋性、編譯性、互動性和麪向對象的腳本語言
+- [ruby](/ruby): Ruby 是一種解釋型的面向對象編程語言，常用於 Web 開發。
+- [rust](/rust): 一門賦予每個人構建可靠且高效軟件能力的語言
+- [scala](/scala): 一種強大的靜態類型高級通用編程語言，支持面向對象編程和函數式編程。
+- [sectorlisp](/sectorlisp): 在引導扇區中引導 LISP
+- [tinygo](/tinygo): 適用於小型場景的 Go 編譯器
+- [wakatime-cli](/wakatime-cli): WakaTime 致力於使每個程序員的時間跟蹤完全自動化
+- [wolfram](/wolfram): Wolfram 語言是一種高度發展的基於知識的語言，它集合了大量編程模式，並且使用獨特的符號編程理念，以對基本編程概念增加靈活度.
+- [xgo](/xgo): XGo 是第一個將軟件工程整合為統一整體的 AI 原生編程語言
+- [zig](/zig): Zig 是一個通用的編程語言和工具鏈，用於維護穩健、高效和可重用的軟件
+- [blink-isystem](/blink-isystem): Blink 虛擬機兼容的 Musl Libc / Linux Kernel 頭文件子集——把與 Blink 不兼容的 API 註釋掉，供 Blink 使用。
+- [chessy](/chessy): 趣味性玩具國際象棋引擎,僅供娛樂
+- [hiptext](/hiptext): 將圖像轉為文本,效果優於 caca/aalib
+- [json.cpp](/json.cpp): 面向經典 C++ 的 JSON 庫
+- [jtckdint](/jtckdint): C23 帶檢查的算術運算
+- [landlock-make](/landlock-make): 更輕鬆地為 GNU Make 提供沙箱支持
+- [tensorflow-makefile](/tensorflow-makefile): 用純 Makefile 構建 TensorFlow 1.10 靜態庫（無需 Bazel），適合嵌入與交叉編譯。
+- [gosip](/gosip): 面向公共交換電話網絡(PSTN)的工具
+- [fabulous](/fabulous): 讓 Python 程序在終端打印彩色文字、風格化 ASCII 藝術與位圖，並自帶一種「瞬時日誌」讓 verbose 輸出不再淹沒 WARNING。
+
+### JavaScript/TypeScript
+
+- [angular](/angular): 用於直接從命令 shell 初始化、開發、搭建和維護 Angular 應用程序的 CLI
+- [biome](/biome): Biome 是一個用於 Web 項目的高性能工具鏈，旨在為開發者提供維護項目的工具
+- [bun](/bun): 一個快速的多合一 JavaScript 運行時
+- [concurrently](/concurrently): 並行運行 npm 命令
+- [deno](/deno): Deno 是一個 JavaScript、TypeScript 和 WebAssembly 運行時，具有安全的默認設置和出色的開發人員體驗
+- [eslint](/eslint): ESLint 是一個識別和報告 ECMAScript/JavaScript 代碼中的模式的工具
+- [fnm](/fnm): 快速簡單的 Node.js 版本管理器，用 Rust 構建
+- [hint](/hint): 一個可自定義的 linting 工具，通過檢查代碼的最佳實踐和常見錯誤，幫助您提高網站的可訪問性、速度、跨瀏覽器兼容性等
+- [lazynpm](/lazynpm): 一個簡單的 npm 命令 TUI
+- [lynx-cli](/lynx-cli): Lynx 是一個使用 Javascript 來編寫 Android 和 iOS 原生應用的框架
+- [node](/node): 一個異步事件驅動的 JavaScript 運行時
+- [nodemon](/nodemon): nodemon 是一個 Node.js 開發工具，當代碼文件發生變化時，它會自動重啓 Node.js 應用，幫助開發者提升開發效率
+- [np](/np): 更好的 npm 發佈
+- [nvm](/nvm): nvm 是 Node.js 的版本管理器，設計為按用户安裝並按 shell 調用
+- [parcel](/parcel): Parcel 是一個零配置的網絡構建工具
+- [pm2](/pm2): Node.js 應用程序的生產流程管理器，具有內置負載均衡器
+- [release-it](/release-it): 自動化版本控制和包發佈
+- [taze](/taze): npm 依賴升級管理工具
+- [ts-node](/ts-node): Node.js 的 TypeScript 執行和 REPL
+- [tsx](/tsx): 一個用於無縫運行 TypeScript 和 ESM 的 CLI（tsx 是一個獨立的二進制文件，設計用於替代 node）
+- [volta](/volta): Volta 是一種管理 JavaScript 命令列工具的簡單方法
+
+### Perl/Raku
+
+- [cpan](/cpan): 免費、開放的 API，可滿足您想了解的有關 CPAN 的所有信息
+- [cpanminus](/cpanminus): 從 CPAN 獲取、解壓縮、構建和安裝模組
+- [exiftool](/exiftool): 用於讀取和寫入 EXIF 元數據的 Perl 庫
+- [perl](/perl): 一種通用腳本語言，具有強大的文本處理和正則表達式功能
+- [podlators](/podlators): 安裝 podlators
+- [raku](/raku): 一種通用的、漸進式類型的編程語言，支持多重編程範式
+
+### Python
+
+- [black](/black): 毫不妥協的 Python 代碼格式化程序
+- [bowler](/bowler): Bowler 是在語法樹級別操縱 python 的重構工具
+- [cask](/cask): Emacs 的項目管理工具
+- [click-man](/click-man): 自動生成 python click 應用程序的手冊頁
+- [co-op-translator](/co-op-translator): Co-op Translator 是一個 Python 包，旨在使用先進的大語言模型 ( LLM ) 技術和 Azure AI 服務自動為您的項目進行多語言翻譯。
+- [cookiecutter](/cookiecutter): 一個命令列實用程序，可從 cookiecutter（項目模板）創建項目
+- [copier](/copier): 用於渲染項目模板的庫和命令列實用程序
+- [cruft](/cruft): 用於將打包和構建項目所必需的內容與其他代碼分開（基於 CookieCutter）
+- [doit](/doit): 任務運行器和構建工具
+- [edencommon](/edencommon): Edencommon 是 Meta 源代碼控制系統工具（EdenFS 和 Watchman）的共享庫
+- [face_recognition](/face_recognition): 世界上最簡單的 Python 和命令列面部識別 API
+- [flit](/flit): Flit 是一種將 Python 包和模組放在 PyPI 上的簡單方法
+- [hatch](/hatch): 現代、可擴展的 Python 項目管理
+- [howdoi](/howdoi): 通過命令列即時編碼答案
+- [invoke](/invoke): 用於管理面向 shell 的子進程並將可執行 Python 代碼組織成 CLI 可調用任務的工具
+- [isort](/isort): 用於對導入進行排序的 Python 實用程序/庫
+- [marimo](/marimo): Marimo 是一款響應式 Python 筆記本：運行單元格可與 UI 元素交互，marimo 會自動更新依賴於它的單元格（或將其標記為過時單元格），從而保持代碼和輸出的一致性。marimo 筆記本以純 Python 格式存儲，可作為腳本執行，也可作為應用程序部署。
+- [miniconda](/miniconda): Anaconda Distribution 的精簡版本，包含 `conda`、`Python` 以及少量的軟件包，適用於數據科學和機器學習領域
+- [monkeytype](/monkeytype): 一個 Python 庫，通過收集運行時類型生成靜態類型註釋
+- [mypy](/mypy): 一個可選的靜態類型檢查器，它將 Python 代碼轉換為有效的 Python 3.5+代碼，使用類型註釋或類型推斷來幫助發現代碼中的錯誤
+- [norwegianblue](/norwegianblue): CLI 顯示許多產品的生命週期結束日期。如 Python、Ubuntu、Centos。
+- [pdm](/pdm): pdm 是一個 Python 依賴管理工具，可以讓你使用 pyproject.toml 文件來管理項目的依賴和包。它支持多版本的 Python，虛擬環境，插件系統等功能。（python 版本 3.7 或更高版本）
+- [pipx](/pipx): 在隔離環境中安裝和運行 Python 應用程序
+- [poetry](/poetry): python 包和依賴管理工具 (python 3.8+)
+- [poppler-qt5](/poppler-qt5): 針對 libpoppler-qt5 的 Python 綁定，其目標是完整性和主動維護
+- [prospector](/prospector): Prospector 是一個分析 Python 代碼並輸出有關錯誤、潛在問題、違反約定和複雜性的信息的工具
+- [pycairo](/pycairo): Pycairo 是一個為 cairo 圖形庫提供綁定的 Python 模組
+- [pyenv](/pyenv): pyenv 用於安裝 pyenv
+- [pygments](/pygments): Pygments 是用 Python 編寫的通用語法高亮工具
+- [pylint](/pylint): Pylint 是 Python 2 或 3 的靜態代碼分析器
+- [pyqt-builder](/pyqt-builder): PyQt 構建器是用於 PyQt 和擴展 PyQt 的項目的符合 PEP 517 的構建系統
+- [pyre-check](/pyre-check): Pyre 是符合 PEP 484 的 Python 的表現類型檢查器
+- [pyspark](/pyspark): Spark 是一個用於大規模數據處理的統一分析引擎
+- [pytest](/pytest): Pytest 框架使得編寫小型的、可讀的測試變得容易，並且可以擴展以支持應用程序和庫的複雜功能測試
+- [python-lsp-server](/python-lsp-server): Python 3.8 + 語言服務器協議的實現
+- [pytype](/pytype): Python 代碼的靜態類型分析器，檢查並推斷 Python 代碼的類型 - 無需類型註釋
+- [rebound-cli](/rebound-cli): 拋出異常時立即獲取 Stack Overflow 結果的命令列工具
+- [rebound](/rebound): REBOUND 是一個 N-body 積分器，即一個軟件包，用於計算粒子在引力作用下的運動。
+- [rye](/rye): 一個全面的 Python 項目和包管理解決方案
+- [scons](/scons): SCons 是一個開源軟件構建工具
+- [sip](/sip): SIP 是一個非常容易為 C 和 C + + 庫創建 Python 綁定的工具
+- [try](/try): try 是一個易於使用的 CLI 工具，可以嘗試 Python 軟件包
+- [twine](/twine): Twine 是一個將 Python 包發佈到 PyPI 和其他存儲庫的實用程序
+- [uv](/uv): 一個用 Rust 開發的極其快速的 Python 包和項目管理器
+- [virtualenv](/virtualenv): Viralenv 是創建獨立 Python 環境的工具
+- [vulture](/vulture): 查找無效的 Python 代碼
+- [wemake-python-styleguide](/wemake-python-styleguide): wemake-python-styleguide 實際上是一個 flake8 插件，其中包含一些其他插件作為依賴項
+
+### 庫
+
+- [apr-util](/apr-util): Apache 可移植運行時庫
+- [apr](/apr): Apache 可移植運行時項目的任務是創建和維護軟件庫，為基礎平台特定的實現提供可預測和一致的接口
+- [at-spi2-atk](/at-spi2-atk): 根據 libatspi2API 實現 ATK 接口
+- [at-spi2-core](/at-spi2-core): At-spi2-core 是一個輔助技術服務供應介面，它提供了兩個功能: 一組用於可訪問性的 DBus 接口，以及一個用於使用這些接口的 C 語言綁定
+- [c-ares](/c-ares): c-ares 是一個用於異步 DNS 請求(包括名稱解析)的 C 庫
+- [capstone](/capstone): Capstone 是一個輕量級的多平台、多體系結構的拆卸框架
+- [dotnet-sdk](/dotnet-sdk): .NET 是免費的、開源的、跨平台的框架，用於構建新式應用和強大的雲服務
+- [eigen](/eigen): eigen 特徵是線性代數的 C ++模板庫：矩陣，向量，數值求解器和相關算法
+- [fbthrift](/fbthrift): Thrift 是一種用於服務通信的序列化和 RPC 框架
+- [folly](/folly): Folly 是一個由 C++ 14 組件構成的庫，其設計考慮到了實用性和效率
+- [graphene](/graphene): 圖形數據類型的薄層
+- [iconv](/iconv): Erlang / Elixir 的快速編碼轉換庫
+- [jansson](/jansson): Jansson 是一個用於編碼、解碼和操作 JSON 數據的 C 庫
+- [libaec](/libaec): 自適應熵編碼庫
+- [libb2](/libb2): C 庫提供了 BLAKE2b，BLAKE2s，BLAKE2bp，BLAKE2sp
+- [libbsd](/libbsd): 來自 BSD 系統的實用程序函數
+- [libdrm](/libdrm): libdrm 是一個用户空間庫，用於在 Linux、BSD 和其他支持 ioctl 接口的操作系統上訪問 DRM（直接渲染管理器）
+- [libfido2](/libfido2): Libfido2 提供庫功能和命令列工具，用於通過 USB 或 NFC 與 FIDO 設備通信，並驗證證明和斷言簽名
+- [liblinear](/liblinear): Liblinear 是具有數百萬個實例和功能的數據的線性分類器
+- [libslirp](/libslirp): Libslirp 是一個用户模式的網絡庫，由虛擬機、容器或各種工具使用
+- [libsrtp](/libsrtp): libSRTP 提供安全實時傳輸協議 （SRTP）、通用安全轉換 （UST） 和支持加密內核的實現。SRTP API 記錄在 include/srtp.h 中，庫位於 libsrtp2.a 中（編譯後）
+- [mpdecimal](/mpdecimal): Mpdecal 是一個用於正確舍入任意精度十進制浮點運算的包
+- [mvfst](/mvfst): mvfst 是 Facebook 在 C++ 中實現 IETF QUIC 協議的客户端和服務器
+- [rasti](/rasti): Rasti 是一個輕量級的 MVC 庫，用於構建快速、響應式的用户界面。
+- [rome](/rome): Rome 是用於 JavaScript、 TypeScript、 JSON、 HTML、 Markdown 和 CSS 的格式化程序、行程序、捆綁包和更多程序
+- [shared-mime-info](/shared-mime-info): Share-MIME-info 是一個純 Ruby 庫，用於訪問標準/share-MIME-info-spec 上的 Freedesktop 提供的 MIME 信息資料庫
+- [wangle](/wangle): Wangle 是一個可以輕鬆構建協議、應用程序客户端和應用服務器的庫
+
+### 校驗工具
+
+- [alex](/alex): alex 幫助您找到性別偏好、兩極分化、種族相關、宗教不顧及其他不平等的措辭
+- [aspell](/aspell): GNU Aspell 是一個自由和開源的拼寫檢查器，旨在最終取代 Ispell
+- [ast-grep](/ast-grep): ast-grep(sg) 是一個快速、多語言的工具，用於大規模的代碼結構化搜索、 lint 和重寫
+- [cspell](/cspell): CSpell 代碼拼寫檢查器
+- [didyoumean](/didyoumean): DidYouMean（或 dym）是一個用 Rust 編寫的命令列拼寫校正器，利用 Damerau-Levenshtein 距離的簡化版本
+- [dotenv-linter](/dotenv-linter): dotenv-linter 可以檢查/修復/比較 .env 文件是否存在可能導致應用程序故障的問題
+- [dprint](/dprint): 用 Rust 編寫的可插入且可配置的代碼格式化平台
+- [emmyluacodestyle](/emmyluacodestyle): 快速、強大且功能豐富的 Lua 格式化和檢查工具
+- [flake8](/flake8): flake8 是一個 python 工具，它將 pycodestyle、pyflakes、mccabe 和第三方插件粘合在一起，用於檢查某些 python 代碼的風格和質量
+- [gofumpt](/gofumpt): 更為嚴格的 gofumpt
+- [golangci-lint](/golangci-lint): golangci-lint 是一個快速的 Go linter 運行器
+- [lint-staged](/lint-staged): 在 git 暫存文件上運行 linters
+- [oxlint](/oxlint): Oxlint 旨在捕獲錯誤或無用的代碼，默認情況下不需要任何配置
+- [prettier](/prettier): Prettier 是一個固執, 嚴格的代碼格式化工具
+- [ruff](/ruff): 一個非常快的 Python linter 和代碼格式化程序
+- [rum](/rum): 列出、搜索並運行 package.json 腳本的 TUI
+- [sqlfmt](/sqlfmt): SQL 的格式化工具
+- [stylua](/stylua): Lua 5.1、5.2、5.3、5.4、LuaJIT 和 Luau 的確定性代碼格式化程序，使用 full-moon 構建
+- [vale](/vale): 文本質量檢查工具（類似代碼的 linting），用於在寫作過程中識別和修復文本中的問題，比如語法錯誤、風格問題、一致性和標準性問題等
+- [yapf](/yapf): Python 文件的格式化程序
+
+### 日誌
+
+- [bartib](/bartib): Bartib 是一個易於使用的命令列時間跟蹤工具
+- [fblog](/fblog): 查看 json 日誌文件的小工具
+- [goaccess](/goaccess): GoAccess 是一種開源實時網絡日誌分析儀和交互式查看器，它在 *nix 系統中或通過瀏覽器中運行
+- [hl](/hl): 快速強大的日誌查看與處理工具,將 JSON 或 logfmt 日誌轉為清晰的可讀格式
+- [lazyjournal](/lazyjournal): 用於顯示來自 journalctl、文件系統、Docker、Podman 和 Kubernetes Pod 的日誌的 TUI。
+- [lnav](/lnav): 日誌文件導航器 lnav 是終端的高級日誌文件查看器
+- [loggo](/loggo): l'oGGo（Log & Go）是一款功能豐富的終端用户界面（TUI）應用，由 Golang 編寫，利用終端的強大功能來解析基於 JSON 的日誌流。
+- [logria](/logria): 一個強大的 CLI 工具，可以將日誌聚合放在您的指尖。
+- [logss](/logss): 簡單的日誌分割 CLI
+- [rhit](/rhit): Nginx 日誌探索器。
+- [tailspin](/tailspin): 日誌文件熒光筆
+- [toolong](/toolong): 一個終端應用程序，用於查看、跟蹤、合併和搜索日誌文件（以及 JSONL）。
+
+### Mac
+
+- [mackup](/mackup): 用於保持應用程序設置同步 (OS X/Linux)
+- [macli](/macli): 面向 AI agent 的 macOS 系統工具。Swift 原生 Apple framework，JSON/TSV 輸出 —— SMC 傳感器、流式監控、EventKit 日曆/提醒、TTS/通知
+- [maclisten](/maclisten): 輕量 macOS 語音轉文字（ASR）CLI —— ljh-sh agent IO 棧的「耳朵」層。原生 Speech 框架，多語言自動選擇，流式/文件轉錄，緊湊 JSON 輸出
+- [macmlx](/macmlx): macOS 本地大模型 CLI —— ljh-sh agent IO 棧的「推理/大腦」層。基於 Apple MLX 框架設備端運行 MLX 模型與 LoRA adapter；FIFO daemon 常駐模型；緊湊 JSON 輸出。隱私不離機，省 API 費用
+- [macvision](/macvision): 面向 AI agent 的 macOS Vision CLI —— ljh-sh agent IO 棧的「眼睛」層。把任意圖像變成 agent 友好的 JSON：多語言 OCR、人臉/條碼/文檔檢測、分類、顯著性、特徵指紋。設備端運行，隱私不離機
+- [mas](/mas): 專為 Mac App Store 設計的命令列界面，用於編寫腳本和自動化操作
+- [mole](/mole): 在終端深度清理、卸載應用、優化系統、分析磁盤佔用並實時監控 Mac
+- [pumas](/pumas): 用於監控 Apple Silicon Mac 的 TUI 電源使用情況監控工具
+
+### Markdown/HTML
+
+- [decktape](/decktape): DeckTape 是用於 HTML 的高質量 PDF 導出程序
+- [doctave](/doctave): Doctave 是一個固執己見的文檔站點生成器，可以將 Markdown 文件轉換為漂亮的開發人員文檔站點
+- [frogmouth](/frogmouth): 使用 Textual 構建的終端 Markdown 查看器/瀏覽器
+- [hike](/hike): Hike 是終端的 Markdown 瀏覽器。
+- [marked](/marked): markdown 處理器和編譯器
+- [markitdown](/markitdown): 用於將文件和辦公文檔轉換為 Markdown 的 Python 工具
+- [marp-cli](/marp-cli): 用於基於 Marp 和 Marpit 的轉換器的 CLI 界面
+- [mdcat](/mdcat): 在終端中顯示 markdown 文檔
+- [mdfried](/mdfried): 終端中的 Markdown 查看器,支持渲染圖片和大號標題
+- [mdtsql](/mdtsql): 執行 SQL 查詢並將結果轉換為 Markdown 表的 CLI 工具
+- [mdtt](/mdtt): 用於編輯 markdown 表格的 TUI
+- [mermaid-ascii](/mermaid-ascii): 在終端中渲染 Mermaid 圖表
+- [minify](/minify): Minify 是一個用 Go 編寫的迷你包。它提供了 HTML5、 CSS3、 JS、 JSON、 SVG 和 XML 小型化程序以及實現任何其他小型化程序的接口
+- [monolith](/monolith): 用於將完整的網頁保存為單個 HTML 文件的 CLI 工具
+- [readability-cli](/readability-cli): Firefox Reader CLI，用於消除 HTML 頁面不必要的內容，僅顯示核心內容
+- [rucola](/rucola): 一個基於終端的 Markdown 筆記管理器，專為 Zettelkasten 風格的筆記系統而設計。
+- [rumdl](/rumdl): rumdl 是 Rust 編寫的 Markdown 檢查和格式化工具，幫助你自動發現並修復文檔問題。
+- [stylelint](/stylelint): css 代碼分析校驗工具，用於查找並修復 CSS 代碼中的問題
+- [zoetic](/zoetic): 使用網絡攝像頭進行 Markdown 演示
+
+### 多媒體
+
+- [BBDown](/bbdown): 一款命令列式嗶哩嗶哩下載器
+- [LocalAI](/localai): 開源 AI 引擎,可在任意硬件上運行 LLM、視覺、語音、圖像、視頻等各類模型,無需 GPU
+- [agg](/agg): asciinema gif 生成器
+- [alsa-lib](/alsa-lib): 為 Linux 操作系統提供音頻和 MIDI 功能
+- [aom](/aom): 用於編碼和解碼 AV1 視頻流的編解碼器庫
+- [asak](/asak): 一個用 Rust 編寫的帶有 TUI 的跨平台音頻錄製/播放 CLI 工具
+- [ascii-image-converter](/ascii-image-converter): 用於將圖像轉換為 ascii art 並在控制台上打印
+- [asciinema](/asciinema): 終端會話錄製器、直播器和播放器
+- [beets](/beets): Beets 是專為音樂迷打造的媒體庫管理系統
+- [bili_douyin_xhs_uploader](/bili_douyin_xhs_uploader): 國內視頻網站的 uploader,用來批量上傳視頻
+- [cairo](/cairo): Cairo 是一個支持多種輸出設備的 2D 圖形庫
+- [carbon-now-cli](/carbon-now-cli): Carbon 可讓您創建並分享源代碼的精美圖像
+- [carbonyl](/carbonyl): Carbonyl 是一款基於 Chromium 的瀏覽器，可在終端中運行
+- [castero](/castero): castero 是用於終端的 TUI 播客客户端。
+- [cava](/cava): Cava 是一個用於終端或桌面的條形頻譜音頻可視化工具（SDL）。
+- [cavif](/cavif): AVIF 圖像的編碼器/轉換器
+- [chafa](/chafa): Chafa 是一個命令列工具，能夠將圖像數據（包括動畫 GIF）轉換為適合在終端顯示的圖形格式或 ANSI/Unicode 字符藝術。
+- [cmus](/cmus): cmus 是一個小巧、快速且功能強大的控制台音樂播放器，適用於類 Unix 操作系統。
+- [code2flow](/code2flow): 將 Python 和 JavaScript 代碼轉換為 DOT 流程圖
+- [cwebp](/cwebp): WebP 編碼器工具
+- [diagon](/diagon): 交互式 ASCII 藝術圖表生成器
+- [doitlive](/doitlive): doitlive 是終端中實時演示的工具
+- [draw](/draw): SVG 圖表生成服務 / 庫 / CLI，支持 pie、bar、hbar、line、area、radar、gauge、scatter、combo、sankey、qr 共 11 種圖表，所有入口共享同一參數
+- [editly](/editly): Editly 是使用 Node.js 和 ffmpeg 進行聲明性 NLE（非線性視頻編輯）的工具和框架Editly 允許您以編程方式輕鬆地從一組剪輯、圖像、音頻和標題創建視頻，並具有平滑的過渡和疊加的音樂
+- [epsilon](/epsilon): EPSILON 是一種強大的開源小波圖像壓縮器
+- [feh](/feh): 圖像查看器和目錄管理器
+- [ffmpeg](/ffmpeg): ffmpeg 是用於處理音頻、視頻、字幕和相關元數據等多媒體內容的庫和工具的集合
+- [gallery-dl](/gallery-dl): 用於從多個圖像託管站點下載圖像庫和集合的命令列工具
+- [gifski](/gifski): 基於 libimagequant (pngquant) 的 GIF 編碼器
+- [gowall](/gowall): 一個可以將圖像轉換為你喜歡的任何配色方案/調色板的工具。
+- [graniet-llm](/graniet-llm): Rust 庫與 CLI 工具,以單一可擴展 API 統一併編排多個 LLM、Agent 與語音後端
+- [icloudpd](/icloudpd): iCloud Photos Downloader 是一個從 iCloud 下載照片的命令列工具
+- [imgcat](/imgcat): 在終端中顯示圖像和 GIF
+- [imgp](/imgp): 用於 JPEG 和 PNG 圖像的命令列圖像調整器和旋轉器
+- [jLink](/jlink): jLink 是在 Linux 上管理 Jabra 耳機和適配器的終極解決方案。
+- [kbt](/kbt): 終端中的鍵盤測試器
+- [kew](/kew): 命令列音樂播放器
+- [magick](/magick): magick 用於顯示、轉換和編輯光柵圖像和矢量圖像文件
+- [mermaid-cli](/mermaid-cli): Mermaid 庫的命令列工具，用於在命令列中生成流程圖、時序圖、甘特圖等各種類型的圖表
+- [mlbt](/mlbt): MLB Stats API 的終端界面,查看比分、戰績和數據,甚至能在終端看棒球比賽
+- [musikcube](/musikcube): C++ 編寫的跨平台終端音樂播放器、音頻引擎、元數據索引器和服務器
+- [mystmd](/mystmd): Myst 是一個由開源，社區驅動工具組成的生態系統，旨在徹底改變科學交流
+- [nasa-cli](/nasa-cli): NASA 每日天文圖片的 CLI
+- [ncspot](/ncspot): ncspot 是一個基於 ncurses 的 Spotify 客户端，使用 Rust 編寫，並依賴 librespot 庫。
+- [ocrmypdf](/ocrmypdf): 用於將 PDF 文檔中的圖像文本轉換為可搜索文本（OCR）的開源工具
+- [pageres-cli](/pageres-cli): 以各種分辨率捕獲網站的屏幕截圖
+- [pdfcpu](/pdfcpu): pdfcpu 是一個用 Go 編寫的支持加密的 PDF 處理庫
+- [pdfminer](/pdfminer): PDFMiner 是 PDF 文檔的文本提取工具
+- [pls](/pls): 為專業人士打造的更美觀、更強大的 ls(1)
+- [powersession](/powersession): 基於 Windows 偽控制台 (ConPTY) 的 asciinema Windows 移植版
+- [pspdfutils](/pspdfutils): PSUtils 是一套用於操作 PDF 和 PostScript 文檔的實用程序
+- [pysentation](/pysentation): pysentation 是一個用於顯示 Python 演示文稿的命令列界面（CLI）。
+- [qpdf](/qpdf): 用於轉換和檢查 PDF 文件的工具
+- [rustel](/rustel): Strudel 模式語言的原生 Rust 引擎：在終端裏現場編程做音樂
+- [silicon](/silicon): 創建您的代碼美麗圖像
+- [silk](/silk): 微信 SILK 語音轉換器——單個 Rust 二進制，無 Python 依賴；SILK 與 WAV/MP3/Opus/AAC 互轉、格式探測、批量處理
+- [slides](/slides): 基於終端的演示工具
+- [spotify-tui](/spotify-tui): 一個用 Rust 編寫的終端版 Spotify 客户端。
+- [spotui](/spotui): spotui 是一個在終端中運行的 Spotify 客户端。
+- [stego](/stego): stego 是一把隱寫瑞士軍刀
+- [streamtop](/streamtop): streamtop 是用 Rust 寫的 TUI/CLI，監控 HLS、DASH、IPTV 與 WHEP 流：線纜探測、TR 101 290、SCTE-35、linter 評分、Prometheus 指標與 CI 友好的 JSON 摘要。
+- [terminal-image-cli](/terminal-image-cli): 在終端中顯示圖像
+- [termsvg](/termsvg): 記錄，共享和導出您的終端作為一個動畫 SVG 圖像
+- [themer](/themer): 可定製的編輯器、終端、壁紙等主題生成器。
+- [tinify](/tinify): Node.js 客户端調用 Tinify (壓縮圖像) API。
+- [tintin](/tintin): TinTin++（又稱 tt++）是一款免費的 MUD 客户端，支持 Android、iOS、Linux、Mac OS X 和 Windows。
+- [vhs](/vhs): 命令列錄製工具，用於將終端的操作過程錄製成視頻文件
+- [video-to-ascii](/video-to-ascii): 一個簡單的 python 包，用於使用 ASCII 字符在終端中播放視頻
+- [whisper](/whisper): 基於大規模弱監督的穩健語音識別
+- [wiremix](/wiremix): 面向 PipeWire 的簡潔 TUI 音頻混音器
+- [yewtube](/yewtube): yewtube 是一個基於終端的 YouTube 播放器和下載器。
+
+### 自然語言
+
+- [deepl](/deepl): 用於 DeepL 語言翻譯 API 的官方 Python 庫
+- [fanyi](/fanyi): 中英文翻譯工具，由 youDao/iciba/ChatGPT 提供支持
+- [franc-cli](/franc-cli): 用於檢測文本自然語言的 CLI
+- [jieba](/jieba): 結巴中文分詞 做最好的 Python 中文分詞組件
+- [nltk](/nltk): NLTK（自然語言工具包）是一套開源 Python 模組、數據集和教程，支持自然語言處理的研究和開發。
+- [pypinyin](/pypinyin): 將漢字轉為拼音。可以用於漢字注音、排序、檢索
+
+### 網絡
+
+- [adguardian-term](/adguardian-term): 面向 AdGuard Home 實例的終端實時流量監控與統計工具
+- [aim](/aim): 一個帶有恢復功能的命令列下載/上傳工具。
+- [aria2](/aria2): 一款功能強大的命令列下載工具。它支持同時下載多個文件，並能夠從多個來源獲取數據，以提供更快的下載速度
+- [asn](/asn): ASN 查詢工具和 Traceroute（路由跟蹤）服務器。
+- [bandwhich](/bandwhich): bandwhich 是一個通過進程、連接和遠程 IP/主機名顯示當前網絡利用率的 CLI 實用程序
+- [benthos](/benthos): Benthos 是一個聲明性的數據流服務，通過簡單的、鏈式的、無狀態的處理步驟解決了大量的數據工程問題
+- [bmon](/bmon): 帶寬監控和速率估計器
+- [bore-cli](/bore-cli): Rust 編寫的 TCP 隧道工具
+- [bore](/bore): 一個簡單的 CLI 工具，用於建立到本地主機的隧道
+- [brook](/brook): 一個跨平台可編程網絡工具
+- [buf](/buf): protobuf 的 CLI 工具
+- [certbot](/certbot): Certbot 是 EFF 的工具，用於從 Let's Encrypt 獲取證書並（可選）在您的服務器上自動啓用 HTTPS
+- [chiko](/chiko): 終端中極致優雅的 gRPC 客户端
+- [chisel](/chisel): 基於 HTTP 的快速 TCP/UDP 隧道
+- [cidr](/cidr): 簡化 IPv4/IPv6 CIDR 前綴管理,支持計數、重疊檢查、解釋與細分
+- [cloudflare-speed-cli](/cloudflare-speed-cli): 通過 Cloudflare 進行網絡測速的 CLI
+- [copyparty](/copyparty): 便攜式文件服務器，具有加速可恢復上傳、重複數據刪除、WebDAV、FTP、TFTP、零配置、媒體索引器、縮略圖++ 等功能，全部包含在一個文件中，無依賴項
+- [craftql](/craftql): 一個命令列工具，用於可視化 GraphQL 模式，並將圖形數據結構輸出為 Graphviz 的.dot 格式
+- [curl](/curl): 一個使用 URL 語法傳輸數據的命令列工具
+- [curlie](/curlie): Curlie 是 curl 的前端，它增加了 httpie 的易用性，而不影響功能和性能
+- [devzat](/devzat): 通過 SSH 與開發者聊天的工具
+- [dig](/dig): Knot DNS 是一款高性能的權威 DNS 服務器
+- [dns53](/dns53): Amazon Route53 中的動態 DNS。快速、輕鬆、私密地公開您的 EC2。
+- [dnsglobe](/dnsglobe): dnsglobe 是 TUI DNS 傳播檢查器：並行查詢 34 個公共 DNS 解析器，支持 NSID、EDNS Client Subnet、watch 模式，並在終端裏展示世界地圖/旋轉地球。
+- [dnspyre](/dnspyre): 高 QPS 的 DNS 基準測試 CLI 工具
+- [dog](/dog): dog 是命令列的開源 DNS 客户端
+- [doggo](/doggo): doggo 是一個用 Golang 編寫的現代命令列 DNS 客户端
+- [dstp](/dstp): 針對您的站點運行常見的網絡測試
+- [duckdns.sh](/duckdns.sh): 用於跟蹤您的 IP 地址（在家中或在設備上）的 Posix Shell 腳本（與 Bash 兼容）
+- [duckduckgo_search](/duckduckgo_search): 使用 DuckDuckGo.com 搜索引擎搜索文字、文檔、圖像、視頻、新聞、地圖和文本翻譯。將文件和圖像下載到本地硬盤。
+- [dug](/dug): 一個基於 CLI 的 DNS 傳播檢查器，具有美觀的輸出。
+- [easy-sharing](/easy-sharing): Sharing 是一個命令列工具，可將 CLI 中的目錄和文件共享到 iOS 和 Android 設備，無需額外的客户端應用程序
+- [endcord](/endcord): 功能豐富的 Discord TUI 客户端
+- [enola](/enola): Golang 編寫的現代 CLI 工具,按用户名在各大社交網絡中追蹤賬號
+- [fast-cli](/fast-cli): 使用 fast.com 測試下載和上傳速度
+- [fli](/fli): 強大的 CLI 工具,簡化 AWS VPC Flow Logs 分析,提供直觀命令、智能過濾和自動標註
+- [frp](/frp): frp 是一個快速的反向代理工具，允許你將位於 NAT 或防火牆後面的本地服務器暴露到互聯網上
+- [globalping](/globalping): Globalping CLI 是網絡優化必備的一體化工具
+- [godap](/godap): 功能完整的 LDAP 終端界面(TUI)
+- [google-hosts](/google-hosts): 谷歌主機生成器
+- [gost](/gost): GO 語言實現的安全隧道
+- [gping](/gping): Ping，但有圖表
+- [grpcurl](/grpcurl): grpcurl 是一個命令列工具，可讓您與 gRPC 服務器交互
+- [gruyere](/gruyere): 查看並終止監聽端口的小巧終端工具
+- [gurk](/gurk): 終端版 Signal Messenger 客户端
+- [har-viewer](/har-viewer): 檢查 HAR (HTTP Archive) 文件的終端界面
+- [havn](/havn): 一個快速且可配置的端口掃描器，具有合理的默認值。
+- [httpmonitor](/httpmonitor): 監控單個或多個目標的小型 TUI 應用
+- [httpserver](/httpserver): httpserver — 軟件安裝
+- [hulak](/hulak): 輕量基於文件的 CLI API 客户端，支持 age 加密密鑰與 GraphQL
+- [hylafax](/hylafax): HylaFAX™ 是一個企業級的開源系統，用於發送和接收傳真以及發送字母數字頁面。
+- [iftop](/iftop): iftop 是個一個按主機顯示接口上的帶寬使用情況的工具
+- [ipatool](/ipatool): 用於從 iOS App Store 搜索和下載應用程序包（稱為 ipa 文件）的命令列工具
+- [iperf3](/iperf3): iperf3 是一款網絡帶寬測量工具，支持 TCP、UDP、SCTP 協議，可測試最大帶寬、吞吐量、抖動和丟包率。
+- [ipfs](/ipfs): IPFS 是一個開放的、無需中心服務器就能管理數據的系統。它用途廣泛，在各行各業都大放異彩，堪稱去中心化時代的萬能工具。
+- [iptraf-ng](/iptraf-ng): IPTraf-ng 是一個基於控制台的 Linux 網絡監控程序，用於顯示關於 IP 流量的信息。
+- [is-online-cli](/is-online-cli): 檢查網絡是否連通
+- [is-up-cli](/is-up-cli): 檢查網站是否正常運行
+- [jfrog](/jfrog): JFrog CLI 是一款緊湊、智能的客户端，提供簡單的界面，可自動訪問 JFrog 產品，簡化您的自動化腳本，使其更具可讀性和更易於維護
+- [json-server](/json-server): 在不到 30 秒的時間內獲取具有零編碼的完整假 REST API
+- [justray](/justray): justray 是住在終端裏的現代 VPN 客户端：TUI 前端 + 後台守護進程（內置 sing-box 內核），支持 VMess、VLESS、Trojan、WireGuard、Hysteria 1/2、TUIC、Shadowsocks、SOCKS5 等協議。
+- [jwt-cli](/jwt-cli): jwt-cli 是一個命令列工具，可以幫助您使用 JSON Web Tokens (JWT)
+- [kanha](/kanha): Rust 編寫的 Web 應用滲透測試套件
+- [kplay](/kplay): 簡潔可控地查看 Kafka topic 中的消息
+- [lexy](/lexy): 輕量 CLI 工具，將 Learn X in Y Minutes 編程教程直接拉到終端
+- [lftp](/lftp): LFTP 是一個複雜的文件傳輸程序，支持許多網絡協議(ftp、 http、 sftp、 fish、 torrent)
+- [localtunnel](/localtunnel): Localtunnel 允許您輕鬆地在本地開發機器上共享 Web 服務，而無需改變 DNS 和防火牆設置
+- [ltunify](/ltunify): 使用 Logitech 統一接收器和設備（鏡像）的工具
+- [magic-wormhole](/magic-wormhole): Wormhole 使得可以將任意大小的文件和目錄（或短文本片段）從一台計算機傳輸到另一台
+- [mastui](/mastui): Python 編寫的 Mastodon TUI 客户端
+- [mdns-scanner](/mdns-scanner): 掃描網絡並生成 IP 與對應主機名列表，含 mDNS 主機名等別名
+- [microbin](/microbin): Microbin 是一個自託管、功能完備的 Rust 粘貼與文件分享服務，支持代碼片段、上傳、短鏈、加密與過期。
+- [miniserve](/miniserve): 一個通過 HTTP 提供文件和目錄的 CLI 工具
+- [mitmproxy](/mitmproxy): mitmproxy 是一個免費開源的交互式 HTTPS 代理
+- [mkcert](/mkcert): mkcert 是一個用於製作本地信任的開發證書的簡單工具
+- [mosquitto](/mosquitto): 實現 MQTT 協議的消息代理
+- [mq](/mq): 類 jq 的 Markdown 查詢語言，用於命令列處理
+- [mqttui](/mqttui): 從終端快速訂閲 MQTT topic 或發佈消息
+- [mtr](/mtr): mtr 結合了單個網絡診斷工具中 “Traceroute” 和 “Ping” 程序的功能
+- [nali](/nali): 一個查詢 IP 地理信息和 CDN 服務提供商的離線終端工具
+- [neoss](/neoss): 網絡連接查看工具
+- [netscanner](/netscanner): 網絡掃描和診斷工具
+- [netshow](/netshow): 輕量高性能的交互式網絡連接監控器，顯示友好的服務名
+- [netventory](/netventory): NetVentory 是一個快速且美觀的網絡發現工具，提供終端和網頁界面。
+- [netwatch](/netwatch): 終端實時網絡診斷，一條命令零配置即時可見
+- [nexttrace](/nexttrace): NextTrace - 開源可視化路線跟蹤 CLI 工具
+- [nexus](/nexus): 終端版 HTTP 客户端，支持 REST 與 gRPC API
+- [ngrok](/ngrok): ngrok 是一種全球分佈式反向代理，無論您在何處運行應用程序和網絡服務，都可以保護和加速您的應用程序和網絡服務。
+- [nico](/nico): 用於反向代理和單頁應用的 HTTP3 Web 服務器
+- [nload](/nload): nload 是一個控制台應用程序，用於實時監控網絡流量和帶寬使用情況。
+- [nmtui](/nmtui): NetworkManager 是標準的 Linux 網絡配置工具套件。
+- [oq](/oq): 終端 OpenAPI Spec 查看器
+- [oryx](/oryx): 使用 eBPF (擴展 Berkeley 數據包過濾器) 的網絡流量嗅探器。
+- [packemon](/packemon): 任意網絡接口收發數據包的 TUI 工具，支持 Windows/macOS/Linux
+- [pingtop](/pingtop): 用於 ping 多個服務器並在類似 top 的終端 UI 中顯示結果的 TUI 工具
+- [prettyping](/prettyping): Prettyping 是標準 ping 工具的包裝器，使輸出更漂亮、更豐富多彩、更緊湊且更易於閲讀
+- [public-ip-cli](/public-ip-cli): 獲取您的公共 IP 地址
+- [q](/q): 一個小型命令列 DNS 客户端，支持 UDP、TCP、DoT、DoH、DoQ 和 ODoH
+- [qdns](/qdns): 命令列 DNS 客户端，支持 UDP、TCP、DoT、DoH、DoQ 和 ODoH
+- [quien](/quien): 更強大的 whois 與域名情報工具包
+- [rustnet](/rustnet): 帶深度包檢測的終端按進程網絡監控，跨平台沙箱運行
+- [serviceman](/serviceman): 適用於 Mac、Linux 和 Windows 的跨平台 service management
+- [shadowsocks-rust](/shadowsocks-rust): Shadowsocks 是一個快速隧道代理，可以幫助您繞過防火牆
+- [shodan](/shodan): Shodan 是一個針對互聯網連接設備的搜索引擎
+- [sing-box](/sing-box): 通用代理平台
+- [slumber](/slumber): Slumber 是一個基於終端的用户界面（TUI）HTTP 客户端。
+- [smassh](/smassh): 鍵盤練手 TUI 工具
+- [so](/so): Stack Overflow 的終端界面
+- [socat](/socat): 一個多功能的網絡工具
+- [somo](/somo): 一種用於 Linux 和 macOS 上套接字和端口監控的人性化 netstat 替代方案
+- [sot](/sot): 命令列系統觀測工具
+- [speedtest-cli](/speedtest-cli): 使用 speedtest.net 測試互聯網帶寬的命令列界面
+- [sprofile](/sprofile): 極速 TUI 應用，查看你的 Spotify 收聽活動
+- [surge](/surge): Go 編寫的極速 TUI 下載管理器，面向高級用户
+- [syswatch](/syswatch): 單機系統診斷 TUI，netwatch 的姊妹工具，十二標籤頁與英文洞察
+- [t-get](/t-get): tget 是用於種子下載的 wget
+- [tcping](/tcping): 一個通過 TCP 連接進行 ping 操作的工具
+- [tcpterm](/tcpterm): tcpterm 是一個基於 TUI 的數據包可視化工具。
+- [tcptrack](/tcptrack): tcptrack 是一個嗅探器，顯示有關它在網絡接口上看到的 TCP 連接的信息。
+- [termshark](/termshark): 一個受到 Wireshark 啓發的 tshark 終端用户界面
+- [tewi](/tewi): 基於文本的 Transmission BitTorrent 守護進程界面。
+- [tldx](/tldx): 域名可用性查詢工具
+- [torra](/torra): Python 工具，在 CLI 中搜索並下載 torrent
+- [tproxy](/tproxy): 用於代理和分析 TCP 連接的 cli 工具
+- [traceroute](/traceroute): 一款網絡診斷工具，用於跟蹤數據包從源主機到目標主機之間的路徑
+- [trippy](/trippy): Trippy 結合了 traceroute 和 ping 的功能，旨在協助分析網絡問題
+- [trurl](/trurl): trurl 是一個與 tr 精神類似的工具，但是用於 URL
+- [tun2brook](/tun2brook): Brook GUI 的 CLI 版本
+- [tunasync](/tunasync): 鏡像 job 管理工具
+- [unifly](/unifly): 優雅的 UniFi 網絡管理 CLI 與 TUI，面向人與 Agent
+- [updo](/updo): Updo 是一個用於監控網站正常運行時間和性能的命令列工具。
+- [vegeta](/vegeta): Vegeta 是一款多功能 HTTP 負載測試工具，旨在滿足以恆定請求率鑽探 HTTP 服務的需求
+- [vortix](/vortix): WireGuard 與 OpenVPN 的終端 UI，含實時遙測與防泄漏
+- [wakey](/wakey): 通過 Wake-on-LAN 管理與喚醒設備的 TUI
+- [wavemon](/wavemon): wavemon 是一個基於 ncurses 的 Linux 無線網絡設備監控應用程序。
+- [websocat](/websocat): 用於 WebSockets 的 Netcat、 curl 和 socat
+- [wetty](/wetty): WeTTY（ Web + TTY）是通過 http/https 在瀏覽器中進行終端訪問的命令列工具
+- [wg-cmd](/wg-cmd): TUI 用於管理 WireGuard 配置文件。
+- [whosthere](/whosthere): Go 編寫的局域網發現工具，帶交互式 TUI
+- [wifitui](/wifitui): 快速且功能豐富的友好 WiFi 終端 UI
+- [wtfis](/wtfis): 適用於非機器人的被動主機名、域名和 IP 查找工具
+- [wuzz](/wuzz): 用於 HTTP 檢查的交互式 cli 工具
+- [xfr](/xfr): iperf3 的現代替代品，帶實時 TUI、多客户端服務端與 QUIC 支持，Rust 編寫
+- [xh](/xh): xh 是用於發送 HTTP 請求的友好而快速的工具
+- [you-get](/you-get): 小型命令列工具，用於從網絡下載媒體內容（視頻、音頻、圖像）
+- [yt-x](/yt-x): POSIX 腳本，用 fzf/rofi 從終端瀏覽 YouTube 等 yt-dlp 支持的站點
+- [zigpy-cli](/zigpy-cli): zigpy 的命令列界面
+- [zoomeye](/zoomeye): 一個網絡空間搜索引擎，可以讓用户使用瀏覽器搜索網絡設備
+- [zoro](/zoro): zoro 能幫助你將本地端口暴露在外網
+
+### 系統管理
+
+- [CoreFreq](/corefreq): CPU 監控和調優軟件，專為 64 位處理器設計。
+- [ad](/ad): 一款可適配的文本編輯器
+- [apw](/apw): Apple Passwords (iCloud Keychain) 的 CLI 工具
+- [atop](/atop): Atop 是一個用於 Linux 的 ASCII 全屏性能監視器。
+- [austin-tui](/austin-tui): Austin 的 top 風格文本界面
+- [bbrew](/bbrew): Bold Brew — Homebrew 的 TUI 管理器
+- [bh](/bh): Bashhub 保存在所有會話和系統中輸入的每個終端命令，並提供跨所有命令的強大查詢
+- [bluetui](/bluetui): 用於在 Linux 上管理藍牙的 TUI。
+- [bluetuith](/bluetuith): bluetuith 是一個基於 TUI 的藍牙連接管理器，可以與藍牙適配器和設備進行交互。
+- [bottom](/bottom): 用於終端的可定製跨平台圖形流程/系統監視器
+- [bpftop](/bpftop): bpftop 提供運行 eBPF 程序的動態實時視圖
+- [bpytop](/bpytop): Linux/OSX/FreeBSD 資源監視器
+- [browsr](/browsr): 終端中愉快的文件瀏覽器，支持所有文件系統
+- [btop](/btop): 資源監視器顯示處理器、內存、磁盤、網絡和進程的使用情況和統計​​信息。
+- [bttf](/bttf): 用於日期時間運算、解析與格式化的命令列工具
+- [cargo-seek](/cargo-seek): 搜索、添加並安裝 cargo crate 的終端界面
+- [chdig](/chdig): 用 TUI 深入探查 ClickHouse
+- [claws](/claws): 類 k9s 的 AWS 資源管理 TUI，支持 vim 風格導航
+- [cliamp](/cliamp): cliamp — 受 Winamp 啓發的終端音樂播放器
+- [clipboard](/clipboard): 一個跨平台的命令列剪貼板工具。
+- [clipse](/clipse): 可配置的 Unix TUI 剪貼板管理器
+- [comchan](/comchan): 極速輕量的串口監控，帶串口繪圖 TUI 等功能
+- [cpufetch](/cpufetch): 用於獲取和顯示您的計算機或服務器的 CPU 架構信息的命令列工具
+- [cronboard](/cronboard): 本地與服務器上管理 cron 任務的終端儀表盤
+- [cyme](/cyme): 用於列出系統 USB 總線和設備的跨平台 CLI 工具
+- [daemontools](/daemontools): Daemontools 是用於管理 UNIX 服務的工具集
+- [deletor](/deletor): 用交互式 TUI 與可腳本化 CLI 高效管理與刪除文件
+- [doas](/doas): OpenBSD doas 的一個端口，運行在 FreeBSD、Linux、NetBSD、illumos、macOS 和 MidnightBSD 上
+- [dotstate](/dotstate): Rust 編寫的現代、安全、易用的 dotfile 管理器
+- [durdraw](/durdraw): Linux/Unix/macOS 終端中繪圖的 ASCII/ANSI 藝術文本編輯器，支持動畫、256/16 色、Unicode 與 CP437
+- [dusage](/dusage): 命令列磁盤使用信息工具
+- [easy-rsa](/easy-rsa): Easy-rsa 是一個用於構建和管理 PKI CA 的 CLI 實用程序
+- [ecscope](/ecscope): 從終端監控 AWS ECS 資源
+- [envdiff](/envdiff): 快照與比對環境的 CLI 工具，幫你找出關鍵差異
+- [envfetch](/envfetch): 用於處理環境變量的輕量級跨平台命令列工具
+- [erldash](/erldash): Rust 編寫的簡潔終端 Erlang 儀表盤
+- [exosphere](/exosphere): Python 編寫的 CLI 與 TUI 應用，為遠程 Unix 系統提供補丁報告
+- [fastfetch](/fastfetch): Fastfetch 是一個類似 neofetch 的工具，用於獲取系統信息並以漂亮的方式顯示它們
+- [fkill-cli](/fkill-cli): 絕妙地殺死進程。跨平台
+- [framework-tool-tui](/framework-tool-tui): Rust 編寫的 TUI，用於控制與監控 Framework Computers 硬件
+- [gama](/gama): 用出色 UI 從終端管理 GitHub Actions
+- [ggh](/ggh): 回顧你的 SSH 會話（也可搜索 SSH 配置文件）
+- [ghfetch](/ghfetch): ghfetch 是抓取 GitHub 用户信息並以 neofetch 風格展示的 CLI 工具
+- [git-interactive-rebase-tool](/git-interactive-rebase-tool): 原生跨平台的終端全功能 git 交互式 rebase 序列編輯器
+- [gittop](/gittop): 受 htop/btop 啓發的 Git 倉庫統計可視化終端 UI
+- [gittype](/gittype): 把源代碼變成打字挑戰的 CLI 代碼打字遊戲
+- [gitv](/gitv): 終端版 GitHub issues 查看器，可直接查看與管理 issues
+- [glances](/glances): Glances 是一個開源系統跨平台監控工具
+- [gotop](/gotop): 基於終端的圖形界面監視器，用於在終端中顯示系統資源的使用情況
+- [gtop](/gtop): 終端系統監控儀表盤
+- [gtrash](/gtrash): 功能豐富的回收站 CLI 管理器，rm 與 trash-cli 的替代品
+- [hapless](/hapless): 運行並管理後台進程
+- [hostctl](/hostctl): 用於管理 /etc/hosts 的工具
+- [htop](/htop): htop 是一個跨平台的交互式進程查看器。
+- [httm](/httm): ZFS/btrfs/nilfs2 的文件級 Time Machine 式交互工具（也支持 Time Machine 與 Restic 備份）
+- [hwatch](/hwatch): watch 命令的替代品，可以記錄命令執行的結果，並可以顯示它的歷史記錄和差異
+- [iamlive](/iamlive): 使用客户端監控 (CSM) 或嵌入式代理從 AWS、Azure 或 Google Cloud (GCP) 調用生成 IAM 策略
+- [impala](/impala): 用於在 Linux 上管理 wifi 的 TUI。
+- [isd](/isd): isd (interactive systemd) — 更好地操作 systemd 單元
+- [ismc](/ismc): 一款蘋果系統管理控制器（SMC）的命令列工具，可以解碼並顯示温度、風扇、電池、電源、電壓和電流信息
+- [joker](/joker): Joker 可以將進程變成守護進程
+- [jolt](/jolt): macOS 與 Linux 的終端電池與能耗監控
+- [keep-alive](/keep-alive): 輕量跨平台工具，防止系統休眠，適合下載、長連接或長時任務
+- [killport](/killport): killport 是一個命令列實用程序，用於終止監聽特定端口的進程
+- [kmon](/kmon): Linux 內核管理器和活動監視器。
+- [ktea](/ktea): Kafka TUI 客户端
+- [labcoat](/labcoat): NixOS 系統部署 TUI
+- [lazyjj](/lazyjj): Jujutsu/jj 的 TUI
+- [lazyssh](/lazyssh): Go 編寫的終端 SSH 管理器，受 lazydocker 與 k9s 啓發
+- [macchina](/macchina): 用於查看系統信息
+- [macmon](/macmon): 適用於蘋果硅處理器的無聲音性能監測命令列工具
+- [mirrord](/mirrord): 用於連接本地進程和雲環境，以在雲條件下運行本地代碼
+- [mprocs](/mprocs): Mprocs 並行運行多個命令，並分別顯示每個命令的輸出
+- [mult](/mult): 多次運行命令並通過 TUI 瀏覽輸出的工具
+- [musl](/musl): musl 是建立在 C 標準庫之上的實現 Linux 系統調用 API，包括 base 中定義的接口 語言標準、POSIX 和廣泛認可的擴展
+- [neofetch](/neofetch): 一個用 bash 3.2+ 編寫的美化命令列系統信息（操作系統、軟件和硬件的信息）顯示的工具
+- [nerdctl](/nerdctl): 適用於 Containerd 的 Docker 兼容 CLI
+- [nerdlog](/nerdlog): 遠程優先的多主機 TUI 日誌查看器，帶時間線直方圖，無需中心服務器
+- [nethogs](/nethogs): NetHogs 是一個小型的 "net top" 工具，用於顯示按進程分組的網絡帶寬使用情況。
+- [netop](/netop): netop 是可以自定義過濾網絡流量規則的終端命令列界面。
+- [nfpm](/nfpm): nFPM 是一個簡單的、零依賴項、 deb、 rpm、 apk 和 Arch Linux 打包器
+- [nmail](/nmail): Linux 與 macOS 的終端郵件客户端
+- [nmon](/nmon): nmon 是 Nigel's Performance Monitor 的縮寫，用於 Linux 上的 POWER、x86、x86_64、Mainframe 以及現在的 ARM（如 Raspberry Pi）。
+- [nv-monitor](/nv-monitor): 輕量 nVidia 遙測與終端系統監控，適配 Jetson/GB10/GB200/H100 等架構
+- [nvitop](/nvitop): 一個交互式的 NVIDIA-GPU 進程查看器及更多功能。
+- [nvtop](/nvtop): NVTOP 代表 Neat Videocard TOP，是一個類似於 htop 的任務監視器，用於監控 GPU 和加速器。
+- [octoscope](/octoscope): GitHub 終端儀表盤，一眼掌握粉絲、星標、PR 與 issue，自動刷新
+- [osquery](/osquery): osquery 是一個 SQL 驅動的操作系統檢測、監視和分析框架
+- [otel-tui](/otel-tui): 受 otel-desktop-viewer 啓發的終端 OpenTelemetry 查看器
+- [outside](/outside): 終端多用途天氣客户端
+- [pacsea](/pacsea): 極速 TUI，搜索、查看並排隊 pacman/AUR 軟件包
+- [pass-cli](/pass-cli): 安全跨平台開源的 1Password/Bitwarden 替代品，命令列密碼與 API key 管理器 (CLI + TUI)
+- [pathos](/pathos): 用於編輯 PATH 環境變量的 CLI 工具。
+- [pctrl](/pctrl): 一個基於終端的進程控制器，提供用户友好的界面來管理進程。
+- [pgtree](/pgtree): 用於特定進程的類 Unix 進程層次結構樹顯示工具。
+- [pik](/pik): Process Interactive Kill 是一個命令列工具，用於查找並終止進程
+- [pomo](/pomo): 可定製的 TUI 番茄鍾，含 ASCII 藝術、進度條、桌面通知與效率統計
+- [procs](/procs): 用 Rust 編寫的 ps 的現代替代
+- [proot](/proot): PRoot 的 Rust 實現，是基於 ptrace 的沙盒
+- [pstree](/pstree): pstree 是一個小程序，它將進程列表（ps）顯示為樹狀
+- [psutilsql](/psutilsql): 使用 gopsutil 庫檢索信息並使用 SQL 對其進行處理
+- [pywal](/pywal): Pywal 是一個從圖像中的主色調生成調色板的工具
+- [qmassa](/qmassa): Linux GPU 狀態監控的 Rust 工具
+- [quokka](/quokka): 從終端檢查和清理 USB 連接設備：存儲、應用、媒體及實時日誌查看器，無需越獄或 root
+- [roumon](/roumon): 基於 pprof 和 termui 的通用 goroutine 監控工具
+- [rovr](/rovr): 功能豐富的終端文件管理器
+- [rtx-cli](/rtx-cli): Rtx 是用於管理編程語言和工具版本的工具
+- [s-tui](/s-tui): 基於終端的 CPU 壓力和監控實用程序
+- [saidar](/saidar): libstatgrab 是一個庫，提供跨平台的系統統計信息訪問，能夠獲取運行該庫的系統的各類統計數據。
+- [sampler](/sampler): 用於 shell 命令執行、可視化和警報的工具
+- [sanitize](/sanitize): 用 Rust 編寫的簡單命令列工具將目錄清除到特定的白名單
+- [screenfetch](/screenfetch): screenFetch, 用於在 Terminal 中快速收集並顯示系統信息，類似於 [fastfetch](https://x-cmd.com/pkg/fastfetch), [neofetch](https://x-cmd.com/install/neofetch).
+- [semverator](/semverator): 用於命令列使用的 texyz/lib: semver.ts 的純 Rust 實現
+- [sidecar](/sidecar): 配合 CLI Agent 使用的輔助工具，提供 diff、文件樹、對話歷史和 td 任務管理
+- [sigye](/sigye): ASCII 藝術字體的終端時鐘
+- [snipt](/snipt): 強大的文本片段擴展工具
+- [soundscope](/soundscope): 用於分析音頻頻率和響度（LUFS）的 TUI 應用
+- [ssm](/ssm): 快速、鍵盤驅動的 TUI，讓 ~/.ssh/config 在大規模場景下更好用
+- [strace-tui](/strace-tui): 用於可視化和瀏覽 strace 輸出的 TUI
+- [stu](/stu): Amazon S3 的 TUI 瀏覽器
+- [swaptop](/swaptop): Rust 編寫的 swap 使用監控工具
+- [systemctl-tui](/systemctl-tui): 用於與 systemd 服務及其日誌交互的快速簡潔 TUI
+- [systemctl](/systemctl): Systemd 是 Linux 系統的一套基本構建塊
+- [systemd-manager-tui](/systemd-manager-tui): 管理 systemd 服務的 TUI 應用
+- [taproom](/taproom): Homebrew 的交互式 TUI
+- [tasktimer](/tasktimer): 極簡的 TUI 任務計時器
+- [tatuin](/tatuin): 面向多任務提供商的任務聚合 TUI
+- [tegratop](/tegratop): 用於監控 Nvidia Jetson 開發板的 TUI
+- [tempy](/tempy): 在終端中顯示一個簡潔且美觀的天氣預報
+- [termpicker](/termpicker): termpicker 是一個顏色選擇器，允許用户在 truecolor 終端中直觀地選擇和預覽顏色。
+- [threatdeck](/threatdeck): 基於終端的威脅情報監控和告警平台
+- [tiptop](/tiptop): 類似 top 命令的命令列系統監控工具
+- [toast](/toast): Toast 是一種在容器中工作的工具,將您的開發和持續集成環境集成在一起
+- [toktop](/toktop): 終端中的 LLM 用量監控工具
+- [toofan](/toofan): 終端下極簡、極速的打字 TUI
+- [tracexec](/tracexec): 這是一個用於跟蹤 execve{,at} 及 pre-exec 行為的小型工具。
+- [tracker](/tracker): 基於終端的實時衞星追蹤和軌道預測應用
+- [trashy](/trashy): trashy 是一個用 Rust 寫的簡單，快速，特色的替代 rm 和 trash-cli
+- [tredis](/tredis): 終端版 Redis 數據查看與管理工具
+- [ttop](/ttop): 一款具有歷史數據服務、觸發器和類似 top 的 TUI 系統監控工具。
+- [tuistash](/tuistash): 用於查看 Logstash 的終端用户界面
+- [turm](/turm): Slurm 工作負載管理器的 TUI
+- [tz](/tz): 時區助手
+- [ugm](/ugm): 用於查看機器上 UNIX 用户和組信息的 TUI 命令列工具
+- [viddy](/viddy): watch 的現代化替代品
+- [vivid](/vivid): vivid 是一個控制 ls、 tree、 fd、 bfs、dust 和許多其他工具的彩色輸出的 LS _ COlors 環境變量的生成器
+- [vtop](/vtop): 命令列下的圖形化活動監視器。
+- [wikiman](/wikiman): 通用的離線文檔搜索引擎，支持 man 手冊、tldr-pages、ArchWiki、Gentoo Wiki、DevDocs 和 FreeBSD 文檔
+- [wiper](/wiper): 磁盤分析與清理工具
+- [witr](/witr): 解釋進程為何在運行——追溯任意進程、端口、容器或文件的來源（CLI 與交互式 TUI）
+- [wtfutil](/wtfutil): WTF 是您終端的個人信息儀表板
+- [yr](/yr): 一個命令列工具，用於直接在終端中檢查天氣預報。
+- [ytop](/ytop): 一個用 Rust 編寫的 TUI 系統監視器。
+- [zenith](/zenith): 一個系統資源監控工具，用來監控 CPU、內存、硬盤、網絡等系統資源
+- [zigfetch](/zigfetch): 極簡的 neofetch/fastfetch 風格系統信息工具
+
+### 包管理
+
+- [apt](/apt): apt 是 Debian 及其衍生產品的主要命令列包管理器
+- [aptitude](/aptitude): Aptitude 是一個基於 Ncurses 的 Apt 前端，debian 軟件包管理器。既然它是基於文本的，從就要從終端或命令列(CLI，命令列界面)下啓動
+- [arkade](/arkade): arkade 是開發人員如何安裝他們喜歡的 CLI 工具和 Kubernetes 應用的最新版本
+- [asdf](/asdf): asdf 是一個 CLI 工具，可以在每個項目的基礎上管理多個語言運行時版本
+- [aura](/aura): Aura 是 Arch Linux 的軟件包管理器
+- [aurman](/aurman): AUR Helper
+- [aurutils](/aurutils): AUR 的輔助工具
+- [brew](/brew): MacOS (或 Linux)缺少的包管理器
+- [cargo](/cargo): Cargo 是 Rust 包管理器
+- [cocoapods](/cocoapods): CocoaPods 是 Swift 和 Objective-C Cocoa 項目的依賴管理器
+- [conan](/conan): Conan 是 C 和 C++ 語言的依賴項和包管理器
+- [conda](/conda): 一個開源包管理和環境管理系統，用於安裝、運行和升級跨語言和跨平台的軟件包和依賴關係。被廣泛用於科學計算和數據科學領域
+- [dnf](/dnf): Dandied YUM (DNF)是 YUM 的下一個主要版本
+- [dra](/dra): 用於從 GitHub 下載 release 資源的命令列工具。
+- [eget](/eget): 用於從 GitHub release 輕鬆安裝預構建二進制文件的命令列工具。
+- [flatpak](/flatpak): Flatpak 是一個用於在 Linux 上構建、分發和運行沙箱桌面應用程序的系統
+- [gust](/gust): 一個用 Rust 編寫的極速 Swift 包和項目管理器。
+- [jenv](/jenv): JEnv 是一個命令列工具，可以幫助您忘記如何設置 JAVA _ HOME 環境變量
+- [jsonnet-bundler](/jsonnet-bundler): 一個 jsonnet 包管理器
+- [linglong-pica](/linglong-pica): 提供 deb 包轉換為玲瓏包的能力，生成構建玲瓏應用需要的 linglong.yaml 文件，並依賴 ll-builder 來實現應用構建和導出。
+- [ll-cli](/ll-cli): 玲瓏是統信軟件自研的開源軟件包格式，用於替代 deb、rpm 等包管理工具，實現了應用包管理、分發、容器、集成開發工具等功能。
+- [luarocks](/luarocks): LuaRocks 是 Lua 模組的包管理器
+- [macports](/macports): MacPorts 是一個易於使用的系統，用於編譯、安裝和管理開源軟件
+- [mise](/mise): mise (mise-en-place) 是一種開發環境設置工具，類似於 asdf，能用於安裝和管理開發工具/運行時（如 Node、Python 或 terraform）、管理環境變量和項目任務。
+- [msys2](/msys2): MSYS2 是一個工具和庫的集合，為您提供了一個易於使用的環境，用於構建、安裝和運行本地 Windows 軟件
+- [nanobrew](/nanobrew): Zig 寫的極速 macOS/Linux 包管理器——原生安裝 top 100 Homebrew formulae 與 cask（無需 brew/Ruby），warm 安裝毫秒級，命令為 nb
+- [nix](/nix): Nix 是一種採用獨特方法進行包管理和系統配置的工具
+- [nvrs](/nvrs): 快速的軟件發佈新版本檢查器
+- [oma](/oma): oma (Oh My Ailurus) 是 liBapt-pkg 的包管理器前端
+- [opam](/opam): opam 是一個基於源代碼的包管理器，專為 OCaml 設計。
+- [pacaur](/pacaur): 一個最小化用户交互的 AUR 幫助程序
+- [pacman](/pacman): Pacman 是一個在 Linux 中管理軟件包的實用程序
+- [pacseek](/pacseek): 用於搜索和安裝 Arch Linux 軟件包的 TUI。
+- [pakku](/pakku): 一個帶有額外功能的 pacman 包裝器，例如 AUR 支持
+- [paru](/paru): Paru 是一個標準的 pacman 包裝器，同時也是 AUR 助手，它功能豐富且交互極簡。
+- [pikaur](/pikaur): 具有最小依賴性的 AUR 助手
+- [pipenv](/pipenv): Pipenv 是一個 Python virtualenv 管理工具，支持多種系統，並很好地彌合了 pip、python（使用系統 python、pyenv 或 asdf）和 virtualenv 之間的差距
+- [pixi](/pixi): pixi 是一個建立在 conda 生態系統基礎上的跨平台、多語言包管理器和工作流工具。
+- [pkgtop](/pkgtop): 用於 GNU/Linux 系統的交互式包管理器和資源監視器
+- [pkgx](/pkgx): Pkgx 是一個快速、獨立、跨平台的二進制程序，可以運行任何程序
+- [pnpm](/pnpm): 快速、節省磁盤空間的包管理器
+- [rbenv](/rbenv): rbenv 是類 Unix 系統上 Ruby 編程語言的版本管理器工具
+- [rustup](/rustup): rustup 從官方發佈渠道安裝 Rust 編程語言，使您能夠輕鬆地在穩定版、測試版和夜間編譯器之間切換並保持更新
+- [sdkman](/sdkman): SDKMAN 是在任何基於 Unix 的系統上管理多個軟件開發工具包的並行版本的工具
+- [snap-store](/snap-store): Snap Store 是一個圖形化桌面應用程序，用於發現、安裝和管理 Linux 上的快照
+- [snap](/snap): Snaps 是易於安裝，安全，跨平台和無依賴性的桌面，雲和物聯網的應用程序軟件包
+- [stew](/stew): 一個用於已編譯二進制文件的獨立包管理器。
+- [topgrade](/topgrade): 一鍵升級所有軟件
+- [trizen](/trizen): 輕量級 AUR 包管理器
+- [yarn](/yarn): Yarn 是一個包管理器，同時也是項目管理器
+- [yay](/yay): 用 Go 寫的 AUR 幫助程序
+- [zerobrew](/zerobrew): 比 Homebrew 快 5-20 倍的實驗性替代品——用 uv 風格架構在 macOS/Linux 管理 Homebrew 包，命令為 zb
+- [zypper](/zypper): Zypper 是一個使用 libzypp 的命令列包管理器
+
+### 編程
+
+- [bacon](/bacon): 後台代碼檢查器
+- [bugstalker](/bugstalker): 面向 Linux x86-64 的 Rust 調試器
+- [cloc](/cloc): 計算代碼行數，對許多編程語言中的空白行、註釋行和源代碼的物理行進行計數
+- [httpstat](/httpstat): httpstat 是一個命令列工具，可在終端中以可視化方式顯示 `curl` 請求的統計信息。
+- [nanoid](/nanoid): 一個小巧、安全、URL 友好、唯一的 JavaScript 字符串 ID 生成器
+- [patch-hub](/patch-hub): 簡化 Linux 開發者與 lore.kernel.org 歸檔補丁交互的 TUI
+- [regname](/regname): Rust 編寫的批量重命名 TUI
+- [rexi](/rexi): 正則表達式測試的終端 UI
+- [runal](/runal): 面向終端的創意編程環境
+- [scc](/scc): 一個非常快速、準確的代碼計數器
+- [tofuref](/tofuref): OpenTofu/Terraform provider 註冊表的 TUI
+- [tokei](/tokei): tokei 是一個用 Rust 編寫的代碼行數統計工具
+- [tokui](/tokui): 可視化 tokei 代碼統計結果的交互式終端界面（TUI），也支持 scc 作為可選後端
+
+### 閲讀器
+
+- [bbcli](/bbcli): 用於在終端訪問 BBC 新聞的 TUI。
+- [bookokrat](/bookokrat): 終端裏的電子書閲讀器，支持 EPUB、PDF 與 DJVU
+- [circumflex](/circumflex): circumflex 是一個命令列工具，用於在終端中瀏覽 Hacker News
+- [comrak](/comrak): CommonMark + GFM 兼容的 Markdown 解析器和渲染器
+- [delta](/delta): 用於 git、diff 和 grep 輸出的語法高亮分頁器
+- [doxx](/doxx): 在終端中直接查看 .docx 文件內容，無需 Office
+- [eilmeldung](/eilmeldung): 基於 news-flash 庫的 TUI RSS 閲讀器
+- [epr](/epr): CLI Epub 閲讀器
+- [glow](/glow): glow 是一個基於終端的 markdown 閲讀器
+- [haxor-news](/haxor-news): 在命令列查看和過濾 Hacker News 的帖子、評論和鏈接的 Web 內容
+- [hnterm](/hnterm): HNTerm 是一個用 C++ 編寫的小型控制台應用程序，用於瀏覽 Hacker News
+- [lue](/lue): 支持語音合成朗讀的終端電子書閲讀器，支持 EPUB、PDF、DOCX、HTML、RTF、TXT 和 MD
+- [miniflux](/miniflux): 極簡風格的自託管 RSS / Atom / JSON Feed 閲讀器，Go 單二進制 + PostgreSQL
+- [navi](/navi): 用於命令列的交互式備忘單工具
+- [newsboat](/newsboat): 一個 terminal 上的 RSS/Atom feed 閲讀器
+- [nom](/nom): 終端上的 RSS 閲讀器
+- [patat](/patat): 基於 Pandoc 的終端演示工具
+- [pqviewer](/pqviewer): pqviewer 是一個 TUI 工具，用於直接在終端中查看 Apache Parquet 文件。
+- [qman](/qman): 更現代的終端 man 手冊查看器
+- [treemd](/treemd): 基於樹狀結構導航的 Markdown 瀏覽器（TUI/CLI）
+- [wiki-tui](/wiki-tui): wiki-tui 是一個簡單易用的 Rust 編寫的維基百科文本用户界面。
+
+### 科學計算
+
+- [eb](/eb): 一個運行命令並使用指數退避（exponential backoff）策略的工具
+- [eva](/eva): 類似 bc(1) 的計算器 REPL
+- [fftw](/fftw): FFTW 是一個 C 子程序庫，用於在一個或多個維度上計算離散傅里葉變換 （DFT）
+- [kalker](/kalker): 科學計算器，支持自定義變量與函數、複數以及導數和積分估算
+- [matplotlib](/matplotlib): Matplotlib 是一個用於創建出版質量圖表的 Python 庫
+- [nnd](/nnd): Linux 調試器
+- [numpy](/numpy): NumPy 是一個用於科學計算的 Python 庫
+- [scipy](/scipy): SciPy 是一個開源的 Python 算法庫和數學工具包
+
+### SDKMAN
+
+- [activemq](/activemq): 強大的開源消息傳遞服務器
+- [ant](/ant): Java 構建工具
+- [asciidoctorj](/asciidoctorj): Asciidoctorj 是在 JVM 上運行 Asciidoctor 的官方圖書館
+- [avro](/avro): Apache Avro™ 是記錄數據的領先序列化格式，也是流數據管道的首選
+- [ballerina](/ballerina): 網絡分佈式應用程序的編程語言
+- [bpipe](/bpipe): 一個用於構建和管理生物信息學流程的工具
+- [btrace](/btrace): 用於 java 平台的安全、動態追蹤工具
+- [chromedriver](/chromedriver): WebDriver 是用於在許多瀏覽器中對 WebApp 進行自動測試的開源工具
+- [concurnas](/concurnas): concurnas 是一種開源編程語言，旨在構建可靠、可擴展、高性能的併發、分佈式和並行系統
+- [connor](/connor): 用於重置 Kafka Connect 源連接器偏移量的命令列工具
+- [coursier](/coursier): Coursier 是 Scala 應用和構件管理器
+- [cxf](/cxf): 一個開源服務框架，幫助你使用前端編程 API 構建和開發服務，如 JAX-WS 和 JAX-RS
+- [doctoolchain](/doctoolchain): Doctoolchain 是一個開源項目，致力於自動創建技術文檔
+- [flink](/flink): Apache Flink 是一個框架和分佈式處理引擎
+- [flutter](/flutter): Flutter 是 Google 的 SDK，用於從一個代碼庫中為移動、網絡和桌面提供漂亮、快速的用户體驗
+- [flyway](/flyway): 自動化資料庫遷移
+- [gaiden](/gaiden): Gaiden 是一種工具，可以輕鬆使用 Markdown 創建文檔
+- [gradle](/gradle): 自動化(構建、測試和部署)工具。Groovy 或 Kotlin
+- [grails](/grails): 一個強大的基於 Groovy 的 JVM web 應用程序框架，構建在 Spring Boot 之上
+- [groovyserv](/groovyserv): Groovy 的啓動加速器。
+- [hadoop](/hadoop): Apache Hadoop 是用於在商品硬件建造的大型羣集上運行應用程序的框架
+- [infrastructor](/infrastructor): Infrastructor 是一個用 Groovy 編程語言編寫的服務器供應和配置管理工具
+- [jbake](/jbake): Jbake 是一個基於 Java 的開源，靜態網站/Blog生成器，用於開發人員和設計師
+- [jbang](/jbang): 讓學生、教育工作者和專業開發人員能夠以前所未有的輕鬆方式創建、編輯和運行獨立的 source-only Java 程序
+- [jmeter](/jmeter): 負載測試和性能測量應用程序
+- [jreleaser](/jreleaser): JReleaser 是 Java 和非 Java 項目（Rust，Elixir，C#等）的發佈自動化工具
+- [karaf](/karaf): Karaf 是一個支持各種框架和技術的模組化運行時
+- [ki](/ki): Kotlin 語言的交互式 Shell
+- [kobweb](/kobweb): Kobweb 是一個基於 Kotlin 的框架，用於創建網站和 Web 應用程序
+- [kscript](/kscript): kscript 是一種動態編程語言，具有表達力的語法，跨平台支持，和豐富的標準庫。它的主要目標是讓開發者能夠編寫無需依賴特定平台或操作系統的代碼的程序，可以在任何地方運行。
+- [ktx](/ktx): 用於 Kotlin 和 JVM 的 npx，安裝和執行 jar 或 kotlin 腳本，就像任何其他命令列實用程序一樣
+- [layrry](/layrry): 用於模組化 Java 應用程序的啓動器和 API
+- [maven](/maven): 基於 java 的項目管理器
+- [mcs](/mcs): Maven Central Search，或簡稱 mcs，是一個小型 CLI，用於從命令列查詢 Maven Central
+- [micronaut](/micronaut): micronaut 是一個基於 JVM 的框架，用於構建輕量級、模組化的應用和微服務。micronaut 採用了預編譯（AOT）的技術，可以提高啓動速度和降低內存消耗，與傳統的 JVM 框架相比，具有更高的效率和易用性。micronaut 支持多種語言（如 Java、Kotlin、Groovy 等）和多種平台（如 GraalVM、AWS Lambda、Google Cloud 等）。
+- [mulefd](/mulefd): Mule 流程調用圖和圖表
+- [mvnd](/mvnd): 使用 Gradle 和 Takari 已知的技術提供更快的 Maven 構建
+- [mybatis_migrations](/mybatis_migrations): MyBatis Migrations 是一個命令列資料庫遷移工具
+- [neo4j_migrations](/neo4j_migrations): neo4j 遷移是一組工具，可以使您的模式遷移儘可能容易
+- [pierrot](/pierrot): 多倉庫 GitHub 管理工具
+- [pomchecker](/pomchecker): Maven POM 語法檢查器
+- [quarkus](/quarkus): Quarkus 是用於編寫 Java 應用程序的雲原生、（Linux）容器優先的框架
+- [sbt](/sbt): 用於 Scala 項目的構建工具
+- [scala_cli](/scala_cli): Scala CLI 是一個與 Scala 語言交互的命令列工具。可以編譯、運行、測試和打包 Scala 代碼
+- [schemacrawler](/schemacrawler): SchemaCrawler 是一款免費的資料庫架構發現和理解工具
+- [skeletal](/skeletal): 一個使用打包模板的簡單項目創建工具
+- [spark](/spark): spark 是一個用於在單節點機器或集羣上執行數據工程、數據科學和機器學習的多語言引擎
+- [toolkit](/toolkit): toolkit 是一款客户端命令列工具，支持多種物聯網協議
+- [visualvm](/visualvm): VisualVM 是集成命令列 JDK 工具和輕量級分析功能的可視化工具
+- [webtau](/webtau): WebTau（Web 測試自動化）是一個測試 API、命令列工具和框架，用於編寫單元測試、集成測試和端到端測試
+- [znai](/znai): 一個用於生成功能性強、易於維護且美觀的用户指南的工具。
+- [zookeeper](/zookeeper): ZooKeeper 是用於維護配置信息、命名、提供分佈式同步和提供組服務的集中式服務
+
+### 安全
+
+- [acme](/acme): 一個實現 ACME 客户端協議的純 Unix shell 腳本
+- [age](/age): age 是一個簡單、現代和安全的文件加密工具、格式和 Go 庫
+- [arctic](/arctic): Arctic 是一組用於流行服務提供商的 OAuth 2.0 客户端，只支持授權碼流程。
+- [bcrypt](/bcrypt): Bcrypt 是一個跨平台的文件加密實用程序
+- [cariddi](/cariddi): 對域名列表進行爬取，掃描端點、密鑰、API key、文件擴展名、token 等
+- [cfssl](/cfssl): cfssl 是 CloudFlare 的 PKI/TLS 工具包，用於簽名、驗證和捆綁 TLS 證書的 HTTP API 服務器
+- [checkov](/checkov): CheckOV 是用於基礎架構（IAC）的靜態代碼分析工具，也是圖像和開源軟件包的軟件組成分析（SCA）工具
+- [chmod-cli](/chmod-cli): 一個 TUI 和 CLI 工具，用於通過圖形終端界面簡化 chmod 命令的創建
+- [cotp](/cotp): 受信任的加密 TOTP/HOTP 身份驗證器，具有導入功能。
+- [dalfox](/dalfox): Dalfox 是一個面向自動化的開源 XSS 掃描器，具備參數分析與高級測試引擎，可用於發現與驗證漏洞。
+- [dexios](/dexios): Dexios 是一個命令列文件加密實用程序，適合在將文件上傳到雲服務之前對其進行加密
+- [dirsearch](/dirsearch): Web 路徑掃描器
+- [dnstwist](/dnstwist): 用於檢測同形異義網絡釣魚攻擊、拼寫錯誤搶注和品牌假冒的域名排列引擎
+- [easyrsa](/easyrsa): easy-rsa 是一個用於構建和管理 PKI CA 的 CLI 實用程序
+- [eddy](/eddy): 簡單、快速的 CLI 文件加密工具。
+- [ezcheck](/ezcheck): 計算和檢查哈希值的簡單工具
+- [flawz](/flawz): flawz 是一個終端用户界面（TUI），用於瀏覽安全漏洞（也稱為 CVE）。
+- [gnupg](/gnupg): GnuPG 是 RFC4880 定義的 OpenPGP 標準的完整且免費的實現（也稱為 PGP）
+- [gobuster](/gobuster): Gobuster 是一個用於暴力破解的工具
+- [gopass](/gopass): Unix 密碼管理器
+- [gosop](/gosop): GopenPGP 無狀態 CLI
+- [gpg-tui](/gpg-tui): gpg-tui 是 GnuPG 的終端用户界面
+- [grype](/grype): 針對容器鏡像和文件系統的漏洞掃描器
+- [h5i](/h5i): h5i 是一個 Rust Web 框架，把 Web 開發、Lean 4 形式化驗證和紅隊測試統一在一套可組合的框架中。它的 CLI 覆蓋瀏覽器自動化、HTTP 安全測試、偵察以及沙箱化的 AI agent。
+- [haiti](/haiti): 哈希類型識別工具（CLI 和庫）
+- [heretek](/heretek): 用於理解海量知識的 GDB TUI 儀表盤
+- [horcrux](/horcrux): 用於創建和恢復加密文件的工具
+- [inspect-cert-chain](/inspect-cert-chain): 檢查和調試 TLS 證書鏈（無需 OpenSSL）
+- [intermodal](/intermodal): 用於 BitTorrent 種子文件創建、校驗等的命令列工具
+- [kyanos](/kyanos): 可視化數據包在內核中花費的時間，在命令列中觀察和分析
+- [lego](/lego): 用 Go 編寫的 Let's Encrypt/ACME 客户端
+- [lynis](/lynis): lynis 是一個基於 UNIX 的系統的安全審計工具
+- [mc](/mc): MinIO 是 GNU AGPL v3 和商業許可下的雙重許可。要了解更多關於許可和商標指導的信息，請訪問合規頁面
+- [ncat](/ncat): ncat 是一個功能豐富的網絡實用程序，可從命令列跨網絡讀取和寫入數據
+- [nmap](/nmap): 一款用於網絡探測和安全審計的工具
+- [nping](/nping): 一款網絡探測和分析工具，屬於 Nmap 工具套件的一部分
+- [nuclei](/nuclei): Nuclei 是一款快速漏洞掃描器，旨在探測現代應用程序、基礎設施、雲平台和網絡，幫助識別和緩解可利用的漏洞
+- [openssl](/openssl): openssl 是目前最流行的 SSL 密碼庫工具，其提供了一個通用、健壯、功能完備的工具套件
+- [osv-scanner](/osv-scanner): 用 Go 編寫的漏洞掃描器，使用 https://osv.dev 提供的數據
+- [otti](/otti): 基於 TUI 的一次性密碼管理器
+- [p11-kit](/p11-kit): 加載和枚舉 PKCS # 11 模組的庫
+- [pgen](/pgen): 命令列密碼生成器
+- [pillager](/pillager): 掠奪文件系統以查找敏感信息。
+- [pip-audit](/pip-audit): 用於掃描 Python 環境已知漏洞的工具
+- [pwdsafety](/pwdsafety): 用於檢查密碼安全性的命令列工具
+- [pwndbg](/pwndbg): 讓 GDB 和 LLDB 的漏洞利用開發與逆向工程更簡單
+- [rage](/rage): rage 是一種簡單、現代且安全的文件加密工具，使用 Age 格式。
+- [recoverpy](/recoverpy): 在終端中交互式查找並恢復已刪除或被覆蓋的文件
+- [rustscan](/rustscan): 現代端口掃描器
+- [s3scanner](/s3scanner): 掃描 S3 兼容 API 上配置錯誤的 S3 存儲桶
+- [scapy](/scapy): Scapy 是一個用 Python 編寫的強大的交互式數據包操作庫
+- [scorecard](/scorecard): OpenSSF 記分卡 - 開源的安全健康指標
+- [skate](/skate): skate 是一個鍵值對存儲工具
+- [sniffnet](/sniffnet): 用於輕鬆監控您的互聯網流量的應用程序
+- [snitch](/snitch): 更友好的網絡連接檢查工具
+- [snyk](/snyk): Snyk 是開發人員優先的雲本地安全工具
+- [sodium](/sodium): Sodium 是一個現代化、易於使用的軟件庫，用於加密、解密、簽名、密碼散列等
+- [stegcloak](/stegcloak): StegCloak 是一款用 JavaScript 編寫的隱寫術工具，可以將秘密信息隱藏在文本中，肉眼不可見。
+- [tfsec](/tfsec): tfsec 是一款針對 Terraform 代碼的靜態分析安全掃描器
+- [trivy](/trivy): 查找容器、Kubernetes、代碼存儲庫、雲等中的漏洞、錯誤配置、秘密、SBOM
+- [tufw](/tufw): ufw 的終端用户界面
+- [yubikey-agent](/yubikey-agent): Yubikey-agent 是 YubiKeys 的一個無縫 ssh-agent
+- [yubikey-manager](/yubikey-manager): 由 Yubico 開發的工具，用於配置和管理 YubiKey 設備。它提供了一個界面來更改 YubiKey 上的設置，包括 PIN 管理、FIDO2、OTP 和 PIV 功能。此工具支持多種操作系統，使用户能夠自定義 YubiKey 的安全功能，以滿足特定的安全需求。
+- [zizmor](/zizmor): GitHub Actions 的靜態分析工具
+
+### Shell
+
+- [ash](/ash): Almquist Shell（也稱為 shell，Ash 和 SH）是最初由 Kenneth Almquist 在 1980 年代後期撰寫的輕巧的 Unix shell
+- [atuin](/atuin): Atuin 使用 SQLite 資料庫替換現有的 shell 歷史記錄，並記錄命令的附加上下文
+- [bash](/bash): Bash 是 GNU 項目的 Bourne Again SHell
+- [chsh](/chsh): Shadow-utils 軟件包包括將 UNIX 密碼文件轉換為影子密碼格式的必要程序，以及用於管理用户和組帳户的程序
+- [cmdperf](/cmdperf): 命令性能基準測試工具
+- [cy](/cy): 終端中的時間旅行工具
+- [dash](/dash): DASH 是 /bin/sh 的 POSIX 兼容實現，旨在儘可能小
+- [direnv](/direnv): 整理您的 .profiledirenv 是 shell 的擴展。它增加了一個新特性，可以根據工作目錄加載和卸載環境變量
+- [dotbins](/dotbins): 在 dotfiles 中保持二進制文件更新
+- [eg](/eg): 在命令列中提供實用的命令示例
+- [elvish](/elvish): Elvish 是一種富有表現力的編程語言和一種多功能的交互式 shell，無縫組合成一個包
+- [fish](/fish): 用户友好的命令列 shell
+- [gistui](/gistui): 管理 GitHub Gist 的 TUI
+- [gita](/gita): 從容管理多個 git 倉庫
+- [goto](/goto): 易用的終端 SSH 管理器，附帶高級功能
+- [hishtory](/hishtory): 可同步、可查詢、帶上下文的 shell 歷史記錄工具
+- [hoard](/hoard): 命令組織器可以讓你保存經常使用的命令，但這些命令太複雜或太長而難以記憶。
+- [hstr](/hstr): bash 和 zsh shell 歷史記錄建議框 輕鬆查看、導航、搜索和管理您的命令歷史記錄
+- [intelli-shell](/intelli-shell): 為 shell 提供 IntelliSense 般的體驗
+- [jiratui](/jiratui): 從 shell 與 Atlassian Jira 交互的 TUI
+- [jsongrep](/jsongrep): 面向 JSON、YAML、TOML 等序列化格式的路徑查詢語言
+- [lemurs](/lemurs): Rust 編寫的可定製 TUI 顯示/登錄管理器
+- [lnko](/lnko): 簡潔的 stow 風格 dotfile 鏈接器
+- [meteor](/meteor): 高度可配置的 Conventional Commits 提交編寫 CLI
+- [murex](/murex): 更智能的 shell 和腳本環境，具有專為可用性、安全性和生產力而設計的高級功能
+- [nushell](/nushell): Nushell 是一種新型的 shell
+- [omp-manager](/omp-manager): Oh My Posh 的安裝與管理工具，集中瀏覽主題、安裝字體和配置 Shell
+- [parllama](/parllama): Ollama 及其他 LLM 供應商的 TUI 客户端
+- [pathman](/pathman): PATH 管理工具，用於管理 Windows 10、Mac 和 Linux 上的 PATH
+- [percol](/percol): 在 UNIX 上的傳統管道概念中添加交互式選擇的風格
+- [pikpaktui](/pikpaktui): PikPak 雲存儲的 TUI 與 CLI 客户端，純 Rust 實現，支持瀏覽、下載、上傳、流式播放和文件管理
+- [powerline-go](/powerline-go): 用 go 實現的 Powerline 風格 prompt
+- [ralph-tui](/ralph-tui): 通過預設任務清單編排 AI Agent 協作的終端工具
+- [shellcheck](/shellcheck): shell 腳本靜態分析工具
+- [shellfirm](/shellfirm): shellfirm 是終端的安全護欄：在危險命令執行前用一道小挑戰攔下來，覆蓋 git、Kubernetes、Terraform、Docker、各雲與資料庫等 9 類生態的 100+ 條規則，也可作為 MCP 工具供 AI 代理調用；安裝後執行一次 `shellfirm init` 裝上 shell 鈎子。
+- [shfmt](/shfmt): shell 解析器、格式化器和解釋器
+- [splashboard](/splashboard): 基於插件式數據源的可定製終端啓動屏
+- [thefuck](/thefuck): 終端命令糾錯工具
+- [tio](/tio): 串口設備 I/O 工具
+- [tock](/tock): 強大的命令列時間跟蹤工具，以純文本記錄活動日誌，並提供交互式終端界面
+- [wizu](/wizu): 用 Rust 編寫的快速、極簡目錄樹查看器
+- [xonsh](/xonsh): 由 Python 驅動的 shell，能支持用户在命令列中混合使用 Python 和 shell 命令
+- [zim](/zim): Zim 是一個 Zsh 配置框架，它捆綁了插件管理器、有用的模組和各種主題，而不會影響速度
+- [zx](/zx): 能讓你用 js 編寫各種類型腳本的工具
+
+### SSH
+
+- [assh](/assh): assh 是一個智能工具，旨在緊密包裹您的 SSH 和增強它，就像一個超級英雄服裝，有各種小工具安裝
+- [lssh](/lssh): 原生終端的遠程訪問套件，覆蓋 SSH、雲資產清單、並行命令、mux 工作區、文件傳輸與監控
+- [mosh](/mosh): Mosh 是一種替代交互式 SSH 終端的工具。它在 Wi-Fi、蜂窩網絡和長距離連接上更加穩定和靈敏。
+- [openssh-client](/openssh-client): openssh-server 是 OpenSSH 連接工具的客户端
+- [openssh-server](/openssh-server): openssh-server 是 OpenSSH 連接工具的服務端
+- [openssh](/openssh): OpenSSH 是使用 SSH 協議進行遠程登錄的連接工具
+- [putty](/putty): PuTTY 是一個針對 Windows 和 Unix 平台的免費 SSH 和 Telnet 實現，還有一個 xterm 虛擬終端
+- [sake](/sake): sake 是一個用於本地和遠程主機的命令執行工具。
+- [ssh-audit](/ssh-audit): 一個用於 ssh 服務器和客户端配置審核的工具
+- [ssh3](/ssh3): SSH3 是對 SSH 協議的徹底重新審視，將其語義映射到 HTTP 機制之上
+- [sshclick](/sshclick): 基於 Python 和 Click 框架、配 Rich 與 Textual UI 的 SSH 配置終端管理器
+- [sshportal](/sshportal): 一個簡單、有趣且透明的 SSH（和 Telnet）跳板機
+- [sshs](/sshs): 用於管理 SSH 連接的 TUI 工具
+- [sshx](/sshx): 基於 Web 的安全協作終端共享器，一條命令即可把終端實時分享給任意多個用户
+- [trzsz-ssh](/trzsz-ssh): 一個 ssh 客户端的替代品，提供了額外的有用功能，如登錄提示、trzsz（trz / tsz）、批量登錄、記住密碼、zmodem（rz / sz）等。
+- [xxh-xxh](/xxh-xxh): xxh 允許您通過 ssh 在沒有 root 訪問權限或系統安裝的情況下，將喜愛的 Shell 帶到您所在的任何地方。支持 Xonsh Shell、Fish、Zsh、Osquery 等等
+
+### 終端/TUI
+
+- [adembc-lazyssh](/adembc-lazyssh): 靈感來自 lazydocker 和 k9s 的終端 SSH 管理器，用 Go 編寫
+- [adguardian](/adguardian): 用於監控 AdGuard Home 實例的終端工具
+- [adsb-tui](/adsb-tui): 基於 ADS-B 數據的現代航班跟蹤終端界面，以美觀表格展示實時航班信息、國旗與航線
+- [aic](/aic): 獲取 AI 編程助手最新更新日誌的 CLI，覆蓋 Claude Code、Codex、Gemini CLI 等
+- [alacritty](/alacritty): Alacritty 是一個現代終端模擬器，具有合理的默認值，但允許進行廣泛的配置
+- [amux](/amux): 輕鬆並行運行多個編程 Agent 的 TUI
+- [ankitpokhrel-jira-cli](/ankitpokhrel-jira-cli): 功能豐富的交互式 Jira 命令列工具
+- [aptui](/aptui): 面向 APT 系 Linux 發行版的 TUI 包管理器
+- [asciigraph](/asciigraph): 在命令列應用程序中製作輕量級 ASCII 線圖╭┈╯，無需其他依賴項
+- [ashish0kumar-stormy](/ashish0kumar-stormy): 極簡的 neofetch 風格天氣 CLI
+- [bgreenwell-lstr](/bgreenwell-lstr): 用 Rust 編寫的快速、極簡目錄樹查看器
+- [bitchat-tui](/bitchat-tui): 終端內的安全、匿名 P2P 藍牙聊天，Rust 實現的離網加密 TUI 即時通訊
+- [blink](/blink): 最小的 x86-64-linux 模擬器
+- [cfonts](/cfonts): 用於在控制台中顯示好看的 ANSI 字體
+- [chatuino](/chatuino): 功能豐富的 TUI Twitch IRC 客户端
+- [cheznav](/cheznav): chezmoi 的 TUI 界面
+- [clin](/clin): 靈感來自 Obsidian 的 TUI 筆記管理應用
+- [coastalwhite-lemurs](/coastalwhite-lemurs): 用 Rust 編寫的可定製 TUI 顯示/登錄管理器
+- [concord](/concord): 功能豐富的 Discord TUI 客户端
+- [cowsay](/cowsay): Neo Cowsay 是用 Go 編寫的。這個 cowsay 是原始 cowsay 的擴展。添加了更多有趣的選項，並且可以用作庫
+- [cretezy-lazyjj](/cretezy-lazyjj): Jujutsu/jj 的 TUI 界面
+- [cull](/cull): 交互式 TUI 磁盤空間分析器
+- [darya](/darya): 帶 TUI 和實時矩形樹的磁盤佔用分析器
+- [daylight](/daylight): 追蹤日出與日落時間的命令列工具
+- [ddworken-hishtory](/ddworken-hishtory): 可同步、可檢索、帶上下文的 Shell 歷史記錄
+- [dealve-tui](/dealve-tui): 在終端中淘遊戲折扣
+- [depsguard](/depsguard): 加固包管理器配置以抵禦供應鏈攻擊
+- [dimonomid-nerdlog](/dimonomid-nerdlog): 快速、遠程優先、多主機的 TUI 日誌查看器，帶時間線直方圖，無需中心服務器
+- [envx](/envx): 面向開發者的安全強大的環境變量管理器，提供直觀 TUI 與完整 CLI
+- [eugeny-tabby](/eugeny-tabby): Tabby 是 Windows 標準終端 (conhost)、PowerShell ISE、PuTTY、macOS Terminal.app 和 iTerm 的替代品
+- [filessh](/filessh): 面向遠程服務器的快速便捷 TUI 文件瀏覽器
+- [fm](/fm): 終端文件管理器
+- [fnug](/fnug): 一個在終端中同時運行所有 lint、測試和命令的 多路複用器
+- [foot](/foot): foot 是一個輕量、快速的 Wayland 終端模擬器，使用 wlroots 構建。
+- [fztea](/fztea): 在本地終端或通過 SSH 遠程控制 Flipper 設備
+- [ghostty](/ghostty): Ghostty 是一個快速、功能豐富且跨平台的終端模擬器，採用平台原生的用户界面和 GPU 加速。
+- [gitpane](/gitpane): 面向終端的多倉庫 Git 工作區儀表盤
+- [gloomberb](/gloomberb): 運行於終端的金融終端
+- [gnome-terminal](/gnome-terminal): GNOME Terminal 是 GNOME 桌面的默認終端模擬器，使用 VTE 庫。
+- [gocovsh](/gocovsh): 在終端中瀏覽 Go 覆蓋率報告的工具
+- [gotz](/gotz): 一個簡單的命令列工具，用於顯示終端中的多個時區信息。
+- [graph-tui](/graph-tui): 終端裏的圖渲染器與編輯器：正交框線走線、無限畫布、縮放/平移，支持 .gtui、.dot 與 JSON Canvas。
+- [guake](/guake): Guake 是為 GNOME 桌面環境製作的基於 Python 的下拉終端
+- [gum](/gum): gum 是一個集成了多款 Terminal UI 命令列工具，可幫助用户在編寫腳本提供一個用户友好的命令列界面
+- [hazelnut](/hazelnut): 靈感來自 Hazel 的終端自動文件整理器，監控文件夾並按規則歸檔
+- [herdr](/herdr): 駐留於終端的 Agent 多路複用器
+- [hyper](/hyper): hyper 是基於 web 技術的終端
+- [hzfind](/hzfind): 尋找 Hetzner 專用服務器拍賣最佳性價比的 TUI，內置 PassMark CPU 跑分
+- [jira-cli](/jira-cli): 功能豐富的交互式 Jira 命令列工具
+- [jonas-grgt-ktea](/jonas-grgt-ktea): Kafka 的 TUI 客户端
+- [jql](/jql): JSON 查詢語言 CLI 工具
+- [kanban-python](/kanban-python): 用 Python 編寫的終端看板應用程序，可提高您的工作效率🚀
+- [kaskade](/kaskade): Kaskade 是一個用於 Apache Kafka 的文本用户界面（TUI）。
+- [keyb](/keyb): 在終端中創建和查看自定義熱鍵備忘單
+- [kitty](/kitty): 快速，功能豐富，基於圖形處理器的虛擬終端
+- [konsole](/konsole): Konsole 是 KDE 桌面的默認終端模擬器，帶分割、標籤、配置文件等豐富功能。
+- [lazycut](/lazycut): 簡潔的終端視頻裁剪界面
+- [lazyenv](/lazyenv): 管理 .env 文件的 TUI
+- [logmerger](/logmerger): 按合併時間線查看多個日誌文件的 TUI 工具
+- [lsix](/lsix): 像 “ls”，但用於圖像。使用 sixel 圖形在終端中顯示縮略圖。
+- [lstr](/lstr): 用 Rust 編寫的快速、極簡目錄樹查看器
+- [mac-cleanup-go](/mac-cleanup-go): macOS 清理 TUI，掃描緩存與日誌、顯示大小與路徑，可在移入廢紙簍前選擇性刪除
+- [macmod-godap](/macmod-godap): 功能完整的 LDAP TUI
+- [manly](/manly): 一個用於在終端中查看手冊頁面的 TUI。
+- [matheus-git-systemd-manager-tui](/matheus-git-systemd-manager-tui): 管理 systemd 服務的 TUI 應用
+- [mcp-probe](/mcp-probe): Rust 實現的 MCP 客户端庫與調試工具集，既是構建 MCP 集成的生產級 SDK，也是交互式調試器核心
+- [models](/models): 瀏覽各 AI 供應商模型、跑分、編程 Agent 與狀態的 TUI 和 CLI
+- [moribito](/moribito): 基於終端的 LDAP 瀏覽器，可遍歷目錄樹、記錄和自定義 LDAP 查詢
+- [msgvault](/msgvault): 歸檔一生的郵件與聊天，基於 DuckDB 實現離線檢索、分析與 AI 查詢
+- [mufetch](/mufetch): neofetch 風格的音樂 CLI
+- [numbat](/numbat): 支持物理量綱與單位的靜態類型科學計算編程語言
+- [oh-my-posh](/oh-my-posh): Oh My Posh 是一個自定義提示引擎，可以用函數或變量來調整提示字符串
+- [otree](/otree): 用於查看 TUI 樹小部件中的對象 (JSON/YAML/TOML) 的命令列工具
+- [oyo](/oyo): 差異對比與代碼審查工具
+- [parqeye](/parqeye): 在終端直接查看 Parquet 文件內容
+- [pproftui](/pproftui): 面向 Go pprof 數據的終端診斷工具
+- [presenterm](/presenterm): 基於 Markdown 的終端演示工具
+- [procmux](/procmux): 用於進程的終端多路複用器
+- [puffin](/puffin): 美觀的 hledger 終端儀表盤
+- [reader](/reader): 命令列下的網頁可讀性工具，為網頁與 EML 文件提供更易讀的呈現
+- [redthread](/redthread): 終端便利貼釘板 TUI，可在 ASCII 軟木板上拖動便籤、連紅線、切換命名面板，Go 編寫
+- [rio](/rio): Rio 是一個終端，旨在隨處運行，可以作為原生桌面應用程序使用 Rust 編寫，甚至通過 WebAssembly 在瀏覽器中運行。
+- [screen](/screen): Screen 是一個全屏窗口管理器，它在多個進程（通常是交互式 shell）之間複用物理終端
+- [sdrtop](/sdrtop): 面向軟件無線電的終端監測工具，提供實時頻譜、瀑布圖、解調、測量和 SigMF 錄製
+- [sharkdp-numbat](/sharkdp-numbat): 支持物理量綱與單位的靜態類型科學計算編程語言
+- [snowmachine](/snowmachine): 在終端中模擬下雪效果的小工具
+- [spiel](/spiel): 使用終端顯示豐富樣式的演示文稿的 CLI 工具和框架。
+- [ssh-list](/ssh-list): 帶 TUI 界面的 SSH 連接管理器
+- [st](/st): st 是 suckless.org 的極簡 X11 終端模擬器源碼，需要手動編譯與補丁。
+- [starship](/starship): 適用於任何 shell 的最小、速度極快且可無限定製的提示
+- [steamfetch](/steamfetch): Steam 版 neofetch，在終端展示你的 Steam 統計
+- [stormy](/stormy): 極簡的 neofetch 風格天氣 CLI
+- [t-rec](/t-rec): 用 Rust 編寫的極快的終端記錄器，用於為網絡生成動畫 gif 圖像
+- [tabby](/tabby): Tabby 是一個基於 Electron 的跨平台終端，內置 SSH 連接管理器、串口、插件。
+- [tele](/tele): tele 是面向終端的鍵盤優先 Telegram 客户端：vim 風格導航、內聯圖片與語音消息、表情回應與會話文件夾，並支持守護進程模式——沒有窗口打開時仍保持賬號在線並推送桌面通知。
+- [termframe](/termframe): 終端輸出 SVG 截圖工具
+- [terminaltexteffects](/terminaltexteffects): TerminalTextEffects（TTE）是一個終端視覺效果引擎、應用程序和 Python 庫。
+- [terrascope](/terrascope): 終端裏的交互式世界地圖，用 Braille 字符渲染國界、城市名、實時航班、天氣、雷達與地震圖層
+- [tiki](/tiki): 基於 Markdown 的終端無固定形態工作流構建器
+- [tmux](/tmux): tmux 是一個終端多路複用器。
+- [tmuxp](/tmuxp): ession manager for tmux, which allows users to save and load tmux sessions through simple configuration files
+- [tortuise](/tortuise): 在終端中查看高斯濺射點雲
+- [try-rs](/try-rs): 基於 Rust 的極速臨時實驗工作區管理器
+- [trzsz-go](/trzsz-go): trzsz-go 使所有支持本地 shell 的終端都支持 trzsz ( trz / tsz )，類似於 ( rz / sz )，並且兼容 tmux
+- [ttyplot](/ttyplot): 一個用於終端/控制台的實時繪圖工具，數據來源於標準輸入 (stdin)
+- [tuime](/tuime): 使用 Rust 編寫的簡單終端時鐘。
+- [typtea](/typtea): 極簡終端打字測試工具
+- [ugdb](/ugdb): gdb 的替代 TUI
+- [warp](/warp): Warp 是一款基於 Rust 的現代終端，內置 AI，幫助你和你的團隊更快地構建出色的軟件。
+- [wezterm](/wezterm): WezTerm 是一個功能強大的跨平台終端仿真器和多路複用器，由 @wez 編寫，用 Rust winget install 實現
+- [wintui](/wintui): winget 的 Go TUI 前端，基於 Bubble Tea、Bubbles 和 Lip Gloss 構建
+- [youplot](/youplot): YouPlot 是一個在終端上繪製圖形的命令列工具
+- [zellij](/zellij): 一個面向開發人員、運營人員以及任何熱愛終端用户的終端多路複用器
+- [zuse](/zuse): 用 Go 和 Bubbletea 編寫的終端 IRC 客户端
+
+### 測試
+
+- [ali](/ali): 用於執行實時分析的負載測試工具
+- [cmocka](/cmocka): C 的單元測試框架
+- [conftest](/conftest): 使用 Open Policy Agent Rego 查詢語言針對結構化配置數據編寫測試
+- [fio](/fio): fio（Flexible I/O Tester）由 Jens Axboe 編寫，是 Linux 上事實標準的靈活 I/O 基準測試工具 —— 可自定義 IO 引擎、塊大小、隊列深度、讀寫模式，輸出吞吐量與延遲分佈。`ljh-sh/fio` 發行版提供 5 個目標的靜態構建（x86_64/aarch64 Linux musl、aarch64/x86_64 macOS、x86_64 Windows）。
+- [goss](/goss): Goss 是一個基於 YAML 的 serverspec 替代工具，用於驗證服務器的配置。它允許用户從當前系統狀態生成測試，從而簡化了編寫測試的過程
+- [hey](/hey): HTTP 負載生成器，ApacheBench (ab) 的替代工具
+- [hyperfine](/hyperfine): 命令列基準測試工具。
+- [lakefs](/lakefs): 一個開源工具，可將對象存儲轉換為類似 Git 的存儲庫
+- [loadtest](/loadtest): 對選定的 HTTP 或 WebSockets URL 運行負載測試
+- [locust](/locust): Locust 是一個用於 HTTP 和其他協議的開源性能/負載測試工具
+- [octocov](/octocov): 一個用於收集代碼指標（代碼覆蓋率、代碼與測試比率、測試執行時間和您自己的自定義指標）的工具包
+- [oha](/oha): HTTP 負載生成器
+- [py-spy](/py-spy): Py-Spy 是 Python 程序的抽樣探測器
+- [siege](/siege): Siege 是一個開源的迴歸測試和基準測試工具
+- [wrk](/wrk): HTTP 基準測試工具
+
+### 源碼控制管理
+
+- [changesets](/changesets): 管理版本控制和變更日誌的工具，重點關注多包存儲庫
+- [dvc](/dvc): DVC 是利用現有軟件工程工具集的數據科學工具
+- [lore](/lore): Lore 是一個開源版本控制系統，旨在實現數據和團隊前所未有的可擴展性。
+- [mercurial](/mercurial): Mercurial 是一款免費的分佈式源代碼控制管理工具
+- [scm-workbench](/scm-workbench): SCM WorkBench 是一個 GUI，可以方便地以 PySVN WorkBench 的風格使用 Git、 Mercurial (hg)和 Subversion (svn)存儲庫
+- [semantic-release](/semantic-release): semantic-release 自動化了整個包發佈工作流程，包括：確定下一個版本號，生成發行説明，以及發佈包
+- [subversion](/subversion): 面向大眾的企業級集中版本控制
+- [svn-workbench](/svn-workbench): Pysvn-workbench 是用 Python 語言編寫的 Subversion 修訂控制系統的工作台(圖形客户機)
+
+### Git 服務
+
+- [act](/act): 在本地運行您的 GitHub Actions
+- [act3](/act3): 用於查看 Github Actions 最近 3 次運行結果的命令列工具
+- [act_runner](/act_runner): 運行 Gitea Actions
+- [atomgit-cli](/atomgit-cli): AtomGit 命令列工具，用於管理倉庫、議題、拉取請求和發佈
+- [gcli](/gcli): 可移植的 Git(hub|lab|tea)/Forgejo/Bugzilla CLI 工具
+- [gh](/gh): GitHub 官方的命令列工具，用於在命令列界面中與 GitHub 進行交互
+- [gitea](/gitea): 無痛自託管一體化軟件開發服務，包括 Git 託管、代碼審查、團隊協作、包註冊和 CI/CD
+- [gitsocial](/gitsocial): 跨代碼託管平台的協作平台
+- [glab](/glab): GitLab CLI 工具將 GitLab 帶到您的命令列
+- [goreleaser](/goreleaser): goreleaser 是 Go 項目的發佈自動化工具
+- [octotype](/octotype): 受 monkeytype 啓發、注重自定義的 TUI 打字訓練器（開發中）
+- [soft-serve](/soft-serve): soft-serve 是一個用於命令列的自託管 Git 服務器
+- [tea](/tea): 與 Gitea 服務器交互，Gitea 官方 CLI
+
+### Git 工具
+
+- [bit](/bit): 一個實驗性的現代化 git CLI，構建在 git 之上，能提供豐富的 git 命令和選項的相關建議
+- [bpb](/bpb): bpb 是一個自動簽署 Git 提交的工具，為此目的取代了 gpg
+- [branchlet](/branchlet): 簡潔的 CLI Git worktree 管理器
+- [brows](/brows): 一個用於在終端中瀏覽 GitHub releases 的命令列工具
+- [bzr](/bzr): Bazaar (bzr) 是一個分散的修訂控制系統，旨在易於開發人員和最終用户
+- [clog-cli](/clog-cli): clog 根據本地 git 元數據自動創建更改日誌
+- [cocogitto](/cocogitto): Cocogitto 是用於常規 Commit 和 Semver 規範的 CLI 和 GitOps 工具箱
+- [commitlint](/commitlint): 校驗 git commit 提交信息
+- [convco](/convco): 傳統的提交、更改日誌、版本控制、驗證
+- [critique](/critique): 用於審查 git 改動的 TUI
+- [czg](/czg): 生成標準化 git 提交消息的交互式 CLI
+- [diffnav](/diffnav): 基於 delta 的 git diff 分頁器，帶 GitHub 風格的文件樹
+- [eureka](/eureka): eureka 是一個 CLI 工具，它允許您使用首選編輯器快速寫下一個想法，然後將這個想法提交併推送到您的想法 git 存儲庫中
+- [forgit](/forgit): 用於使用 Git 交互的命令列工具，由 fzf 提供支持
+- [froggit](/froggit): 通過可視化反饋和鍵盤操作簡化 Git 工作流
+- [gfold](/gfold): 用於跟蹤目錄中多個 Git 存儲庫的命令列工具。
+- [gh-dash](/gh-dash): 一個 GitHub (gh) CLI 擴展，用於顯示一個儀表板，展示根據你關心的過濾條件篩選出的拉取請求和問題。
+- [ghq](/ghq): 輕鬆管理遠程倉庫
+- [git-absorb](/git-absorb): git absorb 會自動識別哪些提交是可以安全修改的，哪些階段性更改屬於每個提交。然後它將編寫修復程序
+- [git-annex](/git-annex): git-annex 是 git 用户命令列界面管理工具
+- [git-branchless](/git-branchless): Git-branchless 是一套在各方面增強 Git 的工具
+- [git-cc](/git-cc): 幫助編寫常規提交的 git 擴展
+- [git-chglog](/git-chglog): 用 Go (Golang) 實現的 CHANGELOG 生成器
+- [git-cinnabar](/git-cinnabar): Git-cinnabar 是一個與倉庫交互的 git 遠程助手
+- [git-commit-helper](/git-commit-helper): 使用人工智能自動生成並提交 Git 消息
+- [git-gone](/git-gone): 清理提取請求的陳舊 Git 分支
+- [git-grab](/git-grab): 一個小工具，克隆 git 庫到一個標準位置，按域名和路徑組織。它運行在 BSD、 Linux、 macOS、 Windows 等系統上
+- [git-lfs](/git-lfs): Git LFS 是一個命令列擴展， 使用 Git 管理大文件的規範 。
+- [git-publish](/git-publish): 準備和存儲修訂補丁作為 git 標記
+- [git-sizer](/git-sizer): 計算 Git 存儲庫的各種大小指標，標記那些可能導致問題的指標
+- [git-split-diffs](/git-split-diffs): GitHub 樣式拆分（並排）差異，並在終端中突出顯示語法。
+- [git-tidy](/git-tidy): 整理陳舊的 git 分支
+- [git-trim](/git-trim): git-trim 是 git fetch --prune 缺少的伴侶，也是 &lt;bash oneliner HERE> 的正確、更安全、更快的替代品
+- [git-who](/git-who): 文件樹級別的 git blame
+- [git](/git): Git 是一個免費的開源分散式版本控制，旨在以快速高效的方式處理從小到大的各種項目
+- [gitifyhg](/gitifyhg): 用於將 git 作為汞存儲庫的客户端的工具
+- [gitleaks](/gitleaks): gitleaks 是一個 SAST 工具，用於檢測和防止 git repos 中的硬編碼秘密，如密碼、api 密鑰和令牌
+- [gitlogue](/gitlogue): 終端中的電影感 Git 提交回放工具，將提交歷史變成動畫故事
+- [gitmoji-cli](/gitmoji-cli): gitmoji 交互式命令列工具，用於在提交時使用表情符號。
+- [gitnr](/gitnr): 一個跨平台 CLI 實用程序，使用模板創建 .gitignore 文件
+- [gitopolis](/gitopolis): 輕鬆管理多個 GIT 存儲庫
+- [gitoxide](/gitoxide): gitoxide 是用 Rust 編寫的 git 實現，用於開發面向未來的應用程序，這些應用程序力求正確性和性能，同時提供令人愉快且不足為奇的開發人員體驗
+- [gitql](/gitql): Git Query 語言是一種類似於語言，可以在.git 文件上執行查詢，並支持大多數 SQL 功能，例如分組，訂購和聚合功能
+- [gitu](/gitu): 受 Magit 啓發的 TUI Git 客户端
+- [gitui](/gitui): gitui 是一個基於終端的 Git 用户界面工具
+- [gitweb](/gitweb): 在瀏覽器中打開當前遠程倉庫
+- [gix](/gix): 一個慣用、精簡、快速和安全的純 Rust 實現的 Git
+- [gri](/gri): Git/Gerrit 審查界面，便於管理來自多服務器的變更請求
+- [grv](/grv): GRV 是一個基於終端的界面，用於查看 Git 倉庫。
+- [husky](/husky): Git hooks 管理工具
+- [jj](/jj): 既簡單又強大的與 Git 兼容的 VCS
+- [jjui](/jjui): 面向 Jujutsu 版本控制系統的 TUI
+- [koji](/koji): 用於創建常規提交的交互式 CLI
+- [lazycelery](/lazycelery): 監控和管理 Celery worker 與任務的 TUI，靈感來自 lazydocker 和 lazygit
+- [lazygit](/lazygit): 一個 `git` 命令的終端 UI
+- [lazyjira](/lazyjira): lazygit 風格的 Jira 客户端
+- [lazyworktree](/lazyworktree): 終端下便捷的 Git worktree 管理 CLI 和 TUI
+- [lefthook](/lefthook): 快速而強大的 Git hooks 管理器適用於任何類型的項目
+- [mani](/mani): mani 是一個 CLI 工具，用於管理多個倉庫，方便用户在微服務、多項目系統、多個庫或任何倉庫集合中進行集中式拉取和跨倉庫命令執行。
+- [onefetch](/onefetch): 命令列 Git 信息工具
+- [pre-commit](/pre-commit): 用於管理和維護多語言預提交掛鈎的框架
+- [prs](/prs): prs 讓你可以通過終端隨時瞭解 pull requests 的最新動態
+- [serie](/serie): 用於在終端中渲染豐富的 git 提交圖的命令列工具
+- [tig](/tig): tig 是一個基於 nucurses 的 git 文本模式界面
+- [worktrunk](/worktrunk): Worktrunk 是面向 AI 代理並行工作流的 Git worktree 管理 CLI，讓 worktree 像分支一樣簡單易用，並提供交互式選擇器、鈎子、shell 集成與寫時複製構建緩存
+
+### 虛擬化
+
+- [cygwin](/cygwin): Cygwin 是 GNU 和開源工具的大型集合，它們提供類似於 Windows 上的 Linux 發行版的功能
+- [kvm](/kvm): KVM (Kernel-based Virtual Machine)是一種完全虛擬化
+- [microsandbox](/microsandbox): 簡單、快速、本地化的微型虛擬機，適用於不受信任的工作負載
+- [mingw-w64](/mingw-w64): Mingw-w64 是原始 mingw.org 項目的進步，旨在支持 Windows 系統上的 GCC 編譯器
+- [nemu](/nemu): QEMU 的 Ncurses UI
+- [qemu](/qemu): 一個通用的開源機器模擬器和虛擬化器
+- [smolvm](/smolvm): 可移植、輕量、自包含的虛擬機，用於在本地以硬件隔離方式運行 Linux 工作負載
+- [vagrant](/vagrant): Vagrant 是用於管理虛擬機生命週期的命令列實用程序
+- [virtualbox](/virtualbox): VirtualBox 是一款開源虛擬機軟件
+
+### WebAssembly
+
+- [jco](/jco): 用於使用 WebAssembly 組件的 JavaScript 工具
+- [wabt](/wabt): WABT（我們發音為“wabbit”）是一套用於 WebAssembly 的工具
+- [wasm-pack](/wasm-pack): wasm-pack 是一個用於構建和使用由 Rust 生成的 WebAssembly 的工具，可以輕鬆地與 JavaScript 集成。
+- [wasm-tools](/wasm-tools): 用於 WebAssembly 模組低級操作的 CLI 和 Rust 庫
+- [wasmedge](/wasmedge): WasmEdge 是一個輕量級、高性能和可擴展的 WebAssembly 運行時，適用於雲原生、邊緣和去中心化應用程序
+- [wasmer](/wasmer): Wasmer 是一個快速和安全的 WebAssembly 運行時
+- [wasmtime](/wasmtime): 一個快速、安全的 WebAssembly 運行時
+
+### Web
+
+- [blacksheep-cli](/blacksheep-cli): 啓動 BlackSheep 項目的客户端
+- [blacksheep](/blacksheep): BlackSheep 是一個異步 Web 框架，用於使用 Python 構建基於事件的 Web 應用程序
+- [buku](/buku): buku 是一個書籤管理器和個人文本迷你網絡
+- [coredns](/coredns): CoreDNS 是一個 DNS 服務器/轉發器，用 Go 編寫，鏈接插件。每個插件執行 (DNS) 功能。
+- [ddev](/ddev): DDEV 是一款開源工具，可在幾分鐘內啓動本地 Web 開發環境。它支持 PHP 和 Node.js。
+- [encore](/encore): Encore 是自動提供類型安全基礎設施的開發平台，從本地開發到在 AWS/GCP 上在雲中擴展生產
+- [google-indexing-script](/google-indexing-script): 在 48 小時內讓你的網站被 Google 收錄
+- [nextjs](/nextjs): Next.js 是一個用於構建全棧 Web 應用程序的 React 框架。
+- [webtorrent-cli](/webtorrent-cli): webtorrent-cli 是一個簡單的 torrent 客户端，可用於 Node.js，作為命令列應用
+
+### API 工具
+
+- [elements](/elements): Elements 是一個 API 文檔工具包，利用 OpenAPI 和 Markdown (CommonMark)提供漂亮的、交互式的 API 參考文檔，可以與任何現有的內容管理系統或單頁應用集成
+- [httpie](/httpie): httpie - 命令列 HTTP 客户端，用户友好的 cURL 替代品
+- [httplab](/httplab): 用於檢查 HTTP 請求並在終端中模擬其響應的交互式 Web 服務器。
+- [httpx](/httpx): Python 的下一代 HTTP 客户端
+- [httpyac](/httpyac): 用於執行 *.http, *.rest 文件的命令列工具
+- [hurl](/hurl): 用於運行以簡單純文本格式定義的 HTTP 請求
+- [posting](/posting): Posting 是一個 HTTP 客户端，與 Postman 和 Insomnia 類似。
+- [wireman](/wireman): WireMan 是一個基於終端的 gRPC 客户端。
+
+### Web 瀏覽器
+
+- [HolyClaude](/holyclaude): AI 編程工作站：Claude Code + Web UI + 7 個 AI CLI + 無頭瀏覽器 + 50+ 工具
+- [agent-browser](/agent-browser): 面向 AI Agent 的瀏覽器自動化 CLI
+- [amfora](/amfora): 一個用於 Gemini 協議的漂亮終端瀏覽器。
+- [arc](/arc): Arc 是一個 Chromium 瀏覽器，專注多空間 / 多面板的生產力工作流。
+- [brave](/brave): Brave 是一個注重隱私的 Chromium 瀏覽器，內置廣告攔截、防追蹤與可選 VPN。
+- [browser-run](/browser-run): 從命令列在瀏覽器內運行代碼
+- [browser-use](/browser-use): 讓 AI Agent 輕鬆接入並自動化網站任務的工具
+- [browsh](/browsh): Browsh 是一個完全現代化的基於文本的瀏覽器。
+- [capture-website-cli](/capture-website-cli): 從命令列捕獲網站的屏幕截圖
+- [chromium](/chromium): Chromium 是 Google Chrome 的開源上游項目，提供同源代碼但無 Google 專有服務。
+- [ddgr](/ddgr): ddgr 是一個命令列實用程序，用於從終端搜索 DuckDuckGo（html 版本）
+- [edge](/edge): Microsoft Edge 是 Microsoft 的 Chromium 瀏覽器，與 Windows 深度集成，內置 Copilot AI。
+- [elinks](/elinks): ELinks 是一款功能豐富、先進且成熟的文本模式網頁瀏覽器，支持 HTTP、FTP 等協議。
+- [firefox](/firefox): 火狐是自由及開源，由 Mozilla 基金會及其子公司 Mozilla 公司開發的網頁瀏覽器
+- [google-chrome](/google-chrome): Google Chrome 是一個由 Google 開發的快速、安全的網頁瀏覽器，基於 Blink 引擎。
+- [gotty](/gotty): 將終端共享為 Web 應用程序
+- [jekyll](/jekyll): Jekyll 是一個簡單的、Blog感知的靜態站點生成器，非常適合個人、項目或組織站點
+- [librewolf](/librewolf): LibreWolf 是 Firefox 的無遙測分支，移除了所有 Mozilla 跟蹤並強化隱私默認。
+- [links](/links): Links 是一款圖形和文本模式的網頁瀏覽器。
+- [lynx](/lynx): Lynx 是一款功能齊全的全球範圍網頁瀏覽器，適用於通過光標可尋址字符單元終端或模擬器連接到 Unix 和 VMS 平台的用户。
+- [obscura](/obscura): Obscura 是一款面向 AI Agent 與網絡爬蟲的開源無頭瀏覽器引擎，基於 Rust 與嵌入式 V8 實現，支持 CDP / Puppeteer / Playwright，內置反指紋與追蹤攔截。
+- [ollama-client](/ollama-client): 在瀏覽器中與本地 LLM 對話的輕量、隱私優先 Chrome 擴展，支持 Ollama、LM Studio 和 llama.cpp 流式對話
+- [opera](/opera): Opera 是一個歷史悠久的 Chromium 瀏覽器，自帶內置廣告攔截、VPN 與消息應用。
+- [playwright](/playwright): Playwright 是一個 Web 測試和自動化的框架，它允許用一個 API 測試 Chromium、 Firefox 和 WebKit
+- [safari](/safari): Safari 是 Apple 的網頁瀏覽器，基於 WebKit 引擎，與 macOS / iOS / iPadOS 深度集成。
+- [tor-browser](/tor-browser): Tor Browser 是通過 Tor 網絡路由流量的 Firefox 派生版，專為匿名瀏覽設計。
+- [trafilatura](/trafilatura): 用於收集 Web 上文本的 Python 包和命令列工具
+- [ttyd](/ttyd): ttyd 是一個簡單的命令列工具，用於通過 Web 共享終端
+- [vivaldi](/vivaldi): Vivaldi 是一個高度可定製的 Chromium 瀏覽器，內置標籤平鋪、筆記、郵件與 RSS 閲讀器。
+- [zen](/zen): Zen Browser 是基於 Firefox 的現代化分屏 / 工作區瀏覽器，注重隱私與極簡設計。
+
+### Web 基礎設施
+
+- [apache](/apache): Apache HTTP 服務器項目致力於為現代操作系統（包括 UNIX 和 Windows）開發和維護開源 HTTP 服務器
+- [caddy](/caddy): 多功能多平台的 HTTP/1-2-3 Web 服務器
+- [dufs](/dufs): Dufs 是一款獨特的實用文件服務器，支持靜態服務、上傳、搜索、訪問控制、webdav...
+- [hugo](/hugo): Hugo 是一個用 Go 編寫的靜態站點生成器
+- [minio](/minio): MinIO 是一個高性能、兼容 S3 的對象存儲
+- [nginx](/nginx): nginx 是一個 HTTP 和反向代理服務器、郵件代理服務器和通用 TCP/UDP 代理服務器，最初由 Igor Sysoev 編寫
+- [ngxtop](/ngxtop): nginx 服務器的實時監控工具
+- [rustfs-cli](/rustfs-cli): 用 Rust 編寫的與 S3 兼容的命令列客户端
+- [rustfs](/rustfs): 用 Rust 構建的高性能分佈式對象存儲系統
+- [serve](/serve): 在本地設備或局域網上啓動靜態網站、單頁應用，甚至是單個靜態文件
+- [tomcat](/tomcat): Apache Tomcat
+- [zola](/zola): 單個二進制中的快速靜態站點生成器，所有內容都內置
+
+### Web 模板
+
+- [htmx](/htmx): htmx 讓你可以直接在 HTML 中使用 AJAX、CSS 過渡、WebSocket 和服務器發送事件，利用屬性來實現，因此你可以以超文本的簡潔性和強大功能構建現代用户界面。
+- [hygen](/hygen): hygen 是簡單、快速、可擴展的代碼生成器，它存在於您的項目中。
+- [mako](/mako): 一個高性能的模板引擎，類似於 Jinja2 或 Django 模板引擎，用於在 Python 應用程序中生成動態內容
+- [mkdocs](/mkdocs): MkDocs 是一個快速、簡單、華麗的靜態站點生成器，適用於構建項目文檔
+- [yo](/yo): 運行 Yeoman generators 的 CLI 工具
+
+### 雜項
+
+- [halp](/halp): 一個用於獲取命令列工具幫助的命令列工具
+- [licensor](/licensor): 根據標準輸出的 SPDX ID 編寫一個許可證
+- [wut](/wut): 一個 CLI 工具，用於解釋你最後一條命令的輸出。
+
+### 其他
+
+- [UxPlay](/uxplay): 適用於 Linux、macOS 和 Unix 的 AirPlay 鏡像和 AirPlay 音頻服務器
+- [aribb24](/aribb24): 一個用於 ARIB STD-B24、 JIS 8 位字符解碼和 MPEG-TS 流解析的庫
+- [bash-completion](/bash-completion): bash-completion  是 Bash Shell 的命令列命令完成的集合
+- [bash-preexec](/bash-preexec): Bash 的 preexec 和 precmd 函數就像 Zsh 一樣。
+- [bcat](/bcat): 通過管道連接到瀏覽器的實用程序
+- [carapace-bin](/carapace-bin): Carapace-bin 是一個命令列補全工具，能為多個 CLI 命令提供參數補全，並可跨多個 POSIX 和非 POSIX shell 工作。
+- [cfn-lint](/cfn-lint): 根據 AWS CloudFormation 資源規範和其他檢查驗證 AWS CloudFormation yaml/json 模板
+- [coala](/coala): 獨立於語言且易於擴展的代碼分析應用程序
+- [concat-md](/concat-md): CLI 和 API 連接 markdown 文件，並根據需要進行修改
+- [coreutils](/coreutils): GNU 核心實用程序是 GNU 操作系統的基本文件、shell 和文本操作實用程序
+- [dav1d](/dav1d): dav1d 是一個 AV1 跨平台解碼器，開源，並致力於速度和正確性
+- [dbus](/dbus): 消息總線系統，提供應用程序之間的通信
+- [digon](/digon): 將 Markdown 風格的表達方式轉換為 ASCII 藝術表示形式
+- [discordo](/discordo): Discordo 是一個輕量級的、安全的、功能豐富的 Discord 終端客户端
+- [docbook-xsl](/docbook-xsl): 用於創建與表示無關的文檔的 XML 詞彙表
+- [docbook](/docbook): DocBook 是 OASIS DocBook 技術委員會維護的一個模式(包括 RELAX NG、 SGML 和 XML DTD 以及 W3C XML Schema 等多種語言)
+- [dokuwiki](/dokuwiki): DokuWiki1 是一個簡單易用、用途多樣並且不依賴資料庫的開源維基軟件
+- [emoj](/emoj): 從命令列文本中查找相關表情符號
+- [envsubst](/envsubst): 管理 go 的環境變量
+- [firework-rs](/firework-rs): 一個跨平台的終端 ASCII 藝術煙花模擬器
+- [flamelens](/flamelens): 終端中的交互式火焰圖查看器。
+- [flameshow](/flameshow): 一個在終端中查看火焰圖的工具。
+- [funky](/funky): Funky 將 shell 函數提升到了一個新的水平，使它們更易於定義、更靈活且更具交互性
+- [gdb-dashboard](/gdb-dashboard): GDB Dashboard 是一個獨立的 `.gdbinit` 文件，使用 Python API 編寫，提供一個模組化的界面，顯示關於正在調試的程序的相關信息。
+- [gomuks](/gomuks): 用 Go 編寫的 Matrix 客户端
+- [googler](/googler): 在終端中使用谷歌搜索(已存檔)
+- [halibut](/halibut): Halibut 是一種文檔生產系統
+- [hicolor-icon-theme](/hicolor-icon-theme): FreeDesktop.org 圖標主題的後備主題
+- [irssi](/irssi): Irssi 是一個模組化文本模式聊天客户端。它內置了 IRC 支持。
+- [iso-codes](/iso-codes): 該項目在一個地方提供各種 ISO 標準(國家、語言、語言腳本和貨幣名稱)的列表
+- [jupyterlab](/jupyterlab): JupyterLab 計算環境
+- [kb](/kb): 極簡的命令列知識庫管理器
+- [keep](/keep): Meta CLI 工具包：個人 shell 命令管理器和 snippets 管理器
+- [librist](/librist): 一個可以輕鬆地將 RIST 協議添加到應用程序中的庫
+- [libvdpau](/libvdpau): 開源視頻解碼和演示 API 庫
+- [lychee](/lychee): 一款用 Rust 編寫的快速、異步的鏈接檢查器。
+- [mapscii](/mapscii): ASCII 世界地圖渲染器
+- [mcabber](/mcabber): mcabber 是一個小型的 XMPP（Jabber）控制台客户端。
+- [meli](/meli): Meli 是一個可配置且可擴展的電子郵件客户端，具有合理的默認設置。
+- [mesa-glu](/mesa-glu): Mesa OpenGL 實用程序庫
+- [mutt](/mutt): Mutt 是一個小巧但功能強大的基於文本的郵件客户端，適用於 Unix 操作系統。
+- [nap](/nap): 基於終端的代碼片段管理器，具有命令列界面 (CLI) 和文本用户界面 (TUI)
+- [nb.sh](/nb.sh): 一個功能豐富的便攜腳本, 提供在命令列和本地網絡中記筆記、書籤、加密存檔、搜索、Git 版本控制、同步、標籤等服務和功能
+- [oh-my-bash](/oh-my-bash): Oh-My-BASH 是一個開源的、社區驅動的框架，用於管理您的 BASH 配置
+- [oh-my-fish](/oh-my-fish): Fish Shell 框架
+- [oh-my-zsh](/oh-my-zsh): Oh My Zsh 是一個開源、社區驅動的框架，用於管理您的 zsh 配置
+- [omekasy](/omekasy): Omekasy 是一個命令列應用程序，可以將輸入中的字母數字字符轉換為 Unicode 中定義的各種樣式
+- [pet](/pet): pet 是一個簡單的命令列片段管理器
+- [qrcp](/qrcp): 無需離開終端，掃描二維碼即可通過 wifi 將文件從計算機傳輸到移動設備
+- [qrencode](/qrencode): 一個用於將數據編碼為 QR 碼符號的開源命令列工具和庫
+- [qrtool](/qrtool): 用於編碼或解碼二維碼的實用程序
+- [revive](/revive): Go 語言代碼質量檢測工具（golint 替代品），可配置且更為美觀
+- [rover](/rover): Rover 是使用 Apollo GraphOS 管理和維護圖形的命令列界面
+- [scli](/scli): scli 是一個簡單的終端用户界面，用於 Signal。它使用 signal-cli 和 urwid 庫。
+- [shelljs](/shelljs): Node.js 的可移植 Unix shell 命令
+- [shx](/shx): shx 讓您在 Node.js 項目中輕鬆使用跨平台的 Unix 命令。
+- [sncli](/sncli): Simplenote CLI (Simplenote 是一款簡單而輕量級的筆記應用程序，旨在提供清晰、直觀的筆記管理體驗)
+- [sunbeam](/sunbeam): Sunbeam 是一個通用的命令列啓動器
+- [sup](/sup): Sup 是一個簡單的部署工具，可以在多個主機上並行執行給定的命令集。
+- [terminal_velocity](/terminal_velocity): (已存檔)一款適用於 UNIX 終端的快速、跨平台筆記應用程序，它是 OS X 應用程序 Notational Velocity 的克隆
+- [tinboard](/tinboard): 基於終端的 pinboard.in 客户端
+- [tiny](/tiny): tiny 是用 Rust 編寫的 IRC 客户端
+- [toot](/toot): Toot 是一個命令列（CLI）和終端用户界面（TUI）工具，用於從命令列與 Mastodon（及其他兼容）實例進行交互。
+- [tsung](/tsung): Tsung 是一個多協議分佈式負載測試工具
+- [tut](/tut): tut 是一個用於 Mastodon 的 TUI，具有 Vim 風格的鍵盤映射。
+- [twitch-tui](/twitch-tui): twitch-tui 是一個終端用户界面（TUI）工具，用於讀取和與 Twitch 聊天用户互動。
+- [typos](/typos): 源代碼拼寫檢查器
+- [ulp](/ulp): Ulp 是一個命令列工具，可用於查找給定輸入的 URL 並與之交互。
+- [w3m](/w3m): 一個基於文本的網頁瀏覽器
+- [wait-on](/wait-on): wait-on 是一個跨平台命令列實用程序和 Node.js API, 它將等待文件、端口、套接字和 http(s) 資源變得可用
+- [watchexec](/watchexec): watchexec 是一個簡單的獨立工具，可以監視路徑並在檢測到修改時運行命令
+- [weechat](/weechat): WeeChat 是一個快速、輕量且可擴展的聊天客户端，具有基於文本的用户界面。
+- [wego](/wego): 終端的天氣應用程序
+- [xlings](/xlings): 一個用於編程開發、學習和課程搭建的開發者工具集
+- [zrok](/zrok): 基於 OpenZiti 構建的地理規模、下一代點對點共享平台。
+- [zsh](/zsh): Zsh patched to support Actually Portable Executables git://git.code.sf.net/p/zsh/code (upstream pending)
+
+### temp
+
+- [1panel](/1panel): 1Panel 是新一代的 Linux 服務器運維管理面板
+- [activerecord-migrations](/activerecord-migrations): 用於簡化非 Rails 項目中的 ActiveRecord 遷移的 gem
+- [atac](/atac): ATAC（Arguably a Terminal API Client）是一款可以説是終端中的 API 客户端。它借鑑了諸如 Postman、Insomnia 甚至 Bruno 等知名客户端的設計理念，但完全運行在終端中，無需圖形界面環境。
+- [atomicparsley](/atomicparsley): AtomicParsley 是一個輕量級命令列程序，用於讀取、解析元數據並將其設置為 MPEG-4 文件，特別是 iTunes 風格的元數據
+- [awless](/awless): awless 是一個功能強大、創新且小型的命令列界面 (CLI)，用於管理 Amazon Web Services
+- [bingrep](/bingrep): 對來自各種操作系統和架構的二進制文件進行 Greps，併為它們着色
+- [bloaty](/bloaty): Bloaty：二進制文件的大小分析器
+- [bnfgen](/bnfgen): BNFGen 是一個基於上下文無關語法的隨機文本生成器
+- [boxercrab](/boxercrab): 使用 Rust 實現 MySQL binlog 解析器
+- [chatbot-ui](/chatbot-ui): 適用於每個模型的人工智能聊天
+- [cidr-merge](/cidr-merge): 一個簡單的實用程序來合併 ip/ip cidr/ip 範圍，支持 IPv4/IPv6
+- [coap-cli](/coap-cli): COAP-CLI 是基於 Node.js 和 Node-coap 建立的 COAP 的命令列接口
+- [gem-book](/gem-book): 將 Markdown 文檔轉換為單頁應用程序 (SPA)
+- [gifsicle](/gifsicle): 創建、操作和優化 GIF 圖像和動畫
+- [glance](/glance): Glance 是一個 OpenStack 項目，提供服務和相關庫來存儲、瀏覽、共享、分發和管理可啓動磁盤映像、與初始化計算資源密切相關的其他數據以及元數據定義
+- [hancock](/hancock): 管理多個遠程服務器並遠程執行命令
+- [httpsever](/httpsever): 一個非常簡單的 http static server, 通常用於測試
+- [image2ascii](/image2ascii): 一個將圖像轉換為 ASCII 圖像的庫，並提供命令列工具以方便使用
+- [jb](/jb): jb = javascript + bash
+- [jilla](/jilla): jilla 是專為懶人設計的 Jira 客户端
+- [jira-cmd](/jira-cmd): 基於 jilla 的 Jira 命令列界面
+- [jumpserver](/jumpserver): JumpServer 是廣受歡迎的開源堡壘機，是符合 4A 規範的專業運維安全審計系統
+- [keypairs](/keypairs): 跨平台命令列工具和 Golang 庫，可與 RSA、ECDSA、PEM、DER、JWK 和 JOSE 套件配合使用
+- [kramdown](/kramdown): kramdown 首先是一個用於將 Markdown 超集編寫的文本轉換為 HTML 的庫
+- [liquibase](/liquibase): Liquibase 是一種資料庫架構變更管理解決方案，使您能夠更快、更安全地修改和發佈從開發到生產的資料庫變更
+- [mad](/mad): 為任何域名和 IP 簽發證書
+- [markdown](/markdown): Markdown 轉換器和文檔生成器
+- [markdownlint-cli](/markdownlint-cli): Markdownlint 命令列接口
+- [markdownlint-cli2](/markdownlint-cli2): 快速、靈活、基於配置的命令列界面，用於使用 markdownlint 庫對 Markdown/CommonMark 文件進行 linting
+- [markedpp](/markedpp): markedpp 是在 Markdown 編寫的文檔的預處理器
+- [md-fileserver](/md-fileserver): 在瀏覽器中本地查看 Markdown 文件。
+- [mdless](/mdless): mdless 是一個實用程序，可提供終端中標記文件的格式化和突出顯示的視圖
+- [mdp](/mdp): 基於命令列的 Markdown 演示工具
+- [mindforger](/mindforger): 筆記本和 Markdown 編輯器
+- [mongocli](/mongocli): MongoDB CLI 是現代命令列接口，使您能夠從終端管理 MongoDB 服務
+- [mongodb-atlas](/mongodb-atlas): 用於在整個軟件開發生命週期（從本地環境一直到雲端）管理 MongoDB Atlas。
+- [mongosh](/mongosh): 用於與 MongoDB 資料庫交互的 CLI
+- [multitail](/multitail): MultiTail 允許您在終端的多個窗口中監視日誌文件和命令輸出、着色、過濾和合並
+- [newman](/newman): Newman 是 Postman 的命令列收集運行程序
+- [pacvim](/pacvim): PacVim 是一款教你 vim 命令的遊戲
+- [pingora](/pingora): Pingora 是一個 Rust 框架，用於構建快速、可靠和可編程的網絡系統
+- [postman](/postman): Postman CLI 是由 Postman 開發、支持和簽名的命令列配套工具
+- [protoc-gen-go](/protoc-gen-go): protoc-gen-go 工具是 protoc（protocol buffer 編譯器）的編譯器插件
+- [redis-commander](/redis-commander): Redis-Commander 是一個 Node.js Web 應用程序，用於查看、編輯和管理 Redis 資料庫
+- [ru-cdc](/ru-cdc): 用 Rust 實現的 CDC 工具
+- [sclient](/sclient): 安全客户端，用於將 TLS（又名 SSL）安全服務公開為本地純文本連接
+- [scrapy](/scrapy): Scrapy 是一個 BSD 許可的快速高級網絡爬行和網絡抓取框架，用於爬行網站並從頁面中提取結構化數據。它可用於多種用途，從數據挖掘到監控和自動化測試
+- [sherlock](/sherlock): Sherlock 是 Sherlock Project 提供的功能強大的命令列工具，可用於在許多社交網絡中查找用户名
+- [simple-http-server](/simple-http-server): Rust 中的簡單 http 服務器（Windows/Mac/Linux）
+- [sqitch](/sqitch): Sqitch 是一個數據庫變更管理應用程序
+- [stirling-pdf](/stirling-pdf): 本地託管的 Web 應用程序，允許您對 PDF 文件執行各種操作
+- [tail](/tail): 一個致力於模擬 BSD tail 程序功能的 Go 包。
+- [tlrc](/tlrc): tlrc 是一個用 Rust 編寫的 tldr 客户端
