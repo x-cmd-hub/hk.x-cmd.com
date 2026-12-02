@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://hk.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令列工具、開發技巧與技術洞察。</description>
-        <lastBuildDate>Tue, 01 Dec 2026 13:00:02 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 02:11:11 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,15 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © 李均豪(Li Junhao)</copyright>
         <atom:link href="https://hk.x-cmd.com/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[[261202] AI 編程 Agent 怎麼選？FrontierHarness 實測告訴你]]></title>
+            <link>https://hk.x-cmd.com/blog/261202/</link>
+            <guid isPermaLink="false">https://hk.x-cmd.com/blog/261202/</guid>
+            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>頭部差距極小</strong>：第一梯隊 Agent 通過率差距不足 2 個百分點（最高 ZCode 61.94%），Claude Code 僅落後約 3 個百分點。</li><li><strong>模型主導成本</strong>：93% 成本波動源於模型（Agent 僅佔 2%），且 64.5% 推理費用消耗在失敗與超時任務上。</li><li><strong>無全能工具</strong>：Claude Code 跨模型排名可在第 2 至第 17 名間大幅波動；Codex CLI 排名穩居第 3～4 名且超時率最低。</li><li><strong>選型策略</strong>：控本首選 DeepSeek-V4.1-Flash，求穩用 Codex CLI，結合“每次通過成本”在自有代碼庫實測後再遷移。</li></ul><p><a href="https://hk.x-cmd.com/blog/261202/">閱讀原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[[261130] 項目寫得再好，README 沒圖也沒人願意看]]></title>
             <link>https://hk.x-cmd.com/blog/261130/</link>
@@ -2700,15 +2709,6 @@
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/250907/</guid>
             <pubDate>Sun, 07 Sep 2025 00:00:00 GMT</pubDate>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>微軟近日宣佈，將其歷史悠久的 6502 BASIC 源代碼正式開源，允許開發者自由探索、修改和分享。此次開源的 6502 BASIC 是微軟早期產品的核心，曾驅動了 Commodore 64 等經典家用電腦，併為 Apple II 的 Applesoft BASIC 奠定了基礎。此舉不僅是對復古計算文化的致敬，也為現代開發者提供了學習和創新經典代碼的機會。</p><p><a href="https://hk.x-cmd.com/blog/250907/">閱讀原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[[250906] CloudCanal 5.1.0.0 發佈：雲原生數據同步迎來新篇章！]]></title>
-            <link>https://hk.x-cmd.com/blog/250906/</link>
-            <guid isPermaLink="false">https://hk.x-cmd.com/blog/250906/</guid>
-            <pubDate>Sat, 06 Sep 2025 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>CloudCanal 5.1.0.0 版本在數據源和目標端擴展了對 AWS MSK、阿里雲 DLF、Apache Paimon（OSS/COSN）的支持，並引入了多項新特性，如 SaaS 客户端異步下載、私有部署版自動激活社區版授權、達夢到 StarRocks 的寬表構建等，同時在數據校驗、類型支持和性能優化方面也進行了大量改進，修復了多項關鍵問題，進一步提升了數據同步的靈活性、穩定性和易用性。</p><p><a href="https://hk.x-cmd.com/blog/250906/">閱讀原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
