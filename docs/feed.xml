@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://hk.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令列工具、開發技巧與技術洞察。</description>
-        <lastBuildDate>Wed, 02 Dec 2026 19:57:05 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 02:10:55 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,15 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © 李均豪(Li Junhao)</copyright>
         <atom:link href="https://hk.x-cmd.com/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[[261203] Ubuntu 把 cp、mv、rm 換成 Rust，真只是為了安全？]]></title>
+            <link>https://hk.x-cmd.com/blog/261203/</link>
+            <guid isPermaLink="false">https://hk.x-cmd.com/blog/261203/</guid>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>核心命令切換</strong>：Ubuntu 26.10 將 <code>cp</code>、<code>mv</code>、<code>rm</code> 默認替換為 Rust 實現的 uutils Coreutils，編譯期內存安全更強，但歷史審計仍揭示出 113 個潛在安全隱患。</li><li><strong>許可證差異爭議</strong>：底層許可證從 GPL-3.0 變更為寬鬆的 MIT，引發了社區對商業靈活性的討論，官方則澄清安全與韌性才是核心動因。</li><li><strong>Rust 組件生態擴展</strong>：繼 <code>sudo-rs</code> 和 PGP 工具之後，Rust 正在持續深入 Ubuntu 核心組件，且官方倉庫仍保留 GNU 原版供用户自主選擇。</li></ul><p><a href="https://hk.x-cmd.com/blog/261203/">閱讀原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[[261202] AI 編程 Agent 怎麼選？FrontierHarness 實測告訴你]]></title>
             <link>https://hk.x-cmd.com/blog/261202/</link>
@@ -2700,15 +2709,6 @@
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/250908/</guid>
             <pubDate>Mon, 08 Sep 2025 00:00:00 GMT</pubDate>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Radicle 1.4.0 “Lily” 發佈，重點是修復了序列化和 SQLite 讀取中的 panic 問題，改進了規範引用計算以增強用户對 Git 歷史的控制，提升了 Windows 兼容性，並增加了引導節點的連接方式。<code>rad sync</code> 和 <code>rad cob log</code> 命令也得到了功能和體驗上的優化。</p><p><a href="https://hk.x-cmd.com/blog/250908/">閱讀原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[[250907] 微軟開源經典 6502 BASIC，重燃復古計算熱情]]></title>
-            <link>https://hk.x-cmd.com/blog/250907/</link>
-            <guid isPermaLink="false">https://hk.x-cmd.com/blog/250907/</guid>
-            <pubDate>Sun, 07 Sep 2025 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>微軟近日宣佈，將其歷史悠久的 6502 BASIC 源代碼正式開源，允許開發者自由探索、修改和分享。此次開源的 6502 BASIC 是微軟早期產品的核心，曾驅動了 Commodore 64 等經典家用電腦，併為 Apple II 的 Applesoft BASIC 奠定了基礎。此舉不僅是對復古計算文化的致敬，也為現代開發者提供了學習和創新經典代碼的機會。</p><p><a href="https://hk.x-cmd.com/blog/250907/">閱讀原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
