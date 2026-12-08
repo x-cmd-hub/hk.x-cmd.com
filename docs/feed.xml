@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://hk.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令列工具、開發技巧與技術洞察。</description>
-        <lastBuildDate>Tue, 08 Dec 2026 01:03:11 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 03:38:55 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,15 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © 李均豪(Li Junhao)</copyright>
         <atom:link href="https://hk.x-cmd.com/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[[261208] 告別一團亂麻的項目開發計劃，讓 AI 幫你一鍵生成]]></title>
+            <link>https://hk.x-cmd.com/blog/261208/</link>
+            <guid isPermaLink="false">https://hk.x-cmd.com/blog/261208/</guid>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>AI 規劃變甘特圖</strong>：讓 AI 拆解任務、估算工期並通過 x-cmd Draw 生成甘特圖與 Markdown 圖片鏈接，省去手動搬運排期</li><li><strong>多維看清進度</strong>：一張時間線即可呈現先後依賴、並行任務與關鍵節點，計劃調整時讓 AI 改參數重生成即可</li><li><strong>跨場景通用</strong>：既適用於新功能研發排期，也適用於新品促銷等日常項目時間表</li><li><strong>Datalink 數據存鏈接</strong>：任務與日期編碼在鏈接中，AI 直接解析無需識圖費 Token，人與 AI 修改後分享鏈接即最新版本</li></ul><p><a href="https://hk.x-cmd.com/blog/261208/">閱讀原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[[261206] 開發還沒開始，先花半天畫圖？]]></title>
             <link>https://hk.x-cmd.com/blog/261206/</link>
@@ -2700,15 +2709,6 @@
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/250911/</guid>
             <pubDate>Thu, 11 Sep 2025 00:00:00 GMT</pubDate>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Google Cloud 官方 Rust 客户端庫正式發佈 1.0 版本，標誌着該庫已達到生產就緒狀態。新版本提供了對超過 140 項 Google Cloud 服務的異步支持，包括 Cloud Storage、Vertex AI 等，並集成了強大的認證庫和一系列實用的功能，如自動重試、錯誤處理和流式傳輸支持。</p><p><a href="https://hk.x-cmd.com/blog/250911/">閱讀原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[[250910] Tilde 發佈 TildeOpen LLM：專為歐洲語言打造的開源人工智能模型]]></title>
-            <link>https://hk.x-cmd.com/blog/250910/</link>
-            <guid isPermaLink="false">https://hk.x-cmd.com/blog/250910/</guid>
-            <pubDate>Wed, 10 Sep 2025 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>拉脱維亞人工智能公司 Tilde 發佈了其首個開源大型語言模型 (LLM) TildeOpen LLM，該模型專注於歐洲語言，特別是那些在主流 LLM 中代表性不足的語言。該模型由歐洲委員會委託開發，旨在提供更準確、更安全、更符合歐盟數據隱私標準的解決方案，並已在 Hugging Face 平台上免費提供。</p><p><a href="https://hk.x-cmd.com/blog/250910/">閱讀原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
