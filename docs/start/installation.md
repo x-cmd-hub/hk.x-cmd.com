@@ -278,6 +278,15 @@ x docker setup <container name or id>
 :::
 ::::
 
+## 其它系統包管理器
+
+| 包管理器 | 狀態 | 追蹤 |
+|---------|------|------|
+| apt | 審核中 | [Debian](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1099644), [Kali](https://bugs.kali.org/view.php?id=9101) |
+| apk | 審核中 | [Alpine MR !104548](https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/104548) |
+| pacman | 審核中 | [Arch AUR 頁面](https://aur.archlinux.org/packages/x-cmd) |
+| dnf | 審核中 | [Red Hat Bugzilla #2351807](https://bugzilla.redhat.com/show_bug.cgi?id=2351807) |
+
 ## FAQ
 
 ### Q: 如何更新 x-cmd？

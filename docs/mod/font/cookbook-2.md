@@ -15,6 +15,14 @@ url: /mod/font/cookbook-2.md
 3.  將其值設置為你安裝的 Nerd Font 名稱，例如 `"FriaCode Nerd Font"`。
 4.  接着搜索 `terminal.integrated.fontLigatures`，勾選此選項以啓用字體連字（如果字體支持）。
 
+或者，添加一項 JSON 配置：
+
+```json{2}
+{
+  "terminal.integrated.fontFamily": "FiraCode Nerd Font"
+}
+```
+
 ## Windows Terminal (Windows)
 
 1.  打開終端設置，快捷鍵 <kbd>ctrl</kbd> + <kbd>,</kbd>
