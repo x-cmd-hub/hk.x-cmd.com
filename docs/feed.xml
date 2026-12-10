@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://hk.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令列工具、開發技巧與技術洞察。</description>
-        <lastBuildDate>Wed, 09 Dec 2026 16:18:36 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 02:11:08 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -301,6 +301,16 @@
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[終端的角色變了：Claude Code、Codex 這類 Agent 成了終端的高頻用户，多 Agent 並行、高頻刷日誌成了日常；兩個維度定勝負：配置門檻與使用體驗。渲染性能與穩定性是底線，開箱即用是效率；Ghostty 綜合體…（2026-12-10 · X-CMD Blog）]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>終端的角色變了</strong>：Claude Code、Codex 這類 Agent 成了終端的高頻用户，多 Agent 並行、高頻刷日誌成了日常。</li><li><strong>兩個維度定勝負</strong>：配置門檻與使用體驗。渲染性能與穩定性是底線，開箱即用是效率。</li><li><strong>Ghostty 綜合體驗 88 分</strong>，是全部終端裏最高的，配置門檻 65 分也不算高。</li><li><strong>WezTerm（體驗 72、門檻 20）和 Kitty（體驗 70、門檻 35）</strong> 屬於「折騰但值得」象限。</li><li><strong>Warp 門檻 88 分、體驗 66 分</strong>，Wave Terminal 門檻 75、體驗 62，都偏開箱即用。</li></ul><p><a href="https://hk.x-cmd.com/blog/261210-terminal-for-ai-builders/">閱讀原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[一個 PR 改了什麼，畫張圖就清楚了]]></title>
+            <link>https://hk.x-cmd.com/blog/261210/</link>
+            <guid isPermaLink="false">https://hk.x-cmd.com/blog/261210/</guid>
+            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[架構與機制可視化：用 x-cmd Draw 繪製改動前後架構對比及組件關鍵處理流程，比看滿屏 Diff 更快理清模組拆分、職責遷移與設計細節；改動規模統計：搭配 Tokei 統計圖直觀展示代碼行、註釋與空行分佈，兼顧結構變化與改動…（2026-12-10 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>架構與機制可視化</strong>：用 x-cmd Draw 繪製改動前後架構對比及組件關鍵處理流程，比看滿屏 Diff 更快理清模組拆分、職責遷移與設計細節</li><li><strong>改動規模統計</strong>：搭配 Tokei 統計圖直觀展示代碼行、註釋與空行分佈，兼顧結構變化與改動體量</li><li><strong>多類型圖表按需嵌入</strong>：支持架構圖、流程圖、時序圖、桑基圖與 Tokei 圖，可按改動場景選用並嵌入 PR 描述與項目文檔</li><li><strong>Datalink 鏈接存數據</strong>：圖表信息直接編碼在 URL 中，無需存儲與二次上傳，支持在線修改標註並同步更新地址，Agent 回讀也可直取精準數據免去識圖消耗</li></ul><p><a href="https://hk.x-cmd.com/blog/261210/">閱讀原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -2999,16 +3009,6 @@
             <pubDate>Sun, 12 Oct 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[OCaml 語言迎來了 5.4.0 版本發佈，帶來了多項重要更新，包括引入了標籤化元組、不可變數組字面量語法、原子化記錄字段等新語言特性，並擴展了標準庫，優化了運行時系統和代碼生成，修復了大量 Bug。此次更新旨在提升語言的表達能…（2025-10-12 · X-CMD Blog）]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>OCaml 語言迎來了 5.4.0 版本發佈，帶來了多項重要更新，包括引入了標籤化元組、不可變數組字面量語法、原子化記錄字段等新語言特性，並擴展了標準庫，優化了運行時系統和代碼生成，修復了大量 Bug。此次更新旨在提升語言的表達能力、安全性和性能。</p><p><a href="https://hk.x-cmd.com/blog/251012/">閱讀原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Julia 1.12 正式發佈：性能、併發與開發體驗全面升級！]]></title>
-            <link>https://hk.x-cmd.com/blog/251011/</link>
-            <guid isPermaLink="false">https://hk.x-cmd.com/blog/251011/</guid>
-            <pubDate>Sat, 11 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Julia 1.12 版本重磅發佈，帶來了多項關鍵改進，包括更快的編譯速度（--trim 功能）、更靈活的常量與結構體重定義、增強的併發與多線程支持（默認交互式線程、CPU 親和性）、優化的構建流程（BOLT）、更強大的原子操作…（2025-10-11 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Julia 1.12 版本重磅發佈，帶來了多項關鍵改進，包括更快的編譯速度（<code>--trim</code> 功能）、更靈活的常量與結構體重定義、增強的併發與多線程支持（默認交互式線程、CPU 親和性）、優化的構建流程（BOLT）、更強大的原子操作、改進的包管理（Workspace、Apps）、以及更易於調試的測試環境。這些更新旨在提升開發效率、性能和用户體驗。</p><p><a href="https://hk.x-cmd.com/blog/251011/">閱讀原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
