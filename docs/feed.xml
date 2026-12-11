@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://hk.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令列工具、開發技巧與技術洞察。</description>
-        <lastBuildDate>Fri, 11 Dec 2026 10:02:10 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 13:37:37 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,36 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © 李均豪(Li Junhao)</copyright>
         <atom:link href="https://hk.x-cmd.com/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[AI Agent 哪些任務最燒錢？3 千萬億 Token、40 類任務成本實測]]></title>
+            <link>https://hk.x-cmd.com/blog/261211-ai-agent-task-cost/</link>
+            <guid isPermaLink="false">https://hk.x-cmd.com/blog/261211-ai-agent-task-cost/</guid>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[媒體生成單價最高：語音轉寫、語音合成、視頻生成和圖像生成的每百萬 Token 單價明顯高於文本任務，視頻生成單次調用開銷尤其突出；軟件開發勝在用量：代碼實現、調試等任務單價不高，但消耗了大量 Token，主要成本壓力來自用量而非單…（2026-12-11 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>媒體生成單價最高</strong>：語音轉寫、語音合成、視頻生成和圖像生成的每百萬 Token 單價明顯高於文本任務，視頻生成單次調用開銷尤其突出。</li><li><strong>軟件開發勝在用量</strong>：代碼實現、調試等任務單價不高，但消耗了大量 Token，主要成本壓力來自用量而非單價。</li><li><strong>檢索與文本處理靠累積</strong>：分類、向量嵌入、重排序等任務單價較低，但頻繁出現在工作流多個環節，重複處理會推高長期開銷。</li><li><strong>賬單由三項共同決定</strong>：總成本取決於單位價格、Token 用量和調用頻率，單看任何一項都可能誤判。</li></ul><p><a href="https://hk.x-cmd.com/blog/261211-ai-agent-task-cost/">閱讀原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[AI 編程成本還能降多少？同款模型價差近 17 倍，Token 均價下降 84%]]></title>
+            <link>https://hk.x-cmd.com/blog/261211-ai-coding-cost-drop/</link>
+            <guid isPermaLink="false">https://hk.x-cmd.com/blog/261211-ai-coding-cost-drop/</guid>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Token 均價一年降 84%：每百萬付費 Token 綜合均價從 1 月的 0.88 美元降至 11 月的 0.14 美元，緩存命中和開放權重模型是主因；同款模型價差近 17 倍：DeepSeek V4.1 Flash 在不同…（2026-12-11 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Token 均價一年降 84%</strong>：每百萬付費 Token 綜合均價從 1 月的 0.88 美元降至 11 月的 0.14 美元，緩存命中和開放權重模型是主因。</li><li><strong>同款模型價差近 17 倍</strong>：DeepSeek V4.1 Flash 在不同 API 服務商的有效單價從 $0.0064 到 $0.107 不等。</li><li><strong>國產模型佔 34% 編程支出</strong>：編程付費支出中，Anthropic 份額從 74% 降至 39%，國產三強合計佔 34%。</li><li><strong>Agent 消耗 79% 的 Token</strong>：Agent 請求次數只佔 21%，卻消耗了 79% 的 Token 和 54% 的付費支出。</li></ul><p><a href="https://hk.x-cmd.com/blog/261211-ai-coding-cost-drop/">閱讀原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[存款和工資正在被變相抽税，全球政府陷入國債危機]]></title>
+            <link>https://hk.x-cmd.com/blog/261211-global-debt-crisis/</link>
+            <guid isPermaLink="false">https://hk.x-cmd.com/blog/261211-global-debt-crisis/</guid>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[債務會自己滾起來：財政赤字 → 發行國債 → 到期還本付息 → 沒有盈餘就繼續發新債；利率會先壓到你的房貸上：國債收益率上行會推高企業和居民的融資成本，房貸、企業投資、招聘和消費都會跟着變貴；國債會落到你頭上：政府要麼加税、要麼削…（2026-12-11 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>債務會自己滾起來</strong>：財政赤字 → 發行國債 → 到期還本付息 → 沒有盈餘就繼續發新債。</li><li><strong>利率會先壓到你的房貸上</strong>：國債收益率上行會推高企業和居民的融資成本，房貸、企業投資、招聘和消費都會跟着變貴。</li><li><strong>國債會落到你頭上</strong>：政府要麼加税、要麼削減公共服務、要麼繼續借錢、要麼用通脹稀釋債務，四條路都要從普通人的錢包裏出。</li></ul><p><a href="https://hk.x-cmd.com/blog/261211-global-debt-crisis/">閱讀原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[谷歌算出 21 秒破解比特幣私鑰，冷錢包也不安全了]]></title>
             <link>https://hk.x-cmd.com/blog/261211-google-quantum-bitcoin/</link>
@@ -75,7 +105,7 @@
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[健身不一定要辦卡，每天幾分鐘效果超出預期]]></title>
+            <title><![CDATA[辦卡健身花冤枉錢，這幾種運動幾分鐘也能減肥]]></title>
             <link>https://hk.x-cmd.com/blog/261210-daily-walk-vs-weekend-workout/</link>
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261210-daily-walk-vs-weekend-workout/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -125,7 +155,7 @@
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[你的服務器安全隱患！近九成版本已經過期]]></title>
+            <title><![CDATA[你的服務器安全隱患！近九成版本過期]]></title>
             <link>https://hk.x-cmd.com/blog/261210-eol-software-support/</link>
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261210-eol-software-support/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -155,7 +185,7 @@
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[哪些行業公司正在擴招，打工人的實際收入卻在縮水]]></title>
+            <title><![CDATA[職場天坑！哪些行業正在擴招，實際員工收入卻在縮水]]></title>
             <link>https://hk.x-cmd.com/blog/261210-hiring-industry-profit/</link>
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261210-hiring-industry-profit/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -185,12 +215,12 @@
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[TypeScript 是標準工作語言，Zig 才是純粹的週末語言：13 種語言實測]]></title>
+            <title><![CDATA[極客週末都在卷什麼？13 種編程語言，8 倍差距]]></title>
             <link>https://hk.x-cmd.com/blog/261210-language-weekend-commits/</link>
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261210-language-weekend-commits/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[差距 7.9 倍：TypeScript 週末提交佔比 3.73%，Zig 29.41%；全網基準：週末 23.67%、深夜 19.60%、峯谷比只有 1.67；樣本：1040 個倉庫，2024 年 1 月 ~ 2025 年 5 月…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>差距 7.9 倍</strong>：TypeScript 週末提交佔比 3.73%，Zig 29.41%。</li><li><strong>全網基準</strong>：週末 23.67%、深夜 19.60%、峯谷比只有 1.67。</li><li><strong>樣本</strong>：1040 個倉庫，2024 年 1 月 ~ 2025 年 5 月共 17 個月的人類 push 事件。</li><li><strong>不是選樣造成的</strong>：換成全池口徑，絕對值上移約 4.6 個百分點，排序相關係數仍是 0.95。</li></ul><p><a href="https://hk.x-cmd.com/blog/261210-language-weekend-commits/">閱讀原文<a/></p>]]></content:encoded>
+            <description><![CDATA[週末提交差距近 8 倍：TypeScript 週末提交佔比只有 3.73%，Zig 達到 29.41%；作息分化明顯：TypeScript 和 Go 集中在常規工作時段，Zig 和 Lua 夜間提交更多；週末提交更晚：大多數語言的…（2026-12-10 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>週末提交差距近 8 倍</strong>：TypeScript 週末提交佔比只有 3.73%，Zig 達到 29.41%。</li><li><strong>作息分化明顯</strong>：TypeScript 和 Go 集中在常規工作時段，Zig 和 Lua 夜間提交更多。</li><li><strong>週末提交更晚</strong>：大多數語言的週末提交時間比工作日晚，Go 的變化尤其明顯。</li><li><strong>越活躍越集中在工作日</strong>：13 種語言中最活躍的 40 個倉庫，週末提交佔比都低於其他倉庫。</li></ul><p><a href="https://hk.x-cmd.com/blog/261210-language-weekend-commits/">閱讀原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -215,7 +245,7 @@
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[你熟悉的技術還吃香嗎？20 萬條熱帖揭示變化]]></title>
+            <title><![CDATA[你的技術還吃香嗎？20 萬條熱帖揭示變化]]></title>
             <link>https://hk.x-cmd.com/blog/261210-mature-tech-discussion/</link>
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261210-mature-tech-discussion/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -225,12 +255,12 @@
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[哪些小眾編程語言最賺錢？3 萬份開發者薪資給出答案]]></title>
+            <title><![CDATA[哪些編程語言最賺錢？3 萬份開發者薪資揭曉答案]]></title>
             <link>https://hk.x-cmd.com/blog/261210-niche-language-salary/</link>
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261210-niche-language-salary/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[整體中位數：2026 年 9,360 名開發者填寫了年薪，中位數 $80,078；冷門不等於高薪：20 種語言的使用率與薪資相關係數只有 +0.27，開發者口碑與薪資更是隻有 +0.09；小眾語言內部差距更大：Ruby 中位年薪…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>整體中位數</strong>：2026 年 9,360 名開發者填寫了年薪，中位數 $80,078。</li><li><strong>冷門不等於高薪</strong>：20 種語言的使用率與薪資相關係數只有 +0.27，開發者口碑與薪資更是隻有 +0.09。</li><li><strong>小眾語言內部差距更大</strong>：Ruby 中位年薪 $110,000 排第一，Dart 只有 $54,294；Rust 和 PHP 使用率接近，薪資卻差 31%。</li><li><strong>經驗是最硬的槓桿</strong>：1—5 年經驗中位年薪 $39,899，16 年以上 $106,371，相差 2.67 倍。</li><li><strong>溢價正在回落</strong>：Erlang、Elixir、Scala、Rust 的薪資指數下降，TypeScript、SQL、C# 上升。</li></ul><p><a href="https://hk.x-cmd.com/blog/261210-niche-language-salary/">閱讀原文<a/></p>]]></content:encoded>
+            <description><![CDATA[Ruby 最高、Dart 墊底：Ruby 中位年薪 $110,000 排名第一，Dart 為 $54,294；Rust 和 PHP 使用率接近，薪資卻相差 31%；口碑不等於收入：Groovy 好感度只有 21.8%，年薪中位數卻…（2026-12-10 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Ruby 最高、Dart 墊底</strong>：Ruby 中位年薪 $110,000 排名第一，Dart 為 $54,294；Rust 和 PHP 使用率接近，薪資卻相差 31%。</li><li><strong>口碑不等於收入</strong>：Groovy 好感度只有 21.8%，年薪中位數卻達 $92,762；Rust 好感度 67.4%，薪資反而低於 Groovy。</li><li><strong>Rust 最受關注</strong>：潛在學習需求佔全部答卷的 14.2%，同時擁有較高的開發者口碑和學習熱度。</li><li><strong>經驗差距明顯</strong>：1—5 年經驗中位年薪 $39,899，16 年以上 $106,371，相差 2.67 倍；Ruby、Rust、Swift、Scala 早期薪資表現較好。</li><li><strong>高薪格局在變化</strong>：Erlang、Elixir、Scala、Rust 薪資優勢回落，TypeScript、SQL、C# 逐漸追上。</li></ul><p><a href="https://hk.x-cmd.com/blog/261210-niche-language-salary/">閱讀原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -269,8 +299,8 @@
             <link>https://hk.x-cmd.com/blog/261210-quantum-cryptography-timeline/</link>
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261210-quantum-cryptography-timeline/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[基準設備：Hive Systems 2026 版用 16 張 RTX 5090、bcrypt（cost 10）作為破解基準；短密碼最先扛不住：8 位純數字在單張 RTX 3060 上約需 27 小時，換 8 張 RTX 5090…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>基準設備</strong>：Hive Systems 2026 版用 16 張 RTX 5090、bcrypt（cost 10）作為破解基準。</li><li><strong>短密碼最先扛不住</strong>：8 位純數字在單張 RTX 3060 上約需 27 小時，換 8 張 RTX 5090 就縮到約 24 分鐘。</li><li><strong>兩位密碼抵一大截字符集</strong>：8 位全字符約 132 年，10 位約 64.5 萬年，12 位約 30 億年。</li><li><strong>存儲算法差數千萬倍</strong>：同一個 8 位密碼，MD5 約 83 秒，SHA-256 約 10.5 分鐘，bcrypt 約 132 年。</li><li><strong>威脅分工</strong>：RSA、ECC 要應對 Shor，哈希與對稱加密面對的是 Grover 的理論加速。</li></ul><p><a href="https://hk.x-cmd.com/blog/261210-quantum-cryptography-timeline/">閱讀原文<a/></p>]]></content:encoded>
+            <description><![CDATA[算力基準：Hive Systems 2026 年密碼破解時間表以 16 張 RTX 5090、bcrypt（cost 10）為基準；長度是最直接的防線：算力增長對短密碼衝擊明顯，12 位複雜密碼即便在 1024 張 RTX 509…（2026-12-10 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>算力基準</strong>：Hive Systems 2026 年密碼破解時間表以 16 張 RTX 5090、bcrypt（cost 10）為基準。</li><li><strong>長度是最直接的防線</strong>：算力增長對短密碼衝擊明顯，12 位複雜密碼即便在 1024 張 RTX 5090 下仍難以破解。</li><li><strong>存儲算法差數千萬倍</strong>：MD5、SHA-256 等快速哈希不適合存密碼，bcrypt 和 Argon2id 能大幅提高破解成本。</li><li><strong>公鑰密碼面臨升級壓力</strong>：Shor 算法威脅 RSA、ECC，NIST 已推出後量子密碼標準；Grover 加速搜索，但長度和哈希仍關鍵。</li></ul><p><a href="https://hk.x-cmd.com/blog/261210-quantum-cryptography-timeline/">閱讀原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -2979,36 +3009,6 @@
             <pubDate>Wed, 15 Oct 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[claude-container 項目發佈 1.3.0 版本。此次更新的核心亮點是集成了 Datasette，為 Claude Code API 的請求日誌提供了可視化和分析能力。用户可以通過簡單的命令啓動 Datasette，並…（2025-10-15 · X-CMD Blog）]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p><code>claude-container</code> 項目發佈 1.3.0 版本。此次更新的核心亮點是集成了 Datasette，為 Claude Code API 的請求日誌提供了可視化和分析能力。用户可以通過簡單的命令啓動 Datasette，並通過 Web 界面直觀地查看 API 請求數據，進行自定義查詢和導出，極大地提升了日誌分析的便捷性和效率。此外，新版本還優化了 Dashboard 配置和 CLI 代碼補全功能。</p><p><a href="https://hk.x-cmd.com/blog/251015/">閱讀原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[OpenCQRS 1.0 正式發佈：擁抱 CQRS 與事件溯源，構建更健壯的 JVM 應用]]></title>
-            <link>https://hk.x-cmd.com/blog/251014/</link>
-            <guid isPermaLink="false">https://hk.x-cmd.com/blog/251014/</guid>
-            <pubDate>Tue, 14 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[OpenCQRS 是一個基於 JVM 的開源應用框架，專為構建採用 CQRS 和事件溯源模式的系統而設計。它與 EventSourcingDB 深度集成，提供命令、事件、聚合、投影和測試等核心構建塊，旨在提升應用的可讀性、可測試性…（2025-10-14 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>OpenCQRS 是一個基於 JVM 的開源應用框架，專為構建採用 CQRS 和事件溯源模式的系統而設計。它與 EventSourcingDB 深度集成，提供命令、事件、聚合、投影和測試等核心構建塊，旨在提升應用的可讀性、可測試性和可維護性。最新發布的 1.0.0 版本在文檔、核心組件和事件處理方面進行了優化。</p><p><a href="https://hk.x-cmd.com/blog/251014/">閱讀原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Ubuntu 25.10 "Questing Quokka" 發佈：速覽新特性與升級亮點！]]></title>
-            <link>https://hk.x-cmd.com/blog/251013/</link>
-            <guid isPermaLink="false">https://hk.x-cmd.com/blog/251013/</guid>
-            <pubDate>Mon, 13 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Ubuntu 25.10 Questing Quokka 正式發佈，帶來了 Linux 內核 6.17、默認 sudo-rs、rust-coreutils、GNOME 49 等一系列重要更新。新版本在桌面、服務器、安全和平台支持方…（2025-10-13 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Ubuntu 25.10 &quot;Questing Quokka&quot; 正式發佈，帶來了 Linux 內核 6.17、默認 sudo-rs、rust-coreutils、GNOME 49 等一系列重要更新。新版本在桌面、服務器、安全和平台支持方面均有顯著改進，並引入了 TPM 備份的全盤加密功能。同時，也存在一些已知問題，如 Nvidia 驅動兼容性、Wayland 性能等，官方提供了詳細的解決方案和注意事項。</p><p><a href="https://hk.x-cmd.com/blog/251013/">閱讀原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[OCaml 5.4.0 正式發佈：標籤化元組、不可變數組等重磅新特性深度解析]]></title>
-            <link>https://hk.x-cmd.com/blog/251012/</link>
-            <guid isPermaLink="false">https://hk.x-cmd.com/blog/251012/</guid>
-            <pubDate>Sun, 12 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[OCaml 語言迎來了 5.4.0 版本發佈，帶來了多項重要更新，包括引入了標籤化元組、不可變數組字面量語法、原子化記錄字段等新語言特性，並擴展了標準庫，優化了運行時系統和代碼生成，修復了大量 Bug。此次更新旨在提升語言的表達能…（2025-10-12 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>OCaml 語言迎來了 5.4.0 版本發佈，帶來了多項重要更新，包括引入了標籤化元組、不可變數組字面量語法、原子化記錄字段等新語言特性，並擴展了標準庫，優化了運行時系統和代碼生成，修復了大量 Bug。此次更新旨在提升語言的表達能力、安全性和性能。</p><p><a href="https://hk.x-cmd.com/blog/251012/">閱讀原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
