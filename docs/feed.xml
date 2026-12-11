@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://hk.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令列工具、開發技巧與技術洞察。</description>
-        <lastBuildDate>Thu, 10 Dec 2026 13:06:12 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 04:16:14 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -25,7 +25,7 @@
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[為什麼 AI 沒有讓程序員提前下班？]]></title>
+            <title><![CDATA[AI 寫代碼越快，程序員反而越累：被提效掩蓋的真相]]></title>
             <link>https://hk.x-cmd.com/blog/261210-ai-coding-work-time/</link>
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261210-ai-coding-work-time/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -35,12 +35,12 @@
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[AI 正在接管哪些工作？普通人的職業路線該怎麼走]]></title>
+            <title><![CDATA[AI 正在淘汰這些職業，趕緊看看你的飯碗還在不在安全區！]]></title>
             <link>https://hk.x-cmd.com/blog/261210-ai-taking-over-jobs/</link>
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261210-ai-taking-over-jobs/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[43 個職業的座標：橫軸是 AI 適用性評分，縱軸是年薪。翻譯 0.492 最高，家政 0.008、建築工人 0.03 墊底；錢和 AI 不在同一個角：年薪最高的飛行員 40 萬元，AI 適用性只有 0.099；券商投資 25 萬…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>43 個職業的座標</strong>：橫軸是 AI 適用性評分，縱軸是年薪。翻譯 0.492 最高，家政 0.008、建築工人 0.03 墊底。</li><li><strong>錢和 AI 不在同一個角</strong>：年薪最高的飛行員 40 萬元，AI 適用性只有 0.099；券商投資 25 萬元、0.278。</li><li><strong>適用性不等於替代</strong>：評分只衡量 AI 能幫上手多少活，沒算企業願不願用、有沒有技術條件，以及法律和行業規範。</li><li><strong>任務能拆，責任拆不開</strong>：以記者為例，資料整理、初稿撰寫、潤色、分析信息歸 AI，建立信任、判斷真實性和報道責任留在人手裏。</li></ul><p><a href="https://hk.x-cmd.com/blog/261210-ai-taking-over-jobs/">閱讀原文<a/></p>]]></content:encoded>
+            <description><![CDATA[對比 43 個職業圖：翻譯、客服電銷、新媒體小編這類職業被 AI 搶走工作最多；焊工、家政、護理、建築工人這類現場動手的職業被搶走最少；AI 搶不走背責的工作：以記者為例，資料整理、初稿撰寫、潤色、分析信息歸 AI，但建立信任、判…（2026-12-10 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>對比 43 個職業圖</strong>：翻譯、客服電銷、新媒體小編這類職業被 AI 搶走工作最多；焊工、家政、護理、建築工人這類現場動手的職業被搶走最少。</li><li><strong>AI 搶不走背責的工作</strong>：以記者為例，資料整理、初稿撰寫、潤色、分析信息歸 AI，但建立信任、判斷真實性和報道責任還是要由人去處理。</li></ul><p><a href="https://hk.x-cmd.com/blog/261210-ai-taking-over-jobs/">閱讀原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -55,22 +55,22 @@
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[中國邁入極高人類發展水平]]></title>
+            <title><![CDATA[全球發展推遲 30 年，教育使中國率先跨入極高發展水平]]></title>
             <link>https://hk.x-cmd.com/blog/261210-china-extreme-hdi/</link>
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261210-china-extreme-hdi/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[首次進入極高水平組：2025 年中國 HDI 達 0.813，全球排名第 74，也是這項指數有記錄以來第一個從低水平組直接進入極高水平組的國家；35 年走完一大段：從 1990 年的 0.492 到 2025 年的 0.813，2…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>首次進入極高水平組</strong>：2025 年中國 HDI 達 0.813，全球排名第 74，也是這項指數有記錄以來第一個從低水平組直接進入極高水平組的國家。</li><li><strong>35 年走完一大段</strong>：從 1990 年的 0.492 到 2025 年的 0.813，2009 年進入高水平組，2022 年跨過極高水平門檻。</li><li><strong>全球被拖慢了</strong>：2025 年全球 HDI 只增長 0.001，是疫情年份以外有記錄以來的最低增幅，極高水平可能要等到 2060 年前後。</li><li><strong>健康已接近極高組</strong>：中國預期壽命 78.4 歲，接近極高水平組平均的 79.2 歲，高於世界平均的 73.7 歲。</li><li><strong>教育還留着代際紅利</strong>：中國平均受教育年限 8.3 年，預期受教育年限 15.9 年，中間是整整一代人的差距。</li></ul><p><a href="https://hk.x-cmd.com/blog/261210-china-extreme-hdi/">閱讀原文<a/></p>]]></content:encoded>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>首次進入極高水平組</strong>：2025 年中國 HDI 達 0.813，全球排名第 74，也是這項指數有記錄以來第一個從低水平組直接進入極高水平組的國家。</li><li><strong>35 年走完一大段</strong>：從 1990 年的 0.492 到 2025 年的 0.813，2009 年進入高水平組，2022 年跨過極高水平門檻。</li><li><strong>全球被拖慢了</strong>：2025 年全球 HDI 只增長 0.001，是疫情年份以外有記錄以來的最低增幅，極高水平可能要等到 2060 年前後。</li><li><strong>教育是追趕最快的維度</strong>：過去 35 年教育普及與高等教育擴張直接拉高了 HDI 得分，年輕一代的預期受教育年限遠高於當前整體水平。</li><li><strong>健康也已接近極高組</strong>：中國的健康水平已接近極高水平組平均值，教育與收入維度也在持續向極高水平組靠攏。</li></ul><p><a href="https://hk.x-cmd.com/blog/261210-china-extreme-hdi/">閱讀原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[週末集中狂練 1 小時，可能不如每天趕路快走 3 分鐘]]></title>
+            <title><![CDATA[健身不一定要辦卡，每天幾分鐘效果超出預期]]></title>
             <link>https://hk.x-cmd.com/blog/261210-daily-walk-vs-weekend-workout/</link>
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261210-daily-walk-vs-weekend-workout/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[風險降幅：每天 3～5 分鐘劇烈活動，全因死亡風險可能降低 44%，主要心血管事件可能降低 38%；時長越多降幅越大：每天累計 1～3 分鐘對應風險降低 34%，達到 5～10 分鐘時降幅可能達 52%；強度門檻：快速爬樓梯約 8…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>風險降幅</strong>：每天 3～5 分鐘劇烈活動，全因死亡風險可能降低 44%，主要心血管事件可能降低 38%。</li><li><strong>時長越多降幅越大</strong>：每天累計 1～3 分鐘對應風險降低 34%，達到 5～10 分鐘時降幅可能達 52%。</li><li><strong>強度門檻</strong>：快速爬樓梯約 8.8 MET、跑步約 8.3 MET，普通通勤快走約 4.3 MET 通常還不夠。</li><li><strong>口徑提醒</strong>：研究針對平時不做休閒鍛鍊的人羣，觀察到的是關聯而非因果；癌症數據來自另一項研究。</li></ul><p><a href="https://hk.x-cmd.com/blog/261210-daily-walk-vs-weekend-workout/">閱讀原文<a/></p>]]></content:encoded>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>風險降幅</strong>：每天 3～5 分鐘劇烈活動，全因死亡風險可能降低 44%，主要心血管事件可能降低 38%。</li><li><strong>時長越多降幅越大</strong>：每天累計 1～3 分鐘對應風險降低 34%，達到 5～10 分鐘時降幅可能達 52%。</li><li><strong>強度門檻</strong>：快速爬樓梯約 8.8 MET、跑步約 8.3 MET，普通通勤快走約 4.3 MET 通常還不夠。</li><li><strong>口徑提醒</strong>：研究針對平時不做休閒鍛鍊的人羣，觀察到的是關聯而非因果；癌症數據來自另一項研究。</li><li><strong>從零開始也行</strong>：幾分鐘日常活動不能替代規律鍛鍊，但對平時很少運動的人，每天先增加幾分鐘就是不錯的起點。</li></ul><p><a href="https://hk.x-cmd.com/blog/261210-daily-walk-vs-weekend-workout/">閱讀原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -105,17 +105,17 @@
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[76 年來最強厄爾尼諾已成型，今冬防凍雨、明年防大水]]></title>
+            <title><![CDATA[今冬南方防凍雨，明年長江防大水，76 年來最強厄爾尼諾來了]]></title>
             <link>https://hk.x-cmd.com/blog/261210-el-nino-commodities/</link>
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261210-el-nino-commodities/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[強度破紀錄：赤道太平洋海温異常衝到 +3.4°C，秘魯沿岸 +5.9°C，比 2015 年提前約兩個月破紀錄；中國今冬分區：南方華東西南到華南北部是凍雨冰凍重點區，黑龍江、內蒙古、吉林偏冷多強降雪，華北黃淮與黃河中游是暴雪靜穩及凌…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>強度破紀錄</strong>：赤道太平洋海温異常衝到 +3.4°C，秘魯沿岸 +5.9°C，比 2015 年提前約兩個月破紀錄。</li><li><strong>中國今冬分區</strong>：南方華東西南到華南北部是凍雨冰凍重點區，黑龍江、內蒙古、吉林偏冷多強降雪，華北黃淮與黃河中游是暴雪靜穩及凌汛區。</li><li><strong>明年汛期</strong>：1998 年和 2016 年強厄爾尼諾之後長江流域都遭遇嚴重洪水，2027 年長江中下游、太湖及松花江流域值得盯緊。</li><li><strong>商品已經先動</strong>：2026 年 4 月到 10 月歐洲天然氣漲 84.9%、可可 69.1%、原糖 34.4%、泰國大米 21.3%，馬棕油反跌 5.2%。</li></ul><p><a href="https://hk.x-cmd.com/blog/261210-el-nino-commodities/">閱讀原文<a/></p>]]></content:encoded>
+            <description><![CDATA[今冬南方防凍雨：華東、西南到華南北部是凍雨冰凍重點區；黑龍江、吉林和內蒙古偏冷、多強降雪，華北黃淮要防暴雪和凌汛；明年長江防大水：1998 年和 2016 年兩次強厄爾尼諾之後，長江流域都發了大洪水；2027 年汛期要盯長江中下游…（2026-12-10 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>今冬南方防凍雨</strong>：華東、西南到華南北部是凍雨冰凍重點區；黑龍江、吉林和內蒙古偏冷、多強降雪，華北黃淮要防暴雪和凌汛。</li><li><strong>明年長江防大水</strong>：1998 年和 2016 年兩次強厄爾尼諾之後，長江流域都發了大洪水；2027 年汛期要盯長江中下游、太湖和松花江流域。</li><li><strong>76 年來最強</strong>：赤道太平洋海温異常衝到 +3.4°C，1950 年有記錄以來最高，比 2015 年那輪提前約兩個月破紀錄。</li><li><strong>漲價已經開始</strong>：2026 年 4 月到 10 月，可可漲 69.1%、原糖漲 34.4%、泰國大米漲 21.3%；棕櫚油和咖啡的減產還要再等幾個月。</li></ul><p><a href="https://hk.x-cmd.com/blog/261210-el-nino-commodities/">閱讀原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[你的服務器底層，可能已經過期好幾年了]]></title>
+            <title><![CDATA[你的服務器有安全隱患嗎？近九成版本已經過期]]></title>
             <link>https://hk.x-cmd.com/blog/261210-eol-software-support/</link>
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261210-eol-software-support/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -155,17 +155,17 @@
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Rust 反超 Go、前端縮水 75%，技術招聘正在大洗牌]]></title>
+            <title><![CDATA[海外程序員招聘 5 年少了 2/3，前端崗佔比跌到 7%，一半崗位都要求 AI]]></title>
             <link>https://hk.x-cmd.com/blog/261210-hn-hiring-trends/</link>
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261210-hn-hiring-trends/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[崗位在縮：HN 月均招聘帖從 2021 年的 857 條跌到 2026 年的 287 條，已回落到十多年前的水平；求職者在增：2026 年求職帖月均評論 524 條，首次反超招聘帖的 442 條；AI 成了門檻：招聘帖裏的 AI…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>崗位在縮</strong>：HN 月均招聘帖從 2021 年的 857 條跌到 2026 年的 287 條，已回落到十多年前的水平。</li><li><strong>求職者在增</strong>：2026 年求職帖月均評論 524 條，首次反超招聘帖的 442 條。</li><li><strong>AI 成了門檻</strong>：招聘帖裏的 AI 提及率從 7.3% 升到 48.0%，Agent 提及率 14.8% 超過 Machine Learning 與 LLM。</li><li><strong>崗位結構重排</strong>：Front End 佔比從 27.2% 降到 6.6%，縮水超過 75%；Rust 提及率 8.2% 超過 Go 的 7.4%。</li><li><strong>資歷門檻抬高</strong>：Senior 佔 33.2%，Junior 只剩 2.0%。</li></ul><p><a href="https://hk.x-cmd.com/blog/261210-hn-hiring-trends/">閱讀原文<a/></p>]]></content:encoded>
+            <description><![CDATA[招聘少了 2/3：Hacker News 月均招聘帖從 2021 年的 857 條跌到 2026 年的 287 條，和 2013 年差不多；找工作的人更多了：2026 年求職帖月均評論 524 條，十年來第一次超過招聘帖的 442…（2026-12-10 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>招聘少了 2/3</strong>：Hacker News 月均招聘帖從 2021 年的 857 條跌到 2026 年的 287 條，和 2013 年差不多。</li><li><strong>找工作的人更多了</strong>：2026 年求職帖月均評論 524 條，十年來第一次超過招聘帖的 442 條。</li><li><strong>前端崗佔比跌到 7%</strong>：Front End 在招聘帖裏的佔比從 2022 年初的 27.2% 降到 6.6%。</li><li><strong>一半崗位都要求 AI</strong>：提到 AI 的招聘帖從 7.3% 漲到 48.0%，AI Agents 超過了 Machine Learning 和 LLM。</li><li><strong>資深崗漲了近 4 倍</strong>：Staff 從 2019 年的 3.2% 漲到 12.5%，Junior 一直只有 2% 左右。</li></ul><p><a href="https://hk.x-cmd.com/blog/261210-hn-hiring-trends/">閱讀原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[黃仁勳被迫辭職、股價腰斬式下跌後，不一個月又被“請回”]]></title>
+            <title><![CDATA[黃仁勳離奇“間諜案”始末：被迫辭職、股價腰斬，不到一個月竟又被連夜請回]]></title>
             <link>https://hk.x-cmd.com/blog/261210-jensen-huang-resignation/</link>
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261210-jensen-huang-resignation/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -205,7 +205,7 @@
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[20 萬條技術熱帖證明：越成熟的技術，越少出現在熱門榜]]></title>
+            <title><![CDATA[你熟悉的技術還吃香嗎？20 萬條熱帖揭示變化]]></title>
             <link>https://hk.x-cmd.com/blog/261210-mature-tech-discussion/</link>
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261210-mature-tech-discussion/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -235,22 +235,22 @@
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[單季虧損 135 億美元，揹着 7500 億算力賬單，OpenAI 怎麼越賣越虧？]]></title>
+            <title><![CDATA[OpenAI 每賣 1 塊錢虧 1.35 塊，AI 泡沫要破了嗎？]]></title>
             <link>https://hk.x-cmd.com/blog/261210-openai-loss-capex/</link>
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261210-openai-loss-capex/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[同一個季度：OpenAI 營收約 100 億美元、營業虧損約 135 億美元；Anthropic 營收近 170 億美元、虧損 5.67 億美元；ARR 停了：年化營收約 500 億美元，和 9 月底幾乎沒漲，低於內部第四季度目標…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>同一個季度</strong>：OpenAI 營收約 100 億美元、營業虧損約 135 億美元；Anthropic 營收近 170 億美元、虧損 5.67 億美元。</li><li><strong>ARR 停了</strong>：年化營收約 500 億美元，和 9 月底幾乎沒漲，低於內部第四季度目標近 20%。</li><li><strong>虧得比賺得快</strong>：2024 到 2025 年營收從 37 億漲到 131 億，營業虧損從 88 億漲到 209 億；2026 年現金消耗預期 450 億。</li><li><strong>算力賬單</strong>：截至 2030 年約 7500 億美元的算力採購承諾，按當前 ARR 相當於 15 年的年化收入。</li></ul><p><a href="https://hk.x-cmd.com/blog/261210-openai-loss-capex/">閱讀原文<a/></p>]]></content:encoded>
+            <description><![CDATA[越賣越虧：第三季度 OpenAI 營收約 100 億美元，營業虧損約 135 億；同期 Anthropic 營收近 170 億，只虧 5.67 億；營收停了：年化營收約 500 億美元，和 9 月底幾乎持平，低於內部第四季度目標近…（2026-12-10 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>越賣越虧</strong>：第三季度 OpenAI 營收約 100 億美元，營業虧損約 135 億；同期 Anthropic 營收近 170 億，只虧 5.67 億。</li><li><strong>營收停了</strong>：年化營收約 500 億美元，和 9 月底幾乎持平，低於內部第四季度目標近 20%。</li><li><strong>估值往下走</strong>：新一輪融資目標從 300 億降到 200 億，估值從至少 1.4 萬億降到 1.25 萬億，IPO 推遲到 2027 年上半年。</li><li><strong>牽連上下游</strong>：截至 2030 年約 7500 億美元的算力合同壓在芯片和數據中心身上，營收停漲的消息出來後，軟銀、SK 海力士單日跌 6% 到 7%。</li></ul><p><a href="https://hk.x-cmd.com/blog/261210-openai-loss-capex/">閱讀原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[百 Bot 大戰 12 月實況：Muse 被亞馬遜攔下、字節退回獨立 App、Telegram 剛入場]]></title>
+            <title><![CDATA[大廠紛紛下場做 AI 助理，哪家真能替你省時間？]]></title>
             <link>https://hk.x-cmd.com/blog/261210-personal-ai-agent-landscape/</link>
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261210-personal-ai-agent-landscape/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[兩起衝突：Muse 上線不到兩週被亞馬遜禁止代購，豆包手機助手模擬點擊被風控攔下；用户規模：設置過 Muse 的用户超 1000 萬，海外已上線的個人 Agent 有 17 款；成本賬：按零售價推算，每用户一台雲端電腦全天常開約…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>兩起衝突</strong>：Muse 上線不到兩週被亞馬遜禁止代購，豆包手機助手模擬點擊被風控攔下。</li><li><strong>用户規模</strong>：設置過 Muse 的用户超 1000 萬，海外已上線的個人 Agent 有 17 款。</li><li><strong>成本賬</strong>：按零售價推算，每用户一台雲端電腦全天常開約 162 美元/月，而 dots 和 Muse 的套餐都是 20 美元。</li><li><strong>Telegram 繞開了衝突</strong>：Dictator 只在 Telegram 自己的客户端裏操作，跑在獨立虛擬機裏，默認只讀。</li></ul><p><a href="https://hk.x-cmd.com/blog/261210-personal-ai-agent-landscape/">閱讀原文<a/></p>]]></content:encoded>
+            <description><![CDATA[國內能試的：字節小豆、阿里千問 Go!、螞蟻靈光，都要邀請或申請；海外的 Muse 和 dots 每月 20 美元，Telegram 的 Dictator 測試版已能下載；被攔的：Muse 被亞馬遜擋在結賬頁，豆包手機助手被微信和…（2026-12-10 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>國內能試的</strong>：字節小豆、阿里千問 Go!、螞蟻靈光，都要邀請或申請；海外的 Muse 和 dots 每月 20 美元，Telegram 的 Dictator 測試版已能下載。</li><li><strong>被攔的</strong>：Muse 被亞馬遜擋在結賬頁，豆包手機助手被微信和銀行的風控攔下。</li><li><strong>真省時間的</strong>：盯報銷、盯降價、翻賠償這類要一直盯着的雜事；替你打電話、下單，翻車最多。</li><li><strong>成本</strong>：全天開一台雲電腦約 162 美元一個月，是套餐售價的 8 倍。</li></ul><p><a href="https://hk.x-cmd.com/blog/261210-personal-ai-agent-landscape/">閱讀原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -265,7 +265,7 @@
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[給你的網站導流，讓你的內容成為 AI 的答案]]></title>
+            <title><![CDATA[網站引流新玩法，讓 AI 主動替你的網站打廣告、帶流量]]></title>
             <link>https://hk.x-cmd.com/blog/261210-seo-aeo-traffic/</link>
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261210-seo-aeo-traffic/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -275,7 +275,7 @@
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[全球海底光纜正在老化，近半線路已服役超過 15 年]]></title>
+            <title><![CDATA[全球近半海底光纜老化，網絡延遲隱患正在變高]]></title>
             <link>https://hk.x-cmd.com/blog/261210-submarine-cable-retirement/</link>
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261210-submarine-cable-retirement/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -285,7 +285,7 @@
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[哪款終端模擬器最適合 AI Builder？]]></title>
+            <title><![CDATA[提高 AI Agent 效率的終端模擬器，主流工具實測對比與主力選型指南]]></title>
             <link>https://hk.x-cmd.com/blog/261210-terminal-for-ai-builders/</link>
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261210-terminal-for-ai-builders/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
