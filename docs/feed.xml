@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://hk.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令列工具、開發技巧與技術洞察。</description>
-        <lastBuildDate>Fri, 11 Dec 2026 04:16:14 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 10:02:10 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,16 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © 李均豪(Li Junhao)</copyright>
         <atom:link href="https://hk.x-cmd.com/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[谷歌算出 21 秒破解比特幣私鑰，冷錢包也不安全了]]></title>
+            <link>https://hk.x-cmd.com/blog/261211-google-quantum-bitcoin/</link>
+            <guid isPermaLink="false">https://hk.x-cmd.com/blog/261211-google-quantum-bitcoin/</guid>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[只存不轉，今天還安全：論文要 13 台聯網的量子計算機，每台不到 50 萬個物理比特，這樣的機器今天一台都沒有；一轉賬就不安全：轉賬時公鑰要公開約 10 分鐘等確認，論文算出 13 台量子計算機 21 秒就能算出私鑰，搶先轉走的成…（2026-12-11 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>只存不轉，今天還安全</strong>：論文要 13 台聯網的量子計算機，每台不到 50 萬個物理比特，這樣的機器今天一台都沒有。</li><li><strong>一轉賬就不安全</strong>：轉賬時公鑰要公開約 10 分鐘等確認，論文算出 13 台量子計算機 21 秒就能算出私鑰，搶先轉走的成功率 96.6%。</li><li><strong>三分之一的幣不用等轉賬就能偷</strong>：約 690 萬枚比特幣的公鑰已經公開在鏈上，機器一造出來就能直接算；其中中本聰時代的老幣約 170 萬枚，主人不會出來升級。</li><li><strong>升級還在寫提案</strong>：9 位比特幣核心開發者的目標是 2027 年 1 月底拿出抗量子簽名提案，之後激活、遷移還要好幾年。</li></ul><p><a href="https://hk.x-cmd.com/blog/261211-google-quantum-bitcoin/">閱讀原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[廣告收入怎麼少了？下一筆預算該投給誰？]]></title>
             <link>https://hk.x-cmd.com/blog/261210-ad-revenue-budget/</link>
@@ -95,12 +105,12 @@
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[電網的"鴨子曲線"：為什麼中午的電價會變成負數]]></title>
+            <title><![CDATA[中午用電還能賺錢？看懂電網的鴨子曲線]]></title>
             <link>https://hk.x-cmd.com/blog/261210-duck-curve-negative-price/</link>
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261210-duck-curve-negative-price/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[規模：2025 年全國 23 個省級現貨市場出現零電價或負電價，5 個省全年時長超過 2000 小時；形狀：零負電價集中在午間光伏大發、夜間負荷低谷、節假日需求驟降三個時段，單次最長連續 48 小時；根源與傳導：風光裝機首次超過火…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>規模</strong>：2025 年全國 23 個省級現貨市場出現零電價或負電價，5 個省全年時長超過 2000 小時。</li><li><strong>形狀</strong>：零負電價集中在午間光伏大發、夜間負荷低谷、節假日需求驟降三個時段，單次最長連續 48 小時。</li><li><strong>根源與傳導</strong>：風光裝機首次超過火電，錯配發生在時間上；居民執行目錄電價，負價損失由工商業分攤。</li></ul><p><a href="https://hk.x-cmd.com/blog/261210-duck-curve-negative-price/">閱讀原文<a/></p>]]></content:encoded>
+            <description><![CDATA[規模：2025 年全國 23 個省級現貨市場出現零電價或負電價，5 個省全年時長超過 2000 小時；集中在中午：低價時段主要集中在中午，光伏大量發電，用電需求卻沒有同步增長；根源在時間錯配：2025 年底風電和太陽能裝機佔全國總…（2026-12-10 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>規模</strong>：2025 年全國 23 個省級現貨市場出現零電價或負電價，5 個省全年時長超過 2000 小時。</li><li><strong>集中在中午</strong>：低價時段主要集中在中午，光伏大量發電，用電需求卻沒有同步增長。</li><li><strong>根源在時間錯配</strong>：2025 年底風電和太陽能裝機佔全國總裝機 47.3%，發電量卻只佔 21.7%。</li><li><strong>錯峯引導</strong>：工商業分時電價按供需設檔，把一部分用電從傍晚挪到中午，既提高新能源消納，也緩解晚高峯。</li></ul><p><a href="https://hk.x-cmd.com/blog/261210-duck-curve-negative-price/">閱讀原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -115,7 +125,7 @@
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[你的服務器有安全隱患嗎？近九成版本已經過期]]></title>
+            <title><![CDATA[你的服務器安全隱患！近九成版本已經過期]]></title>
             <link>https://hk.x-cmd.com/blog/261210-eol-software-support/</link>
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261210-eol-software-support/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -125,12 +135,12 @@
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[想減肥別挑最累的練！34 項運動實測：這幾種省力又掉秤]]></title>
+            <title><![CDATA[哪些運動輕鬆又燃脂？34 項常見運動數據對比]]></title>
             <link>https://hk.x-cmd.com/blog/261210-exercise-calorie-efficiency/</link>
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261210-exercise-calorie-efficiency/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[累 ≠ 掉秤：34 項運動的疲勞評分與單次訓練淨消耗，相關係數只有 -0.07，幾乎沒有關聯；強度才是分水嶺：游泳從休閒蛙泳的 371 千卡/小時到蝶泳的 966，跳繩從慢速 581 到快速 861；半小時慢跑 263 千卡：一杯…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>累 ≠ 掉秤</strong>：34 項運動的疲勞評分與單次訓練淨消耗，相關係數只有 -0.07，幾乎沒有關聯。</li><li><strong>強度才是分水嶺</strong>：游泳從休閒蛙泳的 371 千卡/小時到蝶泳的 966，跳繩從慢速 581 到快速 861。</li><li><strong>半小時慢跑 263 千卡</strong>：一杯全糖奶茶 450、一份漢堡快餐套餐 750，都得靠更長的運動時間才能抵消。</li><li><strong>最累的項目最不划算</strong>：波比 HIIT 疲勞評分 9 分，單次淨消耗只有 154 千卡；爬樓梯·快 8 分，淨消耗 86.8 千卡。</li><li><strong>能堅持的才是好運動</strong>：長期維持適合自己的中等強度，比偶爾一次拼到力竭更容易形成熱量缺口。</li></ul><p><a href="https://hk.x-cmd.com/blog/261210-exercise-calorie-efficiency/">閱讀原文<a/></p>]]></content:encoded>
+            <description><![CDATA[累 ≠ 掉秤：34 項運動的疲勞程度與熱量消耗幾乎沒有關聯；強度才是分水嶺：同一種運動調整強度後，每小時消耗可能相差兩三倍；一頓快餐抵掉一小時運動：日常飲食的熱量，往往比想像中更難通過運動消耗；最累的項目未必最划算：快速跳繩、波比…（2026-12-10 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>累 ≠ 掉秤</strong>：34 項運動的疲勞程度與熱量消耗幾乎沒有關聯。</li><li><strong>強度才是分水嶺</strong>：同一種運動調整強度後，每小時消耗可能相差兩三倍。</li><li><strong>一頓快餐抵掉一小時運動</strong>：日常飲食的熱量，往往比想像中更難通過運動消耗。</li><li><strong>最累的項目未必最划算</strong>：快速跳繩、波比 HIIT 等高疲勞運動，單次消耗反而沒有明顯優勢。</li><li><strong>能堅持的才是好運動</strong>：控制飲食、選擇能長期堅持的運動，才更容易把鍛鍊融入日常生活。</li></ul><p><a href="https://hk.x-cmd.com/blog/261210-exercise-calorie-efficiency/">閱讀原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -145,12 +155,12 @@
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[哪些行業正在招人，卻越來越不賺錢？]]></title>
+            <title><![CDATA[哪些行業公司正在擴招，打工人的實際收入卻在縮水]]></title>
             <link>https://hk.x-cmd.com/blog/261210-hiring-industry-profit/</link>
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261210-hiring-industry-profit/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[一邊擴招一邊降薪：19 個行業裏 13 個在擴招，行政與支持服務就業 +2.9%，實際收入卻 -4.0%；實際收入分化明顯：扣除 CPI 後，水務與廢物管理 +11.4% 排第一，農林漁業 -4.7%、行政與支持服務 -4.0%…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>一邊擴招一邊降薪</strong>：19 個行業裏 13 個在擴招，行政與支持服務就業 +2.9%，實際收入卻 -4.0%。</li><li><strong>實際收入分化明顯</strong>：扣除 CPI 後，水務與廢物管理 +11.4% 排第一，農林漁業 -4.7%、行政與支持服務 -4.0% 墊底。</li><li><strong>跌幅不只出現在低門檻行業</strong>：房地產實際收入 -3.4%，住宿與餐飲 -2.8%，運輸與倉儲 -0.4%。</li><li><strong>增速回落是普遍現象</strong>：行政與支持服務收入增速從 2024 年的 +12.6% 轉為 2025 年的 -1.4%，房地產從 +19.4% 降到 -0.8%。</li><li><strong>縮編最狠的行業反而收入還在漲</strong>：採礦業就業 -7.2%，實際收入仍有 +1.3%。</li></ul><p><a href="https://hk.x-cmd.com/blog/261210-hiring-industry-profit/">閱讀原文<a/></p>]]></content:encoded>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>一邊擴招一邊降薪</strong>：19 個行業裏 13 個在擴招，行政與支持服務就業 +2.9%，實際收入卻 -4.0%。</li><li><strong>實際收入分化明顯</strong>：扣除 CPI 後，水務與廢物管理 +11.4% 排第一，農林漁業 -4.7%、行政與支持服務 -4.0% 墊底。</li><li><strong>跌幅不只出現在低門檻行業</strong>：房地產實際收入 -3.4%，住宿與餐飲 -2.8%，運輸與倉儲 -0.4%。</li><li><strong>增速回落是普遍現象</strong>：行政與支持服務收入增速從 2024 年的 +12.6% 轉為 2025 年的 -1.4%，房地產從 +19.4% 降到 -0.8%。</li><li><strong>過去增長快的行業也可能轉負</strong>：行業收入走勢明顯分化，崗位在增加不等於收入在漲。</li></ul><p><a href="https://hk.x-cmd.com/blog/261210-hiring-industry-profit/">閱讀原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -195,12 +205,12 @@
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[花 80 倍的錢，只買到 1.8 倍的能力：你還在無腦用旗艦大模型嗎？]]></title>
+            <title><![CDATA[AI 廠商的旗艦溢價：80 倍價格，卻只有 1.8 倍能力]]></title>
             <link>https://hk.x-cmd.com/blog/261210-llm-inference-price-latency/</link>
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261210-llm-inference-price-latency/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[價差懸殊：旗艦模型單次調用價可達入門模型的 80 倍，綜合智能指數只高出約 1.8 倍；降價錯位：過去兩年降價集中在入門檔，OpenAI 旗艦輸出單價從 $10 漲到 $40，Gemini Pro 從 $10 漲到 $15；等待被…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>價差懸殊</strong>：旗艦模型單次調用價可達入門模型的 80 倍，綜合智能指數只高出約 1.8 倍。</li><li><strong>降價錯位</strong>：過去兩年降價集中在入門檔，OpenAI 旗艦輸出單價從 $10 漲到 $40，Gemini Pro 從 $10 漲到 $15。</li><li><strong>等待被拉長</strong>：Qwen3.8 27B 的 Xhigh 檔首答案等 109.5 秒，Claude Opus 5.5 的 Max 檔等 368 秒。</li><li><strong>輸出端更貴</strong>：主流模型輸出單價通常是輸入的 3～5 倍，GPT-5.1 到了 8 倍。</li><li><strong>成本隨任務變</strong>：短問答和批量分類旗艦比入門貴 80 倍，代碼庫分析縮到 40 倍。</li></ul><p><a href="https://hk.x-cmd.com/blog/261210-llm-inference-price-latency/">閱讀原文<a/></p>]]></content:encoded>
+            <description><![CDATA[價差懸殊：旗艦模型單次調用價可達入門模型的 80 倍，綜合智能指數只高出約 1.8 倍；降價錯位：過去兩年降價集中在入門檔，旗艦模型價格不降反升，高端與低端的價差越來越大；等待被拉長：Qwen3.8 27B 的 Xhigh 檔首答…（2026-12-10 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>價差懸殊</strong>：旗艦模型單次調用價可達入門模型的 80 倍，綜合智能指數只高出約 1.8 倍。</li><li><strong>降價錯位</strong>：過去兩年降價集中在入門檔，旗艦模型價格不降反升，高端與低端的價差越來越大。</li><li><strong>等待被拉長</strong>：Qwen3.8 27B 的 Xhigh 檔首答案等 109.5 秒，Claude Opus 5.5 的 Max 檔等 368 秒。</li><li><strong>輸出端更貴</strong>：主流模型輸出單價通常是輸入的 3～5 倍，長文檔下輸出不多也可能帶來不小的費用。</li><li><strong>成本隨任務變</strong>：短問答、長文檔摘要和批量分類中旗艦比入門貴 80 倍，代碼庫分析這類任務差距會縮小。</li></ul><p><a href="https://hk.x-cmd.com/blog/261210-llm-inference-price-latency/">閱讀原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -2999,16 +3009,6 @@
             <pubDate>Sun, 12 Oct 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[OCaml 語言迎來了 5.4.0 版本發佈，帶來了多項重要更新，包括引入了標籤化元組、不可變數組字面量語法、原子化記錄字段等新語言特性，並擴展了標準庫，優化了運行時系統和代碼生成，修復了大量 Bug。此次更新旨在提升語言的表達能…（2025-10-12 · X-CMD Blog）]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>OCaml 語言迎來了 5.4.0 版本發佈，帶來了多項重要更新，包括引入了標籤化元組、不可變數組字面量語法、原子化記錄字段等新語言特性，並擴展了標準庫，優化了運行時系統和代碼生成，修復了大量 Bug。此次更新旨在提升語言的表達能力、安全性和性能。</p><p><a href="https://hk.x-cmd.com/blog/251012/">閱讀原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Julia 1.12 正式發佈：性能、併發與開發體驗全面升級！]]></title>
-            <link>https://hk.x-cmd.com/blog/251011/</link>
-            <guid isPermaLink="false">https://hk.x-cmd.com/blog/251011/</guid>
-            <pubDate>Sat, 11 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Julia 1.12 版本重磅發佈，帶來了多項關鍵改進，包括更快的編譯速度（--trim 功能）、更靈活的常量與結構體重定義、增強的併發與多線程支持（默認交互式線程、CPU 親和性）、優化的構建流程（BOLT）、更強大的原子操作…（2025-10-11 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Julia 1.12 版本重磅發佈，帶來了多項關鍵改進，包括更快的編譯速度（<code>--trim</code> 功能）、更靈活的常量與結構體重定義、增強的併發與多線程支持（默認交互式線程、CPU 親和性）、優化的構建流程（BOLT）、更強大的原子操作、改進的包管理（Workspace、Apps）、以及更易於調試的測試環境。這些更新旨在提升開發效率、性能和用户體驗。</p><p><a href="https://hk.x-cmd.com/blog/251011/">閱讀原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
