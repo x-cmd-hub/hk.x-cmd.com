@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://hk.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令列工具、開發技巧與技術洞察。</description>
-        <lastBuildDate>Fri, 11 Dec 2026 13:37:37 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 04:22:56 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -45,12 +45,22 @@
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[谷歌算出 21 秒破解比特幣私鑰，冷錢包也不安全了]]></title>
+            <title><![CDATA[谷歌 21 秒破解比特幣私鑰，冷錢包也不安全了]]></title>
             <link>https://hk.x-cmd.com/blog/261211-google-quantum-bitcoin/</link>
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261211-google-quantum-bitcoin/</guid>
             <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[只存不轉，今天還安全：論文要 13 台聯網的量子計算機，每台不到 50 萬個物理比特，這樣的機器今天一台都沒有；一轉賬就不安全：轉賬時公鑰要公開約 10 分鐘等確認，論文算出 13 台量子計算機 21 秒就能算出私鑰，搶先轉走的成…（2026-12-11 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>只存不轉，今天還安全</strong>：論文要 13 台聯網的量子計算機，每台不到 50 萬個物理比特，這樣的機器今天一台都沒有。</li><li><strong>一轉賬就不安全</strong>：轉賬時公鑰要公開約 10 分鐘等確認，論文算出 13 台量子計算機 21 秒就能算出私鑰，搶先轉走的成功率 96.6%。</li><li><strong>三分之一的幣不用等轉賬就能偷</strong>：約 690 萬枚比特幣的公鑰已經公開在鏈上，機器一造出來就能直接算；其中中本聰時代的老幣約 170 萬枚，主人不會出來升級。</li><li><strong>升級還在寫提案</strong>：9 位比特幣核心開發者的目標是 2027 年 1 月底拿出抗量子簽名提案，之後激活、遷移還要好幾年。</li></ul><p><a href="https://hk.x-cmd.com/blog/261211-google-quantum-bitcoin/">閱讀原文<a/></p>]]></content:encoded>
+            <description><![CDATA[只存不轉，今天還安全：谷歌論文要 13 台聯網的量子計算機，每台不到 50 萬個物理比特，這樣的機器今天一台都沒有；一轉賬就不安全：轉賬時公鑰要公開約 10 分鐘等確認，論文算出 13 台量子計算機 21 秒就能算出私鑰，搶先轉走…（2026-12-11 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>只存不轉，今天還安全</strong>：谷歌論文要 13 台聯網的量子計算機，每台不到 50 萬個物理比特，這樣的機器今天一台都沒有。</li><li><strong>一轉賬就不安全</strong>：轉賬時公鑰要公開約 10 分鐘等確認，論文算出 13 台量子計算機 21 秒就能算出私鑰，搶先轉走的成功率 96.6%。</li><li><strong>三分之一的幣不用等轉賬就能偷</strong>：約 690 萬枚比特幣的公鑰已經公開在鏈上，機器一造出來就能直接算；其中中本聰時代的老幣約 170 萬枚，主人不會出來升級。</li><li><strong>升級還在寫提案</strong>：9 位比特幣核心開發者的目標是 2027 年 1 月底拿出抗量子簽名提案，之後激活、遷移還要好幾年。</li></ul><p><a href="https://hk.x-cmd.com/blog/261211-google-quantum-bitcoin/">閱讀原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[維基百科流量被吸乾，AI 越聰明，人類的免費知識庫萎縮越快]]></title>
+            <link>https://hk.x-cmd.com/blog/261211-wikipedia-traffic/</link>
+            <guid isPermaLink="false">https://hk.x-cmd.com/blog/261211-wikipedia-traffic/</guid>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[流量在持續下滑：2025 年初以來維基百科的人類訪問量一路走低，2026 年 10 月只剩 125 億次/月，比 2020 年初的 172 億次少了近三成；機器人的份額越吃越大：機器人流量佔比從 2020 年初的 23% 漲到 2…（2026-12-11 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>流量在持續下滑</strong>：2025 年初以來維基百科的人類訪問量一路走低，2026 年 10 月只剩 125 億次/月，比 2020 年初的 172 億次少了近三成。</li><li><strong>機器人的份額越吃越大</strong>：機器人流量佔比從 2020 年初的 23% 漲到 2026 年 10 月的 59%，其中給大模型用的自動化抓取從零漲到 101 億次/月。</li><li><strong>AI 摘要直接吃掉了搜索點擊</strong>：Google AI Overview 默認開啓的地區，英文維基百科的搜索流量下降 5.45%（arXiv:2602.18455）。</li><li><strong>養知識庫的錢來自讀者</strong>：現金捐贈 1.84 億美元佔基金會總收入的 88%，而面向 AI 客户的 API 收入只有 830 萬美元，佔 4%。</li><li><strong>靠志願者撐着的內容正在失血</strong>：25 萬志願編輯者、每分鐘 324 次編輯維護着 6600 萬個條目，而維基百科每月被人類瀏覽約 150 億次。</li></ul><p><a href="https://hk.x-cmd.com/blog/261211-wikipedia-traffic/">閱讀原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -105,7 +115,7 @@
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[辦卡健身花冤枉錢，這幾種運動幾分鐘也能減肥]]></title>
+            <title><![CDATA[辦卡健身花冤枉錢？這幾種運動幾分鐘也能減肥]]></title>
             <link>https://hk.x-cmd.com/blog/261210-daily-walk-vs-weekend-workout/</link>
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261210-daily-walk-vs-weekend-workout/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -175,7 +185,7 @@
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[GitHub 項目爆紅之後，為什麼很快就沒人關注了？]]></title>
+            <title><![CDATA[GitHub 項目爆紅之後，為什麼有的曇花一現，有的持續走紅？]]></title>
             <link>https://hk.x-cmd.com/blog/261210-github-project-fame-fade/</link>
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261210-github-project-fame-fade/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -2999,16 +3009,6 @@
             <pubDate>Thu, 16 Oct 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[Litestream v0.5.0-v0.5.2 系列更新：；v0.5.0: 引入 litestream-test 框架，優化日誌控制，升級 AWS SDK 至 v2，並實現 CGO-free 構建；v0.5.1: 修復保留策略執…（2025-10-16 · X-CMD Blog）]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p><strong>Litestream v0.5.0-v0.5.2 系列更新：</strong></p><ul><li><strong>v0.5.0</strong>: 引入 <code>litestream-test</code> 框架，優化日誌控制，升級 AWS SDK 至 v2，並實現 CGO-free 構建。</li><li><strong>v0.5.1</strong>: 修復保留策略執行問題，確保副本位置在恢復後不丟失，提升 S3 兼容性。</li><li><strong>v0.5.2</strong>: 完善副本恢復時的目錄創建，優化保留策略以移除本地 LTX 文件，增強測試腳本和 MinIO S3 支持。</li></ul><p><a href="https://hk.x-cmd.com/blog/251016/">閱讀原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[告別繁瑣日誌！claude-container 1.3.0 帶來 Datasette 可視化分析，讓 Claude API 調用一目瞭然]]></title>
-            <link>https://hk.x-cmd.com/blog/251015/</link>
-            <guid isPermaLink="false">https://hk.x-cmd.com/blog/251015/</guid>
-            <pubDate>Wed, 15 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[claude-container 項目發佈 1.3.0 版本。此次更新的核心亮點是集成了 Datasette，為 Claude Code API 的請求日誌提供了可視化和分析能力。用户可以通過簡單的命令啓動 Datasette，並…（2025-10-15 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p><code>claude-container</code> 項目發佈 1.3.0 版本。此次更新的核心亮點是集成了 Datasette，為 Claude Code API 的請求日誌提供了可視化和分析能力。用户可以通過簡單的命令啓動 Datasette，並通過 Web 界面直觀地查看 API 請求數據，進行自定義查詢和導出，極大地提升了日誌分析的便捷性和效率。此外，新版本還優化了 Dashboard 配置和 CLI 代碼補全功能。</p><p><a href="https://hk.x-cmd.com/blog/251015/">閱讀原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
