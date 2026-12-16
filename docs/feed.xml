@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://hk.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令列工具、開發技巧與技術洞察。</description>
-        <lastBuildDate>Tue, 15 Dec 2026 21:12:51 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 11:50:11 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,26 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © 李均豪(Li Junhao)</copyright>
         <atom:link href="https://hk.x-cmd.com/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[在業務層狂飆，在底層踩剎車：Go 官方緊急叫停 AI 代碼]]></title>
+            <link>https://hk.x-cmd.com/blog/261216-go-ai-code-rules/</link>
+            <guid isPermaLink="false">https://hk.x-cmd.com/blog/261216-go-ai-code-rules/</guid>
+            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[提交多了，合入少了：Go 項目偶發貢獻量漲到原來的 3 倍，合入率卻從 60% 左右跌到 30%；Slop 擠佔維護時間：AI 批量生成、質量不過關的提交被稱為 Slop，真正讓維護者頭疼的是篩選成本；AI 容易把事情做複雜：Go…（2026-12-16 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>提交多了，合入少了</strong>：Go 項目偶發貢獻量漲到原來的 3 倍，合入率卻從 60% 左右跌到 30%。</li><li><strong>Slop 擠佔維護時間</strong>：AI 批量生成、質量不過關的提交被稱為 Slop，真正讓維護者頭疼的是篩選成本。</li><li><strong>AI 容易把事情做複雜</strong>：Go 官方指出 LLM 缺乏在多種軟件質量之間做判斷和平衡的能力。</li><li><strong>兩條規矩</strong>：提交前必須自己讀懂代碼；不允許把 AI 列為聯名作者——代碼可以 AI 寫，但得人簽字畫押。</li><li><strong>軟件工程正在分裂成兩個物種</strong>：業務層重交付速度，底層重每一處改動是否經得起推敲。</li></ul><p><a href="https://hk.x-cmd.com/blog/261216-go-ai-code-rules/">閱讀原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[iPhone 隱私保護出現漏洞：一個惡意 App，就能偷偷翻你的相冊]]></title>
+            <link>https://hk.x-cmd.com/blog/261216-ios-sandbox-escape/</link>
+            <guid isPermaLink="false">https://hk.x-cmd.com/blog/261216-ios-sandbox-escape/</guid>
+            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[沙盒被繞過：Hotd0g 影響 iOS 15.0 至 27.3 RC，沒給照片權限的 App 仍可能讀到相冊；不只是照片：惡意 App 還可能讀取其他 App 的部分本地文件和系統配置；上報後等了 140 天：研究員 2026-0…（2026-12-16 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>沙盒被繞過</strong>：Hotd0g 影響 iOS 15.0 至 27.3 RC，沒給照片權限的 App 仍可能讀到相冊。</li><li><strong>不只是照片</strong>：惡意 App 還可能讀取其他 App 的部分本地文件和系統配置。</li><li><strong>上報後等了 140 天</strong>：研究員 2026-07-24 上報蘋果，12-11 仍未修復，比常見的 90 天披露期限更長。</li><li><strong>仍有邊界</strong>：鑰匙串密碼、核心隱私權限、健康數據與內核仍受保護，普通 App 也沒拿到最高權限。</li><li><strong>現在能做的三件事</strong>：少裝來路不明的 App、留意後續安全更新、別亂裝所謂的「漏洞檢測工具」。</li></ul><p><a href="https://hk.x-cmd.com/blog/261216-ios-sandbox-escape/">閱讀原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[豆包手機徹底下線，被 155 家 APP 聯合封殺]]></title>
             <link>https://hk.x-cmd.com/blog/261215-doubao-phone-agent-shutdown/</link>
@@ -25,12 +45,12 @@
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[AI 讓人人都能創作，怎樣做出更受歡迎的作品？]]></title>
+            <title><![CDATA[AI 讓人人都能創作，怎樣做出更有流量的作品？]]></title>
             <link>https://hk.x-cmd.com/blog/261214-ai-content-cooling/</link>
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261214-ai-content-cooling/</guid>
             <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[反感在上升：2025 年 5 月到 11 月，年輕聽眾對 AI 影視的淨接受度從 −6% 降到 −13%，AI 音樂從 −6% 降到 −16%；越像真人越不適：AI 寫歌詞 29% 強烈不適，AI 創作整首原創歌 32%，AI 聲…（2026-12-14 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>反感在上升</strong>：2025 年 5 月到 11 月，年輕聽眾對 AI 影視的淨接受度從 −6% 降到 −13%，AI 音樂從 −6% 降到 −16%。</li><li><strong>越像真人越不適</strong>：AI 寫歌詞 29% 強烈不適，AI 創作整首原創歌 32%，AI 聲線演唱原創歌 34%。</li><li><strong>信任也被牽連</strong>：作品用了 AI 卻不説，爭議會從質量轉向信任；Spotify 已推出創作者真人驗證工具。</li><li><strong>效率歸 AI，辨識度歸你</strong>：選題、表達、審美和真人聲音的使用，仍要創作者自己把關。</li></ul><p><a href="https://hk.x-cmd.com/blog/261214-ai-content-cooling/">閱讀原文<a/></p>]]></content:encoded>
+            <description><![CDATA[產量上去了，反感也上來了：2,000 名美國聽眾的追蹤顯示，年輕羣體對 AI 音樂的淨接受指標半年從 −6% 降到 −16%；越像真人越招牴觸：AI 寫歌詞反感較低，整首 AI 創作更高，AI 模仿真人聲線演唱達到 34%；短視頻…（2026-12-14 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>產量上去了，反感也上來了</strong>：2,000 名美國聽眾的追蹤顯示，年輕羣體對 AI 音樂的淨接受指標半年從 −6% 降到 −16%。</li><li><strong>越像真人越招牴觸</strong>：AI 寫歌詞反感較低，整首 AI 創作更高，AI 模仿真人聲線演唱達到 34%。</li><li><strong>短視頻的變量還是內容設計</strong>：選題、封面、內容呈現和解説都與傳播效果相關，視頻時長反而沒那麼關鍵。</li><li><strong>搜索是另一半增量</strong>：小紅書月均 70% 用户用搜索、日均 6 億次；B 站科技內容有穩定觀看需求。</li><li><strong>別為流量隱瞞 AI</strong>：正確打標不限流，大方標明 AI 輔助反而能避開受眾的被欺騙感。</li></ul><p><a href="https://hk.x-cmd.com/blog/261214-ai-content-cooling/">閱讀原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -45,12 +65,12 @@
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[GPT-6.3 Astra 實測：Agent 成本省四倍，代價是 64% 的幻覺率]]></title>
+            <title><![CDATA[GPT-6.3 Astra 玩出花：復原圓明園、生成 3D 遊戲，實力和成本表現如何？]]></title>
             <link>https://hk.x-cmd.com/blog/261214-gpt-6-3-astra-agent-cost/</link>
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261214-gpt-6-3-astra-agent-cost/</guid>
             <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[成本省四倍：完成同類任務，Astra 單次成本只有 Claude Fable 5.2 的四分之一，綜合成績只差 1 分；差距來自輸出量：Fable 的輸出量是 Astra 的 6 倍，最終成績卻只多了 1 分；緩存讀寫是成本大頭…（2026-12-14 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>成本省四倍</strong>：完成同類任務，Astra 單次成本只有 Claude Fable 5.2 的四分之一，綜合成績只差 1 分。</li><li><strong>差距來自輸出量</strong>：Fable 的輸出量是 Astra 的 6 倍，最終成績卻只多了 1 分。</li><li><strong>緩存讀寫是成本大頭</strong>：在 Astra 的單任務成本里佔近七成，多輪 Agent 尤其要控制上下文長度。</li><li><strong>最高檔位性價比低</strong>：從 xhigh 升到 max，成本 2.2 倍只多 2 分，耗時增加一倍以上。</li><li><strong>幻覺率 64%</strong>：高於 GPT-6.2 Astra 和 Fable 5.2，涉及事實準確性的工作需要額外校驗。</li></ul><p><a href="https://hk.x-cmd.com/blog/261214-gpt-6-3-astra-agent-cost/">閱讀原文<a/></p>]]></content:encoded>
+            <description><![CDATA[多模態是原生的：Astra 把音頻和視頻作為原生 Token 處理，聽聲辨字、看視頻找細節不必先轉文字再抽幀；Agent 任務成本只有四分之一：與 Fable 5.2 成績相差不大、成本差 4.3 倍；緩存命中率更高，緩存讀取價只…（2026-12-14 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>多模態是原生的</strong>：Astra 把音頻和視頻作為原生 Token 處理，聽聲辨字、看視頻找細節不必先轉文字再抽幀。</li><li><strong>Agent 任務成本只有四分之一</strong>：與 Fable 5.2 成績相差不大、成本差 4.3 倍；緩存命中率更高，緩存讀取價只有普通輸入的 1/20。</li><li><strong>檔位差別很大</strong>：medium 單次成本一塊錢出頭；high 成績超過 Opus 5.5 最高檔、價格約其 1/5；再往 max 分數只多兩三分，成本耗時卻翻幾倍。</li><li><strong>Persistent 適合大工程</strong>：最長持續推理 24 小時，高難數學與內核編程提升明顯，但開銷約 max 的三倍、單任務二十多分鐘。</li><li><strong>幻覺率仍要驗證</strong>：AA-Omniscience 中高於前代和 Fable 5.2，關鍵事實與生產操作要交叉驗證。</li></ul><p><a href="https://hk.x-cmd.com/blog/261214-gpt-6-3-astra-agent-cost/">閱讀原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -105,7 +125,7 @@
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[維基百科流量被吸乾，AI 越聰明，人類的免費知識庫萎縮越快]]></title>
+            <title><![CDATA[維基百科流量被吸乾，AI 越聰明，免費知識庫萎縮越快]]></title>
             <link>https://hk.x-cmd.com/blog/261211-wikipedia-traffic/</link>
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261211-wikipedia-traffic/</guid>
             <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
@@ -2989,26 +3009,6 @@
             <pubDate>Thu, 23 Oct 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[X-CMD 發佈 v0.7.1 Beta！；新增 claude router 和 claude skill，支持多模型接入和技能管理；claude、codex 和 gemini 模組共同引入了 skill 機制；優化了 uptim…（2025-10-23 · X-CMD Blog）]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>X-CMD 發佈 v0.7.1 Beta！</p><ul><li>新增 <code>claude router</code> 和 <code>claude skill</code>，支持多模型接入和技能管理；</li><li>claude、codex 和 gemini 模組共同引入了 <code>skill</code> 機制。</li><li>優化了 <code>uptime</code> 和 <code>whisper</code> 模組的使用體驗。</li></ul><p><a href="https://hk.x-cmd.com/blog/251023/">閱讀原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[bat v0.26.0 發佈：從新增平台支持到語法增強，一次全面升級]]></title>
-            <link>https://hk.x-cmd.com/blog/251022/</link>
-            <guid isPermaLink="false">https://hk.x-cmd.com/blog/251022/</guid>
-            <pubDate>Wed, 22 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[bat 開源工具發佈 v0.26.0 版本。此次更新在功能、錯誤修復、依賴庫升級以及語法支持方面均有顯著改進，包括新增 Windows ARM64 構建、優化行範圍顯示、修復 UTF-8 BOM 問題、支持更多編程語言和主題等，旨…（2025-10-22 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p><code>bat</code> 開源工具發佈 v0.26.0 版本。此次更新在功能、錯誤修復、依賴庫升級以及語法支持方面均有顯著改進，包括新增 Windows ARM64 構建、優化行範圍顯示、修復 UTF-8 BOM 問題、支持更多編程語言和主題等，旨在提升用户在代碼查看和管理方面的體驗。</p><p><a href="https://hk.x-cmd.com/blog/251022/">閱讀原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Node.js v25 發佈：V8引擎升級、安全特性增強！]]></title>
-            <link>https://hk.x-cmd.com/blog/251021/</link>
-            <guid isPermaLink="false">https://hk.x-cmd.com/blog/251021/</guid>
-            <pubDate>Tue, 21 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Node.js v25.0.0 正式發佈，帶來了 V8 引擎升級至 14.1，顯著提升了 JSON.stringify 性能，並引入了 Uint8Array 的 Base64/Hex 轉換功能。新版本進一步強化了安全性和 Web…（2025-10-21 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Node.js v25.0.0 正式發佈，帶來了 V8 引擎升級至 14.1，顯著提升了 <code>JSON.stringify</code> 性能，並引入了 <code>Uint8Array</code> 的 Base64/Hex 轉換功能。新版本進一步強化了安全性和 Web 標準支持，如新增 <code>--allow-net</code> 權限、默認啓用 Web Storage，並移除了大量已棄用的 API，旨在提供更穩定、更安全的開發體驗。</p><p><a href="https://hk.x-cmd.com/blog/251021/">閱讀原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
