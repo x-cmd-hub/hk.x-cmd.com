@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://hk.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令列工具、開發技巧與技術洞察。</description>
-        <lastBuildDate>Thu, 17 Dec 2026 09:29:55 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 13:02:43 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -15,12 +15,42 @@
         <copyright>CC BY-NC-ND 4.0 2024 © 李均豪(Li Junhao)</copyright>
         <atom:link href="https://hk.x-cmd.com/feed.xml" rel="self" type="application/rss+xml"/>
         <item>
+            <title><![CDATA[AI 招聘詐騙正在收割應屆生、打工人，找工作前花 3 分鐘，看完就避坑]]></title>
+            <link>https://hk.x-cmd.com/blog/261217-ai-job-scam/</link>
+            <guid isPermaLink="false">https://hk.x-cmd.com/blog/261217-ai-job-scam/</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[AI 包裝全套招聘：盜 Logo、用 AI 生成招聘廣告、按簡歷定製邀約話術，靠“排版粗糙”識破騙子的老經驗失效了；留意騙子的三個目的：騙錢、騙資料、騙權限。核 HR 身份、不在主力機裝陌生工具、不交錢不墊資，四條防線能擋住大多數（2026-12-17 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>AI 包裝全套招聘</strong>：盜 Logo、用 AI 生成招聘廣告、按簡歷定製邀約話術，靠“排版粗糙”識破騙子的老經驗失效了。</li><li><strong>留意騙子的三個目的</strong>：騙錢、騙資料、騙權限。核 HR 身份、不在主力機裝陌生工具、不交錢不墊資，四條防線能擋住大多數。</li></ul><p><a href="https://hk.x-cmd.com/blog/261217-ai-job-scam/">閱讀原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
             <title><![CDATA[都説芯片要脱鈎，九成貨沒出亞洲]]></title>
             <link>https://hk.x-cmd.com/blog/261217-chip-trade-flows/</link>
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261217-chip-trade-flows/</guid>
             <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[92.7% 落在東亞及東南亞：2023 年八大出口方合計出口 7,867 億美元集成電路，去北美的只有 4.2%——政策在新聞裏推進，貨流在地理上原地不動；台灣出口 97.8% 留在亞洲：台灣 154.9 十億美元的集成電路，97…（2026-12-17 · X-CMD Blog）]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>92.7% 落在東亞及東南亞</strong>：2023 年八大出口方合計出口 7,867 億美元集成電路，去北美的只有 4.2%——政策在新聞裏推進，貨流在地理上原地不動。</li><li><strong>台灣出口 97.8% 留在亞洲</strong>：台灣 154.9 十億美元的集成電路，97.8% 流向東亞及東南亞；中國大陸 119.8 十億美元緊隨其後。</li><li><strong>香港是中轉不是終點</strong>：香港流出的 187.7 十億美元佔 23.9%，很多貨跨境賬面上先過一道香港再分撥——看那條流是樞紐吞吐量，不是終端市場。</li><li><strong>口徑</strong>：HS 8542 集成電路，各出口方前十目的地按地區歸併，數據來自 World Bank WITS / UN Comtrade，長尾目的地不在圖內。</li></ul><p><a href="https://hk.x-cmd.com/blog/261217-chip-trade-flows/">閱讀原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[歐盟出手禁止 AI 裁員？]]></title>
+            <link>https://hk.x-cmd.com/blog/261217-eu-quality-jobs-act-ai-dismissal/</link>
+            <guid isPermaLink="false">https://hk.x-cmd.com/blog/261217-eu-quality-jobs-act-ai-dismissal/</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[開除員工必須由人決定：12 月 15 日，歐盟委員會提出《優質就業法案》草案，開除、停職、罰款、調崗這幾類決定，不能只由 AI 或算法做出；員工可以要求人工重審：員工可以要求公司解釋 AI 做的決定，並派人複核；草案還禁止公司用…（2026-12-17 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>開除員工必須由人決定</strong>：12 月 15 日，歐盟委員會提出《優質就業法案》草案，開除、停職、罰款、調崗這幾類決定，不能只由 AI 或算法做出。</li><li><strong>員工可以要求人工重審</strong>：員工可以要求公司解釋 AI 做的決定，並派人複核；草案還禁止公司用 AI 處理員工腦數據、預判員工行為。</li><li><strong>公司用 AI 替代崗位而裁員，草案不管</strong>：歐洲工會認為草案力度太弱。草案還要經歐洲議會和成員國批准，生效後有兩年過渡期。</li></ul><p><a href="https://hk.x-cmd.com/blog/261217-eu-quality-jobs-act-ai-dismissal/">閱讀原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[安全防禦的節奏變天：漏洞還沒公開，攻擊已經結束]]></title>
+            <link>https://hk.x-cmd.com/blog/261217-exploit-window-zero/</link>
+            <guid isPermaLink="false">https://hk.x-cmd.com/blog/261217-exploit-window-zero/</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[利用時間歸零：漏洞從公開到被利用的平均時間，從 2018 年的 2.3 年降到 2025 年的 21.5 天，2026 年跌到負值區間；零日佔比飆升：披露當天或更早被利用的漏洞佔比，從 18.7% 升到 81.4%；修復反而更慢…（2026-12-17 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>利用時間歸零</strong>：漏洞從公開到被利用的平均時間，從 2018 年的 2.3 年降到 2025 年的 21.5 天，2026 年跌到負值區間。</li><li><strong>零日佔比飆升</strong>：披露當天或更早被利用的漏洞佔比，從 18.7% 升到 81.4%。</li><li><strong>修復反而更慢</strong>：企業修復已確認被利用漏洞的中位時間從 32 天漲到 43 天，最終完全修復的比例只有 26%。</li><li><strong>個人站點同樣是目標</strong>：測試後台監聽 0.0.0.0、Token 權限過大、密鑰明文存放，都是自動化掃描能發現的入口。</li><li><strong>4 個日常設置能擋掉大部分</strong>：默認只監聽本地、限制 Token 權限、陌生腳本放隔離環境、依賴更新交給自動化工具。</li></ul><p><a href="https://hk.x-cmd.com/blog/261217-exploit-window-zero/">閱讀原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -85,7 +115,7 @@
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[豆包手機徹底下線，被 155 家 APP 聯合封殺]]></title>
+            <title><![CDATA[豆包手機徹底下線，被友商 APP 聯合封殺]]></title>
             <link>https://hk.x-cmd.com/blog/261215-doubao-phone-agent-shutdown/</link>
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261215-doubao-phone-agent-shutdown/</guid>
             <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
@@ -110,7 +140,7 @@
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261214-french-supermarket-fridge-hack/</guid>
             <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[一夜之間，700 家超市冷櫃失控：2026 年 10 月 11 日夜間，黑客遠程把法國約 700 家超市的冷櫃切成除霜模式，據法國媒體報道櫃內升到 50°C 左右，有設備起火，一天損失數千萬歐元；歐盟出手制裁：歐盟統計這輪攻擊連同…（2026-12-14 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>一夜之間，700 家超市冷櫃失控</strong>：2026 年 10 月 11 日夜間，黑客遠程把法國約 700 家超市的冷櫃切成除霜模式，據法國媒體報道櫃內升到 50°C 左右，有設備起火，一天損失數千萬歐元。</li><li><strong>歐盟出手制裁</strong>：歐盟統計這輪攻擊連同小型水電站在內，引發至少 15 起火災；12 月 14 日，歐盟制裁了伊朗革命衞隊網絡部隊 Shahid Kaveh 和 3 名相關人員。</li><li><strong>冷櫃掛在公網，使用默認密碼</strong>：英國國家網絡安全中心負責人這麼説；攻擊當天，法國在公網上能搜到的 Danfoss 冷櫃控制台有 1,825 台。</li></ul><p><a href="https://hk.x-cmd.com/blog/261214-french-supermarket-fridge-hack/">閱讀原文<a/></p>]]></content:encoded>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>一夜之間，700 家超市冷櫃失控</strong>：2026 年 10 月 11 日夜間，黑客遠程把法國約 700 家超市的冷櫃切成除霜模式，據法國媒體報道櫃內升到 50°C 左右，有設備起火，一天損失數千萬歐元。</li><li><strong>歐盟出手制裁</strong>：歐盟統計這輪攻擊連同小型水電站在內，引發至少 15 起火災；12 月 14 日，歐盟制裁了背後的伊朗黑客組織和 3 名負責人。</li><li><strong>冷櫃掛在公網，使用默認密碼</strong>：英國國家網絡安全中心負責人這麼説；攻擊當天，法國在公網上能搜到的 Danfoss 冷櫃控制台有 1,825 台。</li></ul><p><a href="https://hk.x-cmd.com/blog/261214-french-supermarket-fridge-hack/">閱讀原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -2979,36 +3009,6 @@
             <pubDate>Sat, 01 Nov 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[Fedora Linux 43 Questing Quokka 正式發佈，帶來了新的 Anaconda WebUI 默認安裝界面、GNOME 49 的 Wayland-only 模式、RPM 6.0 安全增強以及 Fedora C…（2025-11-01 · X-CMD Blog）]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Fedora Linux 43 &quot;Questing Quokka&quot; 正式發佈，帶來了新的 Anaconda WebUI 默認安裝界面、GNOME 49 的 Wayland-only 模式、RPM 6.0 安全增強以及 Fedora CoreOS 的 OCI 鏡像更新方式。新版本還包含大量軟件包升級和改進，並宣佈了 11 月 21 日的虛擬發佈派對。</p><p><a href="https://hk.x-cmd.com/blog/251101/">閱讀原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[TIOBE 指數 2025 年 10 月：第二名的激烈爭奪與 Python 的持續領先]]></title>
-            <link>https://hk.x-cmd.com/blog/251031/</link>
-            <guid isPermaLink="false">https://hk.x-cmd.com/blog/251031/</guid>
-            <pubDate>Fri, 31 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[TIOBE 指數 10 月份報告顯示，Python 繼續穩居榜首，而 C、C++ 和 Java 之間的第二名爭奪異常激烈，C 憑藉 C23 的發佈暫時領先。C# 緊隨其後，顯示出強勁的增長勢頭（2025-10-31 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>TIOBE 指數 10 月份報告顯示，Python 繼續穩居榜首，而 C、C++ 和 Java 之間的第二名爭奪異常激烈，C 憑藉 C23 的發佈暫時領先。C# 緊隨其後，顯示出強勁的增長勢頭。</p><p><a href="https://hk.x-cmd.com/blog/251031/">閱讀原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Tor Browser 15.0 發佈：桌面端效率提升，Android 安全再升級！]]></title>
-            <link>https://hk.x-cmd.com/blog/251030/</link>
-            <guid isPermaLink="false">https://hk.x-cmd.com/blog/251030/</guid>
-            <pubDate>Thu, 30 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Tor Browser 發佈 15.0 版本，基於 Firefox ESR 140，帶來了桌面端的垂直標籤頁、標籤組和統一搜索按鈕等功能，以及 Android 端的屏幕鎖定安全增強。同時，新版本也對部分舊版 Android 和 x…（2025-10-30 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Tor Browser 發佈 15.0 版本，基於 Firefox ESR 140，帶來了桌面端的垂直標籤頁、標籤組和統一搜索按鈕等功能，以及 Android 端的屏幕鎖定安全增強。同時，新版本也對部分舊版 Android 和 x86 Linux 系統停止支持，並調整了 WebAssembly 的管理方式。</p><p><a href="https://hk.x-cmd.com/blog/251030/">閱讀原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[不止是版本號升級！Patina v13.0.0 帶來了哪些顛覆性改進？]]></title>
-            <link>https://hk.x-cmd.com/blog/251029/</link>
-            <guid isPermaLink="false">https://hk.x-cmd.com/blog/251029/</guid>
-            <pubDate>Wed, 29 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Patina 項目發佈了 v13.0.0 版本，本次更新主要聚焦於性能優化、代碼重構、安全性和文檔改進。關鍵亮點包括 uefi_allocators 的性能提升、FromHob derive 宏對 zerocopy 的集成、Pag…（2025-10-29 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Patina 項目發佈了 v13.0.0 版本，本次更新主要聚焦於性能優化、代碼重構、安全性和文檔改進。關鍵亮點包括 <code>uefi_allocators</code> 的性能提升、<code>FromHob</code> derive 宏對 <code>zerocopy</code> 的集成、<code>PageAllocatorStub</code> 的引入以及 UEFI 內存映射使用測試的增強。這些更新旨在提升 Patina 的健壯性、效率和可維護性，為底層系統開發提供更可靠的基礎。</p><p><a href="https://hk.x-cmd.com/blog/251029/">閱讀原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
