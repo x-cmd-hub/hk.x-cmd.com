@@ -3,7 +3,7 @@ url: /mod/repo/update.md
 ---
 # x repo update
 
-解析每個 id；本地存在則 update，不存在則 clone；接受多個 id
+解析每個 id；本地存在則更新所有 worktree 並把各自分支推到遠端，不存在則 clone；接受多個 id
 
 ## Usage
 

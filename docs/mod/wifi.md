@@ -3,7 +3,10 @@ url: /mod/wifi.md
 ---
 # x wifi
 
-WiFi 工具多種模式：
+WiFi 工具：多種模式（x wifi、x wifi info、x wifi stat、x wifi scan、x wifi connect 等），跨平台，支持 TTY 彩色輸出
+
+
+::: tip WiFi 工具多種模式：
 - "x wifi"（默認 = sum）：接口硬件信息 + 所有可用網絡表格
 - "x wifi info"：WiFi 適配器硬件信息（網卡類型、MAC、固件、PHY 模式）
 - "x wifi stat"：緊湊表格顯示所有可用網絡（當前 + 掃描到的），
@@ -15,6 +18,8 @@ WiFi 工具多種模式：
 - "x wifi prefer"：管理已保存/首選網絡
 
 跨平台（macOS/Linux/Windows），支持 TTY 彩色輸出。
+:::
+
 
 ## Examples
 

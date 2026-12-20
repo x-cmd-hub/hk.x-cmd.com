@@ -3,7 +3,10 @@ url: /mod/usb.md
 ---
 # x usb
 
-USB 工具三種模式：
+USB 工具：三種模式（x usb、x usb info、x usb ls），跨平台，支持 TTY 彩色輸出
+
+
+::: tip USB 工具三種模式：
 - "x usb"（默認 = sum）：詳細設備信息 + 緊湊設備表格
 - "x usb info"：key:value 格式的詳細 USB 設備信息
 
@@ -15,6 +18,8 @@ USB 工具三種模式：
 速度顯示人類可讀標籤：12M (USB 1.1)、480M (USB 2.0)、
 
 5G (USB 3.0)、10G (USB 3.1/3.2)。
+:::
+
 
 ## Examples
 
