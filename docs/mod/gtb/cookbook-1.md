@@ -51,7 +51,7 @@ x gtb meta ls --app # 交互式 UI 查看
 
 ## 使用 DuckDuckGo 搜索
 
-`x gtb : [關鍵詞]` 命令使用 DuckDuckGo 在 Hacker News 網站上搜索相關信息：
+`x gtb : [關鍵詞]` 命令使用 DuckDuckGo 在 Project Gutenberg 網站上搜索相關信息：
 
 ```bash
 x gtb : dumas  # 在 DuckDuckGo 上搜索 "dumas"
