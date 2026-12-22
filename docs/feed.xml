@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://hk.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令列工具、開發技巧與技術洞察。</description>
-        <lastBuildDate>Mon, 21 Dec 2026 10:57:20 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 05:44:30 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,36 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © 李均豪(Li Junhao)</copyright>
         <atom:link href="https://hk.x-cmd.com/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[最大盜版文獻庫被抄家：Anna's Archive 的始末與 Anthropic 的數據盜用]]></title>
+            <link>https://hk.x-cmd.com/blog/261221-anna-archive/</link>
+            <guid isPermaLink="false">https://hk.x-cmd.com/blog/261221-anna-archive/</guid>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[影子圖書館關門了：12 月 16 日起 Anna's Archive 首頁只剩一封告別信，運營團隊稱已經失去服務器訪問權限，懷疑遭遇執法行動；Anna's Archive 的終結：2025 年 12 月 20 日它宣佈抓取約 86…（2026-12-21 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>影子圖書館關門了</strong>：12 月 16 日起 Anna's Archive 首頁只剩一封告別信，運營團隊稱已經失去服務器訪問權限，懷疑遭遇執法行動。</li><li><strong>Anna's Archive 的終結</strong>：2025 年 12 月 20 日它宣佈抓取約 8600 萬個音樂文件，之後捱了臨時限制令、3.22 億美元缺席判決和 1950 萬美元出版商判決。</li><li><strong>Anthropic 的數據盜用</strong>：法院披露 Anthropic 從 LibGen 下載約 500 萬冊、從 Pirate Library Mirror 至少 200 萬冊，還長期存在自己的中央圖書館裏，2025 年 6 月法院認定從盜版站下載並存書不適用合理使用，最後以 15 億美元和解收場。</li></ul><p><a href="https://hk.x-cmd.com/blog/261221-anna-archive/">閱讀原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Anthropic 開源新語言 Rattle，Rust 的新對手，用數學證明兜住 AI 代碼質量]]></title>
+            <link>https://hk.x-cmd.com/blog/261221-anthropic-rattle/</link>
+            <guid isPermaLink="false">https://hk.x-cmd.com/blog/261221-anthropic-rattle/</guid>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[把數學證明放進編譯流程：Anthropic 12 月 18 日在 GitHub 上開源 Rattle，這門類 Rust 語言要求你先寫清代碼應該滿足什麼條件，再由檢查器驗證代碼是不是真的做到了；現在不值得學：只支持 x86-64…（2026-12-21 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>把數學證明放進編譯流程</strong>：Anthropic 12 月 18 日在 GitHub 上開源 Rattle，這門類 Rust 語言要求你先寫清代碼應該滿足什麼條件，再由檢查器驗證代碼是不是真的做到了。</li><li><strong>現在不值得學</strong>：只支持 x86-64 Linux，從源碼構建要 4～6 小時和 32 GB 內存，仍是 Research Preview、沒過安全審計，倉庫裏還標着不再維護、不接受貢獻。</li></ul><p><a href="https://hk.x-cmd.com/blog/261221-anthropic-rattle/">閱讀原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[沒人被裁員，但所有人的路都被堵了一截]]></title>
+            <link>https://hk.x-cmd.com/blog/261221-junior-dev-path-blocked/</link>
+            <guid isPermaLink="false">https://hk.x-cmd.com/blog/261221-junior-dev-path-blocked/</guid>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[沒人被裁，但門關上了：段永平在雪球説Claude 已經寫了 99% 的代碼，吵上熱搜；真正的變化不在裁員——MIT 與微軟研究院追蹤 5414 家用上 AI 編程工具的跨國公司，滿一年後技術崗每季度少招 29%，少的全是初級崗，總…（2026-12-21 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>沒人被裁，但門關上了</strong>：段永平在雪球説&quot;Claude 已經寫了 99% 的代碼&quot;，吵上熱搜；真正的變化不在裁員——MIT 與微軟研究院追蹤 5414 家用上 AI 編程工具的跨國公司，滿一年後技術崗每季度少招 29%，少的全是初級崗，總人數和離職率都沒動。</li><li><strong>Anthropic 自己的數據</strong>：Claude 寫了公司九成以上的代碼，工程師人均提交量半年漲到 5.1 倍；技術部門初級佔比從 21% 降到 14%，新招人裏初級從 27% 掉到 9%。</li><li><strong>兩頭都卡住</strong>：初級靠修 bug、寫小模組練手，這些活被 Agent 接走，新人一上手就是接不住的活；資深晉升要寫&quot;帶過人&quot;，團隊裏沒新人可帶，英國已有真實案例。</li><li><strong>能做的事</strong>：學生和應屆生把 AI 當陪練、作品集放一個完整的 AI 協作項目；工作 1-3 年的轉去審代碼、拆需求、搶兜底的活；6-10 年的定 Agent 規範、攢事故覆盤。</li></ul><p><a href="https://hk.x-cmd.com/blog/261221-junior-dev-path-blocked/">閱讀原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[一個漏洞換一套房：靠找 Bug 合法賺大錢，到底怎麼做到的？]]></title>
             <link>https://hk.x-cmd.com/blog/261218-bug-bounty-economics/</link>
@@ -2979,36 +3009,6 @@
             <pubDate>Wed, 05 Nov 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[Ollama 近期發佈了 v0.12.8 和 v0.12.9 版本更新，主要聚焦於提升 Qwen3-VL 模型的性能和兼容性，包括 Flash Attention 支持、優化輸出格式、修復圖像處理問題等。同時，也對 CPU 性能迴…（2025-11-05 · X-CMD Blog）]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Ollama 近期發佈了 v0.12.8 和 v0.12.9 版本更新，主要聚焦於提升 Qwen3-VL 模型的性能和兼容性，包括 Flash Attention 支持、優化輸出格式、修復圖像處理問題等。同時，也對 CPU 性能迴歸問題進行了修復，並改進了 Windows 上的設備發現機制。</p><p><a href="https://hk.x-cmd.com/blog/251105/">閱讀原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Apache Storm 2.8.3 正式發佈：依賴升級與關鍵修復，為流處理注入新活力]]></title>
-            <link>https://hk.x-cmd.com/blog/251104/</link>
-            <guid isPermaLink="false">https://hk.x-cmd.com/blog/251104/</guid>
-            <pubDate>Tue, 04 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Apache Storm 2.8.3 版本已正式發佈，本次更新包含多項依賴庫的升級，特別是 Kafka 客户端升級至 4.x 版本，並修復了 BlobStore 同步錯誤。建議用户升級以獲得更穩定和安全的體驗（2025-11-04 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Apache Storm 2.8.3 版本已正式發佈，本次更新包含多項依賴庫的升級，特別是 Kafka 客户端升級至 4.x 版本，並修復了 BlobStore 同步錯誤。建議用户升級以獲得更穩定和安全的體驗。</p><p><a href="https://hk.x-cmd.com/blog/251104/">閱讀原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Qt Creator 18.0.0 發佈，開發容器支持搶先體驗！]]></title>
-            <link>https://hk.x-cmd.com/blog/251103/</link>
-            <guid isPermaLink="false">https://hk.x-cmd.com/blog/251103/</guid>
-            <pubDate>Mon, 03 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Qt Creator 18.0.0 已正式發佈，帶來了全新的“開發容器支持”插件，允許通過 devcontainer.json 配置 Docker 容器進行開發。此次更新還優化了通知方式（從通用消息到彈出窗口）、改進了編輯器功能…（2025-11-03 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Qt Creator 18.0.0 已正式發佈，帶來了全新的“開發容器支持”插件，允許通過 <code>devcontainer.json</code> 配置 Docker 容器進行開發。此次更新還優化了通知方式（從通用消息到彈出窗口）、改進了編輯器功能（如標籤頁式編輯器、保存不格式化）、增強了 C++ 和 QML 支持（包括對 C++23 特性、模板和嵌套類的改進），並提升了 CMake、Git 等工具的集成體驗。</p><p><a href="https://hk.x-cmd.com/blog/251103/">閱讀原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Elon Musk 的 AI 野心：Grokipedia 橫空出世，挑戰 Wikipedia 的知識霸權？]]></title>
-            <link>https://hk.x-cmd.com/blog/251102/</link>
-            <guid isPermaLink="false">https://hk.x-cmd.com/blog/251102/</guid>
-            <pubDate>Sun, 02 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[本文介紹了由xAI推出的AI生成在線百科全書Grokipedia。它旨在成為Wikipedia的替代品，但其內容生成方式、潛在偏見以及與Wikipedia的相似性引發了廣泛討論和爭議（2025-11-02 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>本文介紹了由xAI推出的AI生成在線百科全書Grokipedia。它旨在成為Wikipedia的替代品，但其內容生成方式、潛在偏見以及與Wikipedia的相似性引發了廣泛討論和爭議。</p><p><a href="https://hk.x-cmd.com/blog/251102/">閱讀原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
