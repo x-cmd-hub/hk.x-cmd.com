@@ -7,7 +7,7 @@ url: /mod/mistral/init.md
 
 
 ::: tip
-獲取 mistral apikey: mistral: https://console.mistral.ai/api-keys/
+獲取 mistral apikey: https://console.mistral.ai/api-keys/
 :::
 
 

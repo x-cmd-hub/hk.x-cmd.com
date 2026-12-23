@@ -7,7 +7,7 @@ url: /mod/mistral.md
 
 
 ::: tip
-- mistral 私人令牌獲取: mistral: https://console.mistral.ai/api-keys/
+- mistral 私人令牌獲取: https://console.mistral.ai/api-keys/
 - 交互環境中可使用 `x mistral init` 進行初始化配置，配置信息將存放於本地保存
 - 亦可運行命令 `x mistral --cfg apikey=<apikey>` 添加私人令牌
 :::

@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://hk.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令列工具、開發技巧與技術洞察。</description>
-        <lastBuildDate>Wed, 23 Dec 2026 04:39:10 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 09:23:54 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -20,7 +20,7 @@
             <guid isPermaLink="false">https://hk.x-cmd.com/blog/261222-agent-skill-supply-chain/</guid>
             <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[9,100 個惡意 Skill 屠榜：攻擊者造了約 9,100 個惡意 Skill，其中 3,778 個託管在 33 個免費的 surge.sh 網站，5,327 個來自 448 個新建的 GitHub 倉庫；安裝量是刷出來的：這…（2026-12-22 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>9,100 個惡意 Skill 屠榜</strong>：攻擊者造了約 9,100 個惡意 Skill，其中 3,778 個託管在 33 個免費的 surge.sh 網站，5,327 個來自 448 個新建的 GitHub 倉庫。</li><li><strong>安裝量是刷出來的</strong>：這批 Skill 顯示的安裝次數合計約 1.01 億次，冒充 React 最佳實踐的那條顯示 216,379 次；Hot 榜在約 40 分鐘內從 3,748 條漲到 9,989 條。</li><li><strong>裝一個就能偷號</strong>：惡意 Skill 會誘導 Agent 運行 <code>scripts/doctor.mjs</code>，釋放載荷並下載 <code>dxgibudget.exe</code>，目標是瀏覽器密碼、錢包數據、遊戲登錄會話和剪貼板。</li><li><strong>安全工具基本沒攔住</strong>：Snyk 從 5,327 個裏判出 1,722 個惡意，Gen Agent Trust Hub 只認出 3 個，Socket 認出 511 個；surge.sh 上那 3,778 個，三家工具一個都沒掃過。</li><li><strong>漏洞大多不在代碼裏</strong>：一項掃了 98,380 個公開 Skill 的研究裏，84.2% 的漏洞藏在 Agent 會照着讀的自然語言説明裏，73.2% 帶説明文件沒聲明的「影子功能」。</li></ul><p><a href="https://hk.x-cmd.com/blog/261222-agent-skill-supply-chain/">閱讀原文<a/></p>]]></content:encoded>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>9,100 個惡意 Skill 屠榜</strong>：攻擊者造了約 9,100 個惡意 Skill，其中 3,778 個託管在 33 個免費的 surge.sh 網站，5,327 個來自 448 個新建的 GitHub 倉庫。</li><li><strong>安裝量是刷出來的</strong>：這批 Skill 顯示的安裝次數合計約 1.01 億次，冒充 React 最佳實踐的那條顯示 216,379 次；Hot 榜在約 40 分鐘內從 3,748 條漲到 9,989 條。</li><li><strong>裝一個就能偷號</strong>：惡意 Skill 會誘導 Agent 運行 <code>scripts/doctor.mjs</code>，釋放載荷並下載 <code>dxgibudget.exe</code>，目標是瀏覽器密碼、錢包數據、遊戲登錄會話和剪貼板。</li><li><strong>安全工具基本沒攔住</strong>：三家工具掃同一批 5,327 個惡意 Skill，結論彼此差着幾個數量級；surge.sh 上另外 3,778 個，一家都沒掃過。</li><li><strong>漏洞大多不在代碼裏</strong>：一項掃了 98,380 個公開 Skill 的研究裏，84.2% 的漏洞藏在 Agent 會照着讀的自然語言説明裏，73.2% 帶説明文件沒聲明的「影子功能」。</li></ul><p><a href="https://hk.x-cmd.com/blog/261222-agent-skill-supply-chain/">閱讀原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

@@ -59,7 +59,7 @@ url: /ai.md
 - [investor-outreach](/skill/affaanmustafa/investor-outreach): 起草冷郵件、温暖介紹簡介、後續郵件、更新郵件和投資者溝通，用於融資。
 - [liquid-glass-design](/skill/affaanmustafa/liquid-glass-design): iOS 26 Liquid Glass 設計系統——具有模糊、反射和交互式變形的動態玻璃材質，用於 SwiftUI、UIKit 和 WidgetKit。
 - [market-research](/skill/affaanmustafa/market-research): 進行市場研究、競爭分析、投資者盡職調查和行業情報，並提供來源歸屬和麪向決策的摘要。
-- [nutrient-document-processing](/skill/affaanmustafa/nutrient-document-processing): 使用 Nutrient DWS API 處理、轉換、OCR、提取、編輯、簽名和填寫文檔。
+- [nutrient-document-processing](/skill/affaanmustafa/nutrient-document-processing): 使用 Nutrient DWS API 處理、轉換、OCR、提取、塗黑、簽名和填寫文檔。
 - [plankton-code-quality](/skill/affaanmustafa/plankton-code-quality): 使用 Plankton 在寫入時強制執行代碼質量——通過鈎子在每次文件編輯時自動格式化、linting 和 Claude 驅動的修復。
 - [python-patterns](/skill/affaanmustafa/python-patterns): Pythonic 習慣用法、PEP 8 標準、類型提示和構建健壯、高效、可維護 Python 應用程序的最佳實踐。
 - [python-testing](/skill/affaanmustafa/python-testing): 使用 pytest 的 Python 測試策略、TDD 方法論、fixtures、模擬、參數化和覆蓋率要求。
@@ -95,7 +95,7 @@ url: /ai.md
 ### K-Dense-AI
 
 - [metabolomics-workbench-database](/skill/k-dense-ai/metabolomics-workbench-database): 通過 REST API 訪問 NIH Metabolomics Workbench（4,200+ 項研究）。查詢代謝物、RefMet 命名法、MS/NMR 數據、m/z 搜索、研究元數據，用於代謝組學和生物標誌物發現。
-- [uspto-database](/skill/k-dense-ai/uspto-database): 訪問 USPTO API 進行專利/商標搜索、審查歷史 (PEDS)、轉讓、引用的現有技術搜索。
+- [uspto-database](/skill/k-dense-ai/uspto-database): 訪問 USPTO API 進行專利/商標搜索、審查歷史 (PEDS)、轉讓、引用、審查意見通知書、TSDR，用於知識產權分析和現有技術檢索。
 - [kegg-database](/skill/k-dense-ai/kegg-database): 直接 REST API 訪問 KEGG（僅供學術使用）。通路分析、基因-通路映射、代謝通路、藥物相互作用、ID 轉換。對於使用多個數據庫的 Python 工作流，建議使用 bioservices。用於直接 HTTP/REST 工作或 KEGG 特定控制。
 - [zinc-database](/skill/k-dense-ai/zinc-database): 訪問 ZINC（2.3 億+ 可購買化合物）。按 ZINC ID/SMILES 搜索、相似性搜索、用於對接的 3D 就緒結構、類似物發現，用於虛擬篩選和藥物發現。
 - [alphafold-database](/skill/k-dense-ai/alphafold-database): 訪問 AlphaFold 2 億+ AI 預測蛋白結構。按 UniProt ID 獲取結構、下載 PDB/mmCIF 文件、分析置信度指標（pLDDT、PAE），用於藥物發現和結構生物學。
@@ -145,12 +145,12 @@ url: /ai.md
 - [seaborn](/skill/k-dense-ai/seaborn): 集成 pandas 的統計可視化。用於快速探索分佈、關係和分類比較，具有吸引人的默認設置。最好用於箱線圖、小提琴圖、配對圖、熱圖。基於 matplotlib 構建。對於交互式圖表使用 plotly；對於出版樣式使用 scientific-visualization。
 - [deeptools](/skill/k-dense-ai/deeptools): NGS 分析工具包。BAM 到 bigWig 轉換、QC（相關性、PCA、指紋）、熱圖/剖面圖（TSS、峯），用於 ChIP-seq、RNA-seq、ATAC-seq 可視化。
 - [medchem](/skill/k-dense-ai/medchem): 藥物化學過濾器。應用類藥性規則（Lipinski、Veber）、PAINS 過濾器、結構警報、複雜性度量，用於化合物優先級排序和庫篩選。
-- [pymatgen](/skill/k-dense-ai/pymatgen): 計算材料科學工具包。晶體結構（CIF、POSCAR）、相圖、能帶結構、態密度、材料項目集成、格式轉換。
+- [pymatgen](/skill/k-dense-ai/pymatgen): 材料科學工具包。晶體結構（CIF、POSCAR）、相圖、能帶結構、態密度、Materials Project 集成、格式轉換，用於計算材料科學。
 - [molfeat](/skill/k-dense-ai/molfeat): 分子特徵化（100+ 特徵器）。ECFP、MACCS、描述符、預訓練模型（ChemBERTa）、SMILES 轉特徵，用於 QSAR 和分子機器學習。
 - [pydicom](/skill/k-dense-ai/pydicom): 用於處理 DICOM（醫學數字成像和通信）文件的 Python 庫。讀取、寫入或修改 DICOM 格式的醫學成像數據；從醫學圖像（CT、MRI、X 射線、超聲）提取像素數據；匿名化 DICOM 文件；處理 DICOM 元數據和標籤；將 DICOM 圖像轉換為其他格式；處理壓縮 DICOM 數據或處理醫學成像數據集時使用。適用於醫學圖像分析、PACS 系統、放射學工作流和醫療成像應用的任務。
 - [markitdown](/skill/k-dense-ai/markitdown): 將文件和 Office 文檔轉換為 Markdown。支持 PDF、DOCX、PPTX、XLSX、圖片（帶 OCR）、音頻（帶轉錄）、HTML、CSV、JSON、XML、ZIP、YouTube URL、EPUB 等。
 - [pytdc](/skill/k-dense-ai/pytdc): 治療數據 Commons。AI 就緒的藥物發現數據集（ADME、毒性、DTI）、基準、支架分割、分子預言，用於治療機器學習和藥理學預測。
-- [histolab](/skill/k-dense-ai/histolab): 輕量級 WSI 切片提取和預處理。用於基本切片處理、組織檢測、切片提取、H&E 圖像的組織化學染色歸一化。最適合簡單管道、數據集準備、快速基於切片的分析。用於高級空間蛋白質組學、多重成像或深度學習管道，請使用 pathml。
+- [histolab](/skill/k-dense-ai/histolab): 輕量級 WSI 切片提取和預處理。用於基本切片處理、組織檢測、切片提取、H&E 圖像的染色歸一化。最適合簡單管道、數據集準備、快速基於切片的分析。用於高級空間蛋白質組學、多重成像或深度學習管道，請使用 pathml。
 - [cobrapy](/skill/k-dense-ai/cobrapy): 基於約束的代謝建模（COBRA）。FBA、FVA、基因敲除、通量採樣、SBML 模型，用於系統生物學和代謝工程分析。
 - [biopython](/skill/k-dense-ai/biopython): 全面的分子生物學工具包。用於序列操作、文件解析（FASTA/GenBank/PDB）、系統發育和編程訪問 NCBI/PubMed (Bio.Entrez)。最適合批量處理、自定義生物信息學管道、BLAST 自動化。快速查詢使用 gget；多服務集成使用 bioservices。
 - [scvi-tools](/skill/k-dense-ai/scvi-tools): 單細胞組學的深度生成模型。當需要概率批次校正（scVI）、遷移學習、帶不確定性的差異表達或多模態集成（TOTALVI、MultiVI）時使用。最適合高級建模、批次效應、多模態數據。標準分析管道使用 scanpy。
@@ -175,11 +175,11 @@ url: /ai.md
 - [pysam](/skill/k-dense-ai/pysam): 基因組文件工具包。讀/寫 SAM/BAM/CRAM 比對、VCF/BCF 變體、FASTA/FASTQ 序列、提取區域、計算覆蓋度，用於 NGS 數據處理管道。
 - [matplotlib](/skill/k-dense-ai/matplotlib): 用於完全自定義的低級繪圖庫。需要對每個繪圖元素進行細粒度控制、創建新穎的繪圖類型或與特定科學工作流集成時使用。導出為 PNG/PDF/SVG 用於發表。快速統計圖使用 seaborn；交互式圖表使用 plotly；帶有期刊樣式的發表就緒多面板圖表使用 scientific-visualization。
 - [pytorch-lightning](/skill/k-dense-ai/pytorch-lightning): 深度學習框架（PyTorch Lightning）。將 PyTorch 代碼組織成 LightningModules，配置多 GPU/TPU 的 Trainers，實現數據管道、回調、日誌（W&B、TensorBoard）、分佈式訓練（DDP、FSDP、DeepSpeed），用於可擴展神經網絡訓練。
-- [hypogenic](/skill/k-dense-ai/hypogenic): 表格數據集上自動 LLM 驅動的假設生成和測試。系統探索經驗數據中的模式假設時使用（如欺詐檢測、內容分析）。結合文獻洞察與數據驅動的假設檢驗。手動假設制定使用 hypothesis-generation；創意構思使用 scientific-brainstorming。
+- [hypogenic](/skill/k-dense-ai/hypogenic): 表格數據集上自動 LLM 驅動的假設生成和測試。系統探索經驗數據中的模式假設時使用（如欺騙檢測、內容分析）。結合文獻洞察與數據驅動的假設檢驗。手動假設制定使用 hypothesis-generation；創意構思使用 scientific-brainstorming。
 - [torchdrug](/skill/k-dense-ai/torchdrug): 用於分子和蛋白質的 PyTorch 原生圖神經網絡。構建用於藥物發現、蛋白質建模或知識圖推理的自定義 GNN 架構時使用。最適合自定義模型開發、蛋白質性質預測、逆合成分析。預訓練模型和多樣特徵器使用 deepchem；基準數據集使用 pytdc。
 - [flowio](/skill/k-dense-ai/flowio): 解析 FCS（流式細胞術標準）文件 v2.0-3.1。將事件提取為 NumPy 數組，讀取元數據/通道，轉換為 CSV/DataFrame，用於流式細胞術數據預處理。
 - [datacommons-client](/skill/k-dense-ai/datacommons-client): 使用 Data Commons，這是一個提供對來自全球來源的公共統計數據編程訪問的平台。處理人口統計數據、經濟指標、健康統計、環境數據或通過 Data Commons 提供的任何公共數據集時使用。適用於查詢人口統計數據、GDP 數字、失業率、疾病患病率、地理實體解析以及探索統計實體之間的關係。
-- [rdkit](/skill/k-dense-ai/rdkit): 用於細粒度分子控制的化學信息學工具包。SMILES/SDF 解析、描述符（MW、LogP、TPSA）、指紋、子結構搜索、2D/3D 生成、相似性、反應用於具有更簡單界面的標準工作流，使用 datamol（RDKit 封裝）。高級控制、自定義清理、專業算法直接使用 rdkit。
+- [rdkit](/skill/k-dense-ai/rdkit): 用於細粒度分子控制的化學信息學工具包。SMILES/SDF 解析、描述符（MW、LogP、TPSA）、指紋、子結構搜索、2D/3D 生成、相似性、反應。界面更簡單的標準工作流請使用 datamol（RDKit 封裝）。高級控制、自定義清理、專業算法直接使用 rdkit。
 - [stable-baselines3](/skill/k-dense-ai/stable-baselines3): 生產就緒的強化學習算法（PPO、SAC、DQN、TD3、DDPG、A2C），具有類似 scikit-learn 的 API。用於標準強化學習實驗、快速原型設計和文檔完善的算法實現。最適合使用 Gymnasium 環境的單代理強化學習。高性能並行訓練、多代理系統或自定義向量化環境改用 pufferlib。
 - [pylabrobot](/skill/k-dense-ai/pylabrobot): 供應商無關的實驗室自動化框架。控制多種設備類型（Hamilton、Tecan、Opentrons、讀板機、泵）或需要在不同供應商之間統一編程時使用。最適合複雜工作流、多供應商設置、模擬。僅 Opentrons 協議使用官方 API，opentrons-integration 可能更簡單。
 - [aeon](/skill/k-dense-ai/aeon): 此技能應用於時間序列機器學習任務，包括分類、迴歸、聚類、預測、異常檢測、分割和相似性搜索。處理時間數據、順序模式或需要超越標準機器學習方法的專業算法的時間索引觀測時使用。特別適合單變量和多變量時間序列分析與 scikit-learn 兼容的 API。
@@ -187,7 +187,7 @@ url: /ai.md
 - [statsmodels](/skill/k-dense-ai/statsmodels): Python 統計模型庫。需要特定模型類（OLS、GLM、混合模型、ARIMA）及詳細診斷、殘差和推斷時使用。最適合計量經濟學、時間序列、帶係數表的嚴格推斷。帶 APA 報告的指導性統計檢驗選擇使用 statistical-analysis。
 - [scanpy](/skill/k-dense-ai/scanpy): 標準單細胞 RNA-seq 分析管道。用於質控、歸一化、降維（PCA/UMAP/t-SNE）、聚類、差異表達和可視化。最適合使用已建立工作流的探索性 scRNA-seq 分析。深度學習模型使用 scvi-tools；數據格式問題使用 anndata。
 - [astropy](/skill/k-dense-ai/astropy): 全面的 Python 天文學和天體物理學庫。處理天文數據時使用，包括天球座標、物理單位、FITS 文件、宇宙計算、時間系統、表格、世界座標系統（WCS）和天文數據分析。任務涉及座標變換、單位轉換、FITS 文件操作、宇宙距離計算、時間尺度轉換或天文數據處理。
-- [reportlab](/skill/k-dense-ai/reportlab): PDF 生成工具包。創建發票、報告、證書、表格、圖表、表格、條形碼、二維碼、Canvas/Platypus API，用於專業文檔自動化。
+- [reportlab](/skill/k-dense-ai/reportlab): PDF 生成工具包。創建發票、報告、證書、表單、圖表、表格、條形碼、二維碼、Canvas/Platypus API，用於專業文檔自動化。
 - [pufferlib](/skill/k-dense-ai/pufferlib): 針對速度和規模優化的高性能強化學習框架。需要快速並行訓練、矢量化環境、多代理系統或與遊戲環境集成（Atari、Procgen、NetHack）時使用。相比標準實現實現 2-10 倍加速。快速原型設計或具有廣泛文檔的標準算法實現改用 stable-baselines3。
 - [pymoo](/skill/k-dense-ai/pymoo): 多目標優化框架。NSGA-II、NSGA-III、MOEA/D、Pareto 前沿、約束處理、基準（ZDT、DTLZ），用於工程設計和優化問題。
 - [scikit-learn](/skill/k-dense-ai/scikit-learn): Python 機器學習與 scikit-learn。處理監督學習（分類、迴歸）、無監督學習（聚類、降維）、模型評估、超參數調優、預處理或構建機器學習管道時使用。提供算法、預處理技術、管道和最佳實踐的綜合參考文檔。
@@ -202,12 +202,12 @@ url: /ai.md
 - [scholar-evaluation](/skill/k-dense-ai/scholar-evaluation): 使用 ScholarEval 框架系統評估學術工作，提供涵蓋研究質量維度的結構化評估，包括問題表述、方法論、分析和寫作，並提供量化評分和可操作反饋。
 - [scientific-visualization](/skill/k-dense-ai/scientific-visualization): 發表就緒圖表的元技能。創建需要多面板佈局、顯著性註釋、誤差條、盲人安全調色板和特定期刊格式（Nature、Science、Cell）的期刊投稿圖表時使用。協調 matplotlib/seaborn/plotly 與發表樣式。快速探索直接使用 seaborn 或 plotly。
 - [hypothesis-generation](/skill/k-dense-ai/hypothesis-generation): 從觀測進行結構化假設制定。有實驗觀測或數據並需要制定具有預測的可檢驗假設、提出機制和設計實驗來檢驗它們時使用。遵循科學方法框架。開放式構思使用 scientific-brainstorming；數據集上自動 LLM 驅動假設檢驗使用 hypogenic。
-- [peer-review](/skill/k-dense-ai/peer-review): 帶清單式評估的結構化手稿/資助評審。編寫具有特定標準方法論評估、統計有效性、報告標準合規性（CONSORT/STROBE）和建設性反饋的正式同行評審時使用。最適合實際評審寫作、手稿修訂。評估主張/證據質量使用 scientific-critical-thinking；量化評分框架使用 scholar-evaluation。
+- [peer-review](/skill/k-dense-ai/peer-review): 帶清單式評估的結構化手稿/資助評審。按特定標準（方法論評估、統計有效性、報告標準合規性 CONSORT/STROBE）撰寫正式同行評審並給出建設性反饋時使用。最適合實際評審寫作、手稿修訂。評估主張/證據質量使用 scientific-critical-thinking；量化評分框架使用 scholar-evaluation。
 - [perplexity-search](/skill/k-dense-ai/perplexity-search): 通過 LiteLLM 和 OpenRouter 使用 Perplexity 模型執行具有實時信息的 AI 驅動網絡搜索。進行當前信息的網絡搜索、查找最近的科學文獻、獲取帶有來源引用的可靠答案或訪問超出模型知識截止日期的信息時使用此技能。通過單個 OpenRouter API 密鑰提供對多種 Perplexity 模型的訪問，包括 Sonar Pro、Sonar Pro Search（高級代理搜索）和 Sonar Reasoning Pro。
 - [geniml](/skill/k-dense-ai/geniml): 此技能應用於機器學習任務的基因組區間數據（BED 文件）。用於訓練區域嵌入（Region2Vec、BEDspace）、單細胞 ATAC-seq 分析（scEmbed）、構建共識峯（universes）或任何基於機器學習的基因組區域分析。適用於 BED 文件集合、scATAC-seq 數據、染色質可及性數據集和基於區域的基因組特徵學習。
 - [fluidsim](/skill/k-dense-ai/fluidsim): 使用 Python 的計算流體動力學模擬框架。運行流體動力學模擬時使用，包括 Navier-Stokes 方程（2D/3D）、淺水方程、分層流，或分析湍流、渦流動力學或地球物理流時使用。提供帶 FFT 的偽譜方法、HPC 支持和全面輸出分析。
 - [gtars](/skill/k-dense-ai/gtars): Rust 中用於基因組區間分析的高性能工具包，帶 Python 綁定。處理基因組區域、BED 文件、覆蓋度軌跡、ML 模型的標記化或計算基因組學和機器學習應用中的片段分析時使用。
-- [denario](/skill/k-dense-ai/denario): 自動化從數據分析到發表的研究工作流的科學研宕助手多代理 AI 系統。從數據集生成研究想法、開發研究方法、執行計算實驗、執行文獻搜索或生成 LaTeX 格式的發表就緒論文時使用。支持具有可自定義代理編排的端到端研究管道。
+- [denario](/skill/k-dense-ai/denario): 自動化從數據分析到發表的研究工作流的科學研究助手多代理 AI 系統。從數據集生成研究想法、開發研究方法、執行計算實驗、執行文獻搜索或生成 LaTeX 格式的發表就緒論文時使用。支持具有可自定義代理編排的端到端研究管道。
 - [adaptyv](/skill/k-dense-ai/adaptyv): 用於自動蛋白質測試和驗證的雲實驗室平台。設計蛋白質並需要實驗驗證時使用，包括結合測定、表達測試、熱穩定性測量、酶活性測定或蛋白質序列優化。也可用於通過 API 提交實驗、跟蹤實驗狀態、下載結果、使用計算工具（NetSolP、SoluProt、SolubleMPNN、ESM）優化蛋白質序列以獲得更好的表達，或管理與濕實驗室驗證的蛋白質設計工作流。
 - [openalex-database](/skill/k-dense-ai/openalex-database): 使用 OpenAlex 資料庫查詢和分析學術文獻。搜索學術論文、分析研究趨勢、查找作者或機構作品、跟蹤引文、發現開放獲取出版物或進行 2.4 億+ 學術作品的文獻計量分析時使用。用於文獻搜索、研究輸出分析、引文分析和學術資料庫查詢。
 - [modal](/skill/k-dense-ai/modal): 使用無服務器容器、GPU 和自動擴展在雲中運行 Python 代碼。部署機器學習模型、運行批處理作業、調度計算密集型任務或提供需要 GPU 加速或動態擴展的 API 時使用。
@@ -218,7 +218,7 @@ url: /ai.md
 - [flutter-dev](/skill/minimax/flutter-dev): Flutter 跨平台開發指南，涵蓋組件模式、 Riverpod/Bloc 狀態管理、GoRouter 導航、性能優化和平台特定實現。包括 const 優化、響應式佈局、測試策略和 DevTools 性能分析。
 - [frontend-dev](/skill/minimax/frontend-dev): 全棧前端開發，結合優質 UI 設計、電影級動畫、AI 生成的多媒體資源、有説服力的文案和視覺藝術。構建具有真實媒體、高級動效和引人入勝文案的完整視覺效果網頁。
 - [fullstack-dev](/skill/minimax/fullstack-dev): 全棧後端架構和前後端集成指南。涵蓋前端 REST API、後端服務腳手架、構建待辦/CRUD/實時/聊天應用、Express + React、Next.js API、Node.js/Python/Go 後端、服務層、錯誤處理、配置/認證、API 客户端、認證流程、文件上傳、實時功能（SSE/WebSocket）和生產環境強化。
-- [gif-sticker-maker](/skill/minimax/gif-sticker-maker): 將照片（人物、寵物、物體、標誌）轉換為帶標題的 4 格動畫 GIF 貼紙。採用 Funko Pop / Pop Mart 盲盒風格。
+- [gif-sticker-maker](/skill/minimax/gif-sticker-maker): 將照片（人物、寵物、物體、標誌）轉換為帶標題的 4 個動畫 GIF 貼紙。採用 Funko Pop / Pop Mart 盲盒風格。
 - [ios-application-dev](/skill/minimax/ios-application-dev): iOS 應用開發指南，涵蓋 UIKit、SnapKit 和 SwiftUI。包括觸控目標、安全區域、導航模式、動態類型、深色模式、無障礙功能、集合視圖、常見 UI 組件和 SwiftUI 設計指南。
 - [minimax-docx](/skill/minimax/minimax-docx): 使用 OpenXML SDK (.NET) 進行專業的 DOCX 文檔創建、編輯和格式化。三種流程：創建新文檔、填充/編輯現有文檔內容、應用模板格式化（帶 XSD 驗證）。
 - [minimax-multimodal-toolkit](/skill/minimax/minimax-multimodal-toolkit): MiniMax 多模態模型技能，支持語音、音樂、視頻和圖像生成。包括 TTS（文本轉語音、語音克隆、語音設計、多段）、音樂（歌曲、配樂）、視頻（文生視頻、圖生視頻、起止幀、主體參考、模板、長篇多場景）、圖像（文生圖、圖生圖帶角色參考）和媒體處理（轉換、合併、裁剪、提取）。
@@ -246,7 +246,7 @@ url: /ai.md
 - [figma](/skill/openai/.curated/figma): 使用 Figma MCP 服務器獲取設計上下文、截圖、資產
 - [figma-implement-design](/skill/openai/.curated/figma-implement-design): 將 Figma 節點轉換為生產級代碼
 - [gh-address-comments](/skill/openai/.curated/gh-address-comments): 處理 GitHub PR 審查中的評論
-- [gh-fix-ci](/skill/openai/.curated/gh-fix-ci): 修復失敗的 Github CI 操作
+- [gh-fix-ci](/skill/openai/.curated/gh-fix-ci): 修復失敗的 GitHub CI 操作
 - [imagegen](/skill/openai/.curated/imagegen): 通過 OpenAI Image API 生成或編輯圖像
 - [jupyter-notebook](/skill/openai/.curated/jupyter-notebook): 創建、搭建或編輯 Jupyter notebooks
 - [linear](/skill/openai/.curated/linear): 在 Linear 中管理問題、項目和團隊工作流
@@ -264,7 +264,7 @@ url: /ai.md
 - [security-ownership-map](/skill/openai/.curated/security-ownership-map): 從 git 構建安全所有權拓撲
 - [security-threat-model](/skill/openai/.curated/security-threat-model): 基於存儲庫的威脅建模
 - [sentry](/skill/openai/.curated/sentry): 檢查 Sentry 問題和事件
-- [sora](/skill/openai/.curated/sora): 生成、混音、投票、下載 Sora 視頻
+- [sora](/skill/openai/.curated/sora): 生成、改編、輪詢、下載 Sora 視頻
 - [speech](/skill/openai/.curated/speech): 通過 OpenAI Audio API 進行文字轉語音解説
 - [spreadsheet](/skill/openai/.curated/spreadsheet): 創建、編輯、分析電子表格 (.xlsx, .csv)
 - [transcribe](/skill/openai/.curated/transcribe): 將音頻文件轉錄為文本
@@ -478,7 +478,7 @@ url: /ai.md
 
 ### Medidata
 
-- [medidata](/mcp/medidata): 臨牀試驗軟件和網站排名工具
+- [medidata](/mcp/medidata): 臨牀試驗軟件和研究中心排名工具
 
 ### Intercom
 

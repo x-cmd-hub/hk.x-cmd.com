@@ -937,10 +937,10 @@ x fjo repo release ls -r x-cmd/x-cmd
 x fjo repo release create --repo x-cmd/x-cmd --tag v0.0.1
 ```
 
-上傳 &lt;file_path&gt; 文件作為 &lt;owner/repo&gt; 倉庫中 &lt;releaese_id&gt; 發行版本的附件資源
+上傳 &lt;file_path&gt; 文件作為 &lt;owner/repo&gt; 倉庫中 &lt;release_id&gt; 發行版本的附件資源
 
 ```sh
-x fjo repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x fjo repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **Sub Commands**:
@@ -1123,16 +1123,16 @@ x fjo repo release latest
 
 - **Examples**:
 
-羅列 &lt;owner/repo&gt; 倉庫中 ID 為 &lt;releaese_id&gt; 的發行版本中的所有附件資源
+羅列 &lt;owner/repo&gt; 倉庫中 ID 為 &lt;release_id&gt; 的發行版本中的所有附件資源
 
 ```sh
-x fjo repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x fjo repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
-上傳 &lt;file_path&gt; 文件作為 &lt;owner/repo&gt; 倉庫中 &lt;releaese_id&gt; 發行版本的附件資源
+上傳 &lt;file_path&gt; 文件作為 &lt;owner/repo&gt; 倉庫中 &lt;release_id&gt; 發行版本的附件資源
 
 ```sh
-x fjo repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x fjo repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 下載 &lt;owner/repo&gt; 倉庫中 ID 為 &lt;release_id&gt; 的發佈版本的全部附件
@@ -1162,10 +1162,10 @@ x fjo repo release attachment downloadall --repo <owner/repo> <release_id>
 
 - **Examples**:
 
-羅列 &lt;owner/repo&gt; 倉庫中 ID 為 &lt;releaese_id&gt; 的發行版本中的所有附件資源
+羅列 &lt;owner/repo&gt; 倉庫中 ID 為 &lt;release_id&gt; 的發行版本中的所有附件資源
 
 ```sh
-x fjo repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x fjo repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
 - **Usage**:
@@ -1184,7 +1184,7 @@ x fjo repo release attachment|asset ls
 查看 &lt;owner/repo&gt; 倉庫中 ID 為 &lt;attachment_id&gt; 的附件資源的信息
 
 ```sh
-x fjo repo release attachment info --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x fjo repo release attachment info --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **Usage**:
@@ -1208,10 +1208,10 @@ x fjo repo release attachment|asset info <#1>
 
 - **Examples**:
 
-上傳 &lt;file_path&gt; 文件作為 &lt;owner/repo&gt; 倉庫中 &lt;releaese_id&gt; 發行版本的附件資源
+上傳 &lt;file_path&gt; 文件作為 &lt;owner/repo&gt; 倉庫中 &lt;release_id&gt; 發行版本的附件資源
 
 ```sh
-x fjo repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x fjo repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **Usage**:
@@ -1238,7 +1238,7 @@ x fjo repo release attachment|asset upload <#1>
 修改 &lt;owner/repo&gt; 倉庫中附件的名稱
 
 ```sh
-x fjo repo release attachment edit --repo <owner/repo> --release_id <releaese_id> --name <file_name> <attachment_id>
+x fjo repo release attachment edit --repo <owner/repo> --release_id <release_id> --name <file_name> <attachment_id>
 ```
 
 - **Usage**:
@@ -1265,7 +1265,7 @@ x fjo repo release attachment|asset edit|ed <#1>
 刪除 &lt;owner/repo&gt; 倉庫中 ID 為 &lt;attachment_id&gt; 的附件資源
 
 ```sh
-x fjo repo release attachment rm --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x fjo repo release attachment rm --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **Usage**:
@@ -1292,7 +1292,7 @@ x fjo repo release attachment|asset rm <#1>
 下載 &lt;owner/repo&gt; 倉庫中 ID 為 &lt;attachment_id&gt; 的附件資源
 
 ```sh
-x fjo repo release attachment download --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x fjo repo release attachment download --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **Usage**:
