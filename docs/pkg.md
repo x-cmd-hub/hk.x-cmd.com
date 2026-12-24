@@ -25,7 +25,6 @@ url: /pkg.md
 - [llm](/llm): 用於與大語言模型進行交互的 CLI
 - [open-interpreter](/open-interpreter): OpenAI 代碼解釋器的一個開源的、本地運行的實現
 - [whispercpp](/whispercpp): OpenAI 的 Whisper 模型在 C/C++ 中的移植
-- [chatgpt](/chatgpt): 適用於 ChatGPT 的命令列界面
 
 ### 構建
 

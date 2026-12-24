@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://hk.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令列工具、開發技巧與技術洞察。</description>
-        <lastBuildDate>Thu, 24 Dec 2026 10:35:42 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 20:44:53 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,16 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © 李均豪(Li Junhao)</copyright>
         <atom:link href="https://hk.x-cmd.com/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[單款外掛吸金 7700 萬美元，年產值 85 億：寄生在遊戲圈的黑產有多瘋狂？]]></title>
+            <link>https://hk.x-cmd.com/blog/261224-game-cheat-economy/</link>
+            <guid isPermaLink="false">https://hk.x-cmd.com/blog/261224-game-cheat-economy/</guid>
+            <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[85 億美元的年盤子：2026 年的行業統計顯示，全球遊戲作弊黑產每年產值約 85 億美元，涵蓋外掛訂閲、代練、賬號交易和遊戲內經濟操控；有開發者僅靠一款遊戲的外掛就賺到 7700 萬美元；外掛已經訂閲化：2025 年移動端外掛裏…（2026-12-24 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>85 億美元的年盤子</strong>：2026 年的行業統計顯示，全球遊戲作弊黑產每年產值約 <strong>85 億美元</strong>，涵蓋外掛訂閲、代練、賬號交易和遊戲內經濟操控；有開發者僅靠一款遊戲的外掛就賺到 <strong>7700 萬美元</strong>。</li><li><strong>外掛已經訂閲化</strong>：2025 年移動端外掛裏定製外掛佔比 <strong>87.1%</strong>，通用修改器只剩 1.3%；騰訊披露 AI 已把從逆向分析到樣本上線的週期從幾個月壓縮到 <strong>1～2 天</strong>。</li><li><strong>私服靠正版賺錢</strong>：2025 年《傳奇》類遊戲累計流水約 4,106 億元，其中私服 <strong>2,515 億元</strong>，超過正版遊戲的 1,591 億元。</li><li><strong>打金工作室在批量套利</strong>：騰訊 ACE《2025 遊戲安全白皮書》裏，打金工作室、刷量機器人和非法代練全年相關處罰量達 <strong>1.58 億次</strong>。</li><li><strong>廠商投入再多也攔不住</strong>：Anybrain 調研 250 家美英競技網遊廠商，76% 已部署反作弊系統，但仍有 45% 遭遇外掛穿透、31% 承認曾誤殺正常玩家。</li></ul><p><a href="https://hk.x-cmd.com/blog/261224-game-cheat-economy/">閱讀原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[Linux 棄坑舊版留兩千漏洞，新版瘋漲 4160 萬行：要失控了？]]></title>
             <link>https://hk.x-cmd.com/blog/261223-linux-kernel-bloat/</link>
@@ -2999,16 +3009,6 @@
             <pubDate>Mon, 10 Nov 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[cURL 8.17.0 版本已發佈，本次更新包含 11 項主要變更，並修復了 448 個 bug。值得關注的是，本次發佈修復了一個 CVE-2025-10966 安全漏洞，該漏洞涉及 wolfSSH 後端 SFTP 主機驗證缺失…（2025-11-10 · X-CMD Blog）]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>cURL 8.17.0 版本已發佈，本次更新包含 11 項主要變更，並修復了 448 個 bug。值得關注的是，本次發佈修復了一個 CVE-2025-10966 安全漏洞，該漏洞涉及 wolfSSH 後端 SFTP 主機驗證缺失。此外，新版本棄用了對 Heimdal、winbuild 構建系統、Kerberos FTP 和 wolfSSH 的支持，並提高了 libssh2 的最低要求至 1.9.0。其他更新包括新增 libcurl 的 <code>curl_multi_notify_enable</code> API，進度條顯示優化，以及對 Apple 原生 CA 證書存儲的支持。</p><p><a href="https://hk.x-cmd.com/blog/251110/">閱讀原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Raspberry Pi 5 用户福音：openSUSE Tumbleweed 全面支持，體驗更強大的 ARM 計算平台]]></title>
-            <link>https://hk.x-cmd.com/blog/251109/</link>
-            <guid isPermaLink="false">https://hk.x-cmd.com/blog/251109/</guid>
-            <pubDate>Sun, 09 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[openSUSE Tumbleweed 正式支持 Raspberry Pi 5。通過 SUSE 硬件賦能團隊的努力，結合 U-Boot 和 Linux 內核的更新，用户現在可以在 Raspberry Pi 5 上運行 openSU…（2025-11-09 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>openSUSE Tumbleweed 正式支持 Raspberry Pi 5。通過 SUSE 硬件賦能團隊的努力，結合 U-Boot 和 Linux 內核的更新，用户現在可以在 Raspberry Pi 5 上運行 openSUSE Tumbleweed，體驗包括以太網、Wi-Fi、藍牙、USB 和 HDMI 在內的多項功能。文章詳細介紹了 RPi 5 在硬件架構上的變化（特別是 RP1 芯片的引入）以及為此進行的軟件適配工作，並提供了安裝指南和未來展望。</p><p><a href="https://hk.x-cmd.com/blog/251109/">閱讀原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
