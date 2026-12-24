@@ -173,6 +173,7 @@ x install <軟件名>
 - [huggingface](/huggingface): Huggingface Hub 的官方 Python 客户端
 - [hummingbot](/hummingbot): 為中心和去中心化加密貨幣交易所構建並部署自動化交易機器人
 - [hyperframes](/hyperframes): 通過 CLI 與對智能體友好的框架，從 HTML、CSS、JavaScript 動畫渲染確定性 MP4 視頻
+- [inferssd](/inferssd): InferSSD 基於 llama.cpp，通過從 SSD 流式加載 MoE 專家來運行超出內存或顯存的大模型，提供終端對話、網頁界面與 OpenAI 兼容 API
 - [insforge](/insforge): 對智能體友好的後端平台，讓 AI 直接配置資料庫、認證、存儲與 Serverless 函數
 - [inspector](/inspector): MCP 服務器可視化測試工具
 - [jcode](/jcode): 最省內存且最智能的 AI 編碼代理終端，支持 Claude、OpenAI、Gemini、Copilot、Azure、MCP、TUI 等
@@ -380,6 +381,7 @@ x install <軟件名>
 - [lunacy](/lunacy): 免費的設計軟件，通過人工智能工具和內置圖形讓您順順利利。
 - [onedrive-cli](/onedrive-cli): OneDrive 的跨平台命令列界面(個人)
 - [qtcreator](/qtcreator): Qt Creator 是一個跨平台的集成開發環境（IDE），供應用程序開發人員為多個桌面、嵌入式和移動設備平台創建應用程序
+- [rscode](/rscode): RSCode 是用 Rust 與 GPUI 重寫的 Visual Studio Code 原生代碼編輯器，可直接沿用 VS Code 的設置、快捷鍵與擴展
 - [seelen-ui](/seelen-ui): SeelenUI 是一個專注於自定義和生產力的工具，旨在增強您的 Windows 桌面體驗
 - [sunlogin-cli](/sunlogin-cli): 貝鋭向日葵遠程控制軟件，支持移動設備、Windows、Mac、Linux 等系統遠程控制。
 - [telegram-cli](/telegram-cli): Telegram 的命令列界面
@@ -816,6 +818,7 @@ x install <軟件名>
 - [typst](/typst): Typst 的 CLI(Typst 是一種新的基於標記的排版系統，其設計與 LaTeX 一樣強大，同時更易於學習和使用)
 - [ugrep](/ugrep): ugrep 是更友好、更快、更強的 grep 替代品，支持 TUI、Google 風格布爾查詢、模糊搜索、十六進制轉儲，以及在歸檔/壓縮/PDF/文檔內搜索。
 - [unidecode](/unidecode): 用 ASCII 轉譯 Unicode 文本
+- [weavon](/weavon): weavon 是用 Rust 寫的單文件文檔轉換器，可作為 Pandoc 3.14 的直接替代：56 種輸入、83 種輸出格式，內置免 TeX 的 PDF 引擎、Lua 5.4 過濾器、citeproc 與 RAG 切分
 - [xlsxsql](/xlsxsql): 一個 CLI 工具，可以對包括 xlsx 文件在內的各種文件執行 SQL 查詢，並將結果輸出到各種文件
 
 ### 資料庫通用工具
@@ -875,7 +878,7 @@ x install <軟件名>
 ### MySQL 資料庫
 
 - [mycli](/mycli): MySQL、MariaDB 和 Percona 的命令列界面，具有自動完成和語法功能突出顯示
-- [mysql-workbench](/mysql-workbench): Workbench 是一個可視化的資料庫建模、管理和排隊工具
+- [mysql-workbench](/mysql-workbench): Workbench 是一個可視化的資料庫建模、管理和查詢工具
 - [mysql](/mysql): 開源關係資料庫管理系統
 
 ### PostgreSQL 資料庫
@@ -964,6 +967,7 @@ x install <軟件名>
 - [sops](/sops): 加密文件編輯器
 - [sphinx](/sphinx): Sphinx 可以輕鬆創建智能且美觀的文檔。
 - [taws](/taws): 基於終端的 AWS 資源查看與管理工具
+- [teamtype](/teamtype): Teamtype 是一個點對點協同編輯工具，讓多人用各自的編輯器實時協作編輯本地文件
 - [textual-paint](/textual-paint): 在終端裏復刻 MS Paint 的字符藝術編輯器，基於 Textual 框架
 - [tuios](/tuios): 終端 UI 操作系統(終端複用器)
 - [vim](/vim): Vim 是舊的 UNIX 編輯器 Vi 的一個大大改進的版本
@@ -1880,7 +1884,7 @@ x install <軟件名>
 - [arkade](/arkade): arkade 是開發人員如何安裝他們喜歡的 CLI 工具和 Kubernetes 應用的最新版本
 - [asdf](/asdf): asdf 是一個 CLI 工具，可以在每個項目的基礎上管理多個語言運行時版本
 - [aura](/aura): Aura 是 Arch Linux 的軟件包管理器
-- [aurman](/aurman): AUR Helper
+- [aurman](/aurman): AUR 幫助程序
 - [aurutils](/aurutils): AUR 的輔助工具
 - [brew](/brew): MacOS (或 Linux)缺少的包管理器
 - [cargo](/cargo): Cargo 是 Rust 包管理器
@@ -2155,7 +2159,7 @@ x install <軟件名>
 - [assh](/assh): assh 是一個智能工具，旨在緊密包裹您的 SSH 和增強它，就像一個超級英雄服裝，有各種小工具安裝
 - [lssh](/lssh): 原生終端的遠程訪問套件，覆蓋 SSH、雲資產清單、並行命令、mux 工作區、文件傳輸與監控
 - [mosh](/mosh): Mosh 是一種替代交互式 SSH 終端的工具。它在 Wi-Fi、蜂窩網絡和長距離連接上更加穩定和靈敏。
-- [openssh-client](/openssh-client): openssh-server 是 OpenSSH 連接工具的客户端
+- [openssh-client](/openssh-client): openssh-client 是 OpenSSH 連接工具的客户端
 - [openssh-server](/openssh-server): openssh-server 是 OpenSSH 連接工具的服務端
 - [openssh](/openssh): OpenSSH 是使用 SSH 協議進行遠程登錄的連接工具
 - [putty](/putty): PuTTY 是一個針對 Windows 和 Unix 平台的免費 SSH 和 Telnet 實現，還有一個 xterm 虛擬終端
@@ -2271,10 +2275,11 @@ x install <軟件名>
 - [terrascope](/terrascope): 終端裏的交互式世界地圖，用 Braille 字符渲染國界、城市名、實時航班、天氣、雷達與地震圖層
 - [tiki](/tiki): 基於 Markdown 的終端無固定形態工作流構建器
 - [tmux](/tmux): tmux 是一個終端多路複用器。
-- [tmuxp](/tmuxp): ession manager for tmux, which allows users to save and load tmux sessions through simple configuration files
+- [tmuxp](/tmuxp): tmux 的 Session Manager，允許用户通過簡單的配置文件保存和加載 tmux 會話
 - [tortuise](/tortuise): 在終端中查看高斯濺射點雲
 - [try-rs](/try-rs): 基於 Rust 的極速臨時實驗工作區管理器
 - [trzsz-go](/trzsz-go): trzsz-go 使所有支持本地 shell 的終端都支持 trzsz ( trz / tsz )，類似於 ( rz / sz )，並且兼容 tmux
+- [ttymap](/ttymap): ttymap 把世界裝進終端：用 Braille 點陣渲染 OpenStreetMap，可傾斜成 3D、駕駛飛機漫遊，還能用 Lua 腳本化一切
 - [ttyplot](/ttyplot): 一個用於終端/控制台的實時繪圖工具，數據來源於標準輸入 (stdin)
 - [tuime](/tuime): 使用 Rust 編寫的簡單終端時鐘。
 - [typtea](/typtea): 極簡終端打字測試工具
@@ -2393,6 +2398,7 @@ x install <軟件名>
 - [lazyworktree](/lazyworktree): 終端下便捷的 Git worktree 管理 CLI 和 TUI
 - [lefthook](/lefthook): 快速而強大的 Git hooks 管理器適用於任何類型的項目
 - [mani](/mani): mani 是一個 CLI 工具，用於管理多個倉庫，方便用户在微服務、多項目系統、多個庫或任何倉庫集合中進行集中式拉取和跨倉庫命令執行。
+- [meta](/meta): meta 讓多倉庫架構像 monorepo 一樣工作：一份 .meta.yaml 聲明各倉庫，一次克隆全部，跨倉庫執行命令、查詢狀態與依賴圖
 - [onefetch](/onefetch): 命令列 Git 信息工具
 - [pre-commit](/pre-commit): 用於管理和維護多語言預提交掛鈎的框架
 - [prs](/prs): prs 讓你可以通過終端隨時瞭解 pull requests 的最新動態

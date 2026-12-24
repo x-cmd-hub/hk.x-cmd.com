@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://hk.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令列工具、開發技巧與技術洞察。</description>
-        <lastBuildDate>Wed, 23 Dec 2026 09:23:54 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 04:39:41 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,16 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © 李均豪(Li Junhao)</copyright>
         <atom:link href="https://hk.x-cmd.com/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Linux 棄坑舊版留兩千漏洞，新版瘋漲 4160 萬行：要失控了？]]></title>
+            <link>https://hk.x-cmd.com/blog/261223-linux-kernel-bloat/</link>
+            <guid isPermaLink="false">https://hk.x-cmd.com/blog/261223-linux-kernel-bloat/</guid>
+            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[舊版停更，新版還在漲：12 月 1 日 Linux 5.10 與 5.15 結束上游維護，分別留下 2,366 和 2,264 個未修復 CVE；12 月 20 日發佈的 7.4，代碼規模已逼近 4,160 萬行；7.4 這一輪進…（2026-12-23 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>舊版停更，新版還在漲</strong>：12 月 1 日 Linux 5.10 與 5.15 結束上游維護，分別留下 2,366 和 2,264 個未修復 CVE；12 月 20 日發佈的 7.4，代碼規模已逼近 <strong>4,160 萬行</strong>。</li><li><strong>7.4 這一輪進了 23,816 次提交</strong>：參與者接近 3,500 人，其中超過 1,000 人是第一次參與內核開發。</li><li><strong>審閲和實測沒跟上</strong>：帶 <code>Reviewed-by</code> 標記的提交比例一度跌到 48%，7.3 週期的 <code>Tested-by</code> 只有 7.5%；查不到所屬公司的提交佔到 20.5%。</li><li><strong>舊設備還鎖在舊內核上</strong>：服務器、NAS、工控、嵌入式設備往往固定在某個版本，發行版會繼續回移安全補丁——6.1、6.6 維護到 2027 年 12 月，6.12、6.18 到 2028 年 12 月，7.3 到 2028 年 10 月。</li><li><strong>停止維護意味着新修復不再自動進來</strong>：上游停更後，5.10 與 5.15 不會再自動獲得新補丁，後續得看發行版和廠商是否繼續跟進。</li></ul><p><a href="https://hk.x-cmd.com/blog/261223-linux-kernel-bloat/">閱讀原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[9,100 個惡意 Skill 屠榜！一裝就偷賬號密碼，安全工具幾乎全瞎]]></title>
             <link>https://hk.x-cmd.com/blog/261222-agent-skill-supply-chain/</link>
@@ -2999,16 +3009,6 @@
             <pubDate>Sun, 09 Nov 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[openSUSE Tumbleweed 正式支持 Raspberry Pi 5。通過 SUSE 硬件賦能團隊的努力，結合 U-Boot 和 Linux 內核的更新，用户現在可以在 Raspberry Pi 5 上運行 openSU…（2025-11-09 · X-CMD Blog）]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>openSUSE Tumbleweed 正式支持 Raspberry Pi 5。通過 SUSE 硬件賦能團隊的努力，結合 U-Boot 和 Linux 內核的更新，用户現在可以在 Raspberry Pi 5 上運行 openSUSE Tumbleweed，體驗包括以太網、Wi-Fi、藍牙、USB 和 HDMI 在內的多項功能。文章詳細介紹了 RPi 5 在硬件架構上的變化（特別是 RP1 芯片的引入）以及為此進行的軟件適配工作，並提供了安裝指南和未來展望。</p><p><a href="https://hk.x-cmd.com/blog/251109/">閱讀原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[SQLite 3.51.0 發佈，JSON 功能增強，性能與穩定性再升級！]]></title>
-            <link>https://hk.x-cmd.com/blog/251108/</link>
-            <guid isPermaLink="false">https://hk.x-cmd.com/blog/251108/</guid>
-            <pubDate>Sat, 08 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[SQLite 發佈了 3.51.0 版本，帶來了多項重要更新。新版本新增了三個宏來提供源碼版本信息，增強了 JSON 功能，並將 carray 和 percentile 擴展集成到主代碼庫中。此外，TCL 接口得到改進，CLI 工…（2025-11-08 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>SQLite 發佈了 3.51.0 版本，帶來了多項重要更新。新版本新增了三個宏來提供源碼版本信息，增強了 JSON 功能，並將 <code>carray</code> 和 <code>percentile</code> 擴展集成到主代碼庫中。此外，TCL 接口得到改進，CLI 工具增強了精度和格式化能力，性能方面也有所提升，包括更快的讀事務提交和對標量子查詢的優化。新版本還引入了 <code>PRAGMA wal_checkpoint=NOOP;</code> 命令，並增加了新的 API 和對 JavaScript/WASM 的 64 位支持。</p><p><a href="https://hk.x-cmd.com/blog/251108/">閱讀原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
