@@ -8,8 +8,8 @@ url: /start/windows.md
 
 ## 安裝 x-cmd
 
-::::ol
-:::li 方法一: 使用 shell 腳本安裝（適合命令列用户）
+:::::ol
+::::li 方法一: 使用 shell 腳本安裝（適合命令列用户）
 適用於 WSL, Git-Bash（Git-For-Windows）, Cygwin, MinGw 環境，安裝方式與 [Linux 上的安裝方式](/start/linux.md)相同：
 
 ::: code-group
@@ -28,9 +28,9 @@ eval "$(wget -O- https://get.x-cmd.com)"
 - `x-cmd` 可在 `WSL1` 運行，但 `WSL1` 開發已停滯, 且 PKG 體系未針對 `WSL1` 適配。推薦在 `WSL2` 上使用
 - `x-cmd` 針對 `Git-Bash` 進行了性能優化，但由於其機制，與 `WSL2` 相比仍存在一定的性能差異
 :::
-:::
+::::
 
-:::li 方法二: 使用 `x-cmd.bat` 腳本安裝（適合命令列新手）
+::::li 方法二: 使用 `x-cmd.bat` 腳本安裝（適合命令列新手）
 [`x-cmd.bat`](https://get.x-cmd.com/x-cmd.bat) 是專為 Windows 用户準備的批處理腳本，無需管理員權限：
 
 1. [下載 `x-cmd.bat`](https://get.x-cmd.com/x-cmd.bat)
@@ -46,9 +46,9 @@ eval "$(wget -O- https://get.x-cmd.com)"
 - 從 x-cmd 官網（HTTPS）下載的 `x-cmd.bat` 代碼開源並託管於 [GitHub](https://github.com/x-cmd/get/blob/main/x-cmd.bat)
 - 我們正在尋求通過 Windows Screen 認證，目前需要手動允許繞過攔截
 :::
-:::
+::::
 
-:::li 方法三: 使用 Powershell 腳本安裝（適合 Powershell 用户）
+::::li 方法三: 使用 Powershell 腳本安裝（適合 Powershell 用户）
 ```powershell
 [System.Text.Encoding]::GetEncoding("utf-8").GetString($(Invoke-WebRequest -Uri "https://get.x-cmd.com/x-cmd.ps1").RawContentStream.ToArray()) | Invoke-Expression
 ```
@@ -61,8 +61,8 @@ eval "$(wget -O- https://get.x-cmd.com)"
 - 修改策略以允許運行腳本: [`Set-ExecutionPolicy RemoteSigned -Scope CurrentUser`](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy)
 - 參考：[PowerShell 執行策略](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-7.4)、[Set-ExecutionPolicy 文檔](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy)
 :::
-:::
 ::::
+:::::
 
 ## 常見的安裝問題
 

@@ -21553,7 +21553,6 @@ x env try jq
 | 主題管理 | [`x theme`](/mod/theme.md)、[`x starship`](/mod/starship.md)、[`x ohmyposh`](/mod/ohmyposh.md) |
 | 包管理 | [`x pixi`](/mod/pixi.md)（[`x pixi use <pkg>`](/mod/pixi.md)）、[`x asdf`](/mod/asdf.md)（[`x asdf use <pkg>`](/mod/asdf.md)）、[`x cosmo`](/mod/cosmo.md)（[`x cosmo use <pkg>`](/mod/cosmo.md)） |
 :::
-:::
 
 :::li 為何不用 install/setup？
 刻意避開 `install`、`setup` 甚至 `global` 這類術語。這些術語已被廣泛使用，但不同命令對此有不同解釋，導致大量偏差。
@@ -21571,7 +21570,7 @@ x-cmd 在技術文檔中儘量（儘管很難）避免使用"安裝"概念，而
 
 該子命令統一返回標準幫助文檔，通常附帶 tldr 示例及參數説明。每項參數説明通常只佔一行；若出現第二行，則為補充信息，第二行及以後內容設置為灰色。
 :::
-:::
+::::
 
 :::details 幫助文檔的目標用户 {open}
 幫助文檔不會為人類用户和初學者提供過多説明：
@@ -21646,7 +21645,6 @@ x-cmd 在「建立環境」與「還原環境」這一對語義場景中，統�
 x agent setup
 x agent tdown
 ```
-
 
 ---
 url: /start/design-faq.md
@@ -22698,8 +22696,8 @@ X-CMD 是一款小巧而強大的 **命令列工具集**：
 
 ## 三步快速上手
 
-::::ol
-:::li 第一步 · 安裝 X-CMD
+:::::ol
+::::li 第一步 · 安裝 X-CMD
 
 在終端運行以下命令：
 
@@ -22718,9 +22716,9 @@ eval "$(curl https://get.x-cmd.com)"
 :::
 
 👉 更多安裝方式請看 [安裝指南](/start/.md)、[x-install 入門指南](/install/get-started.md)
-:::
+::::
 
-:::li 第二步 · 自動補全
+::::li 第二步 · 自動補全
 
 X-CMD 默認自帶自動補全功能：
 - 按 <kbd>Tab</kbd> 即可補全命令和選項
@@ -22732,9 +22730,9 @@ X-CMD 默認自帶自動補全功能：
 ```sh
 x advise man update
 ```
-:::
+::::
 
-:::li 第三步 · 玩轉命令列
+::::li 第三步 · 玩轉命令列
 
 **🎨 美化終端** 試試 130+ 個提示符主題：
 
@@ -22763,8 +22761,8 @@ x chat --init
 # 向大語言模型發送請求
 @ "如何在 Docker 中設置持久化 MySQL？"
 ```
-:::
 ::::
+:::::
 
 ## 更新與卸載
 
@@ -24857,7 +24855,7 @@ x-cmd 兼容可在終端內直接預覽圖片的工具（例如 [yazi](/pkg/yazi
 
 目前並非所有終端都支持 Sixel，建議使用支持圖像顯示的終端以啓用此類高級功能。
 :::
-:::
+::::
 
 ## 第三方終端
 
@@ -25214,8 +25212,8 @@ url: /start/windows.md
 
 ## 安裝 x-cmd
 
-::::ol
-:::li 方法一: 使用 shell 腳本安裝（適合命令列用户）
+:::::ol
+::::li 方法一: 使用 shell 腳本安裝（適合命令列用户）
 適用於 WSL, Git-Bash（Git-For-Windows）, Cygwin, MinGw 環境，安裝方式與 [Linux 上的安裝方式](/start/linux.md)相同：
 
 ::: code-group
@@ -25234,9 +25232,9 @@ eval "$(wget -O- https://get.x-cmd.com)"
 - `x-cmd` 可在 `WSL1` 運行，但 `WSL1` 開發已停滯, 且 PKG 體系未針對 `WSL1` 適配。推薦在 `WSL2` 上使用
 - `x-cmd` 針對 `Git-Bash` 進行了性能優化，但由於其機制，與 `WSL2` 相比仍存在一定的性能差異
 :::
-:::
+::::
 
-:::li 方法二: 使用 `x-cmd.bat` 腳本安裝（適合命令列新手）
+::::li 方法二: 使用 `x-cmd.bat` 腳本安裝（適合命令列新手）
 [`x-cmd.bat`](https://get.x-cmd.com/x-cmd.bat) 是專為 Windows 用户準備的批處理腳本，無需管理員權限：
 
 1. [下載 `x-cmd.bat`](https://get.x-cmd.com/x-cmd.bat)
@@ -25252,9 +25250,9 @@ eval "$(wget -O- https://get.x-cmd.com)"
 - 從 x-cmd 官網（HTTPS）下載的 `x-cmd.bat` 代碼開源並託管於 [GitHub](https://github.com/x-cmd/get/blob/main/x-cmd.bat)
 - 我們正在尋求通過 Windows Screen 認證，目前需要手動允許繞過攔截
 :::
-:::
+::::
 
-:::li 方法三: 使用 Powershell 腳本安裝（適合 Powershell 用户）
+::::li 方法三: 使用 Powershell 腳本安裝（適合 Powershell 用户）
 ```powershell
 [System.Text.Encoding]::GetEncoding("utf-8").GetString($(Invoke-WebRequest -Uri "https://get.x-cmd.com/x-cmd.ps1").RawContentStream.ToArray()) | Invoke-Expression
 ```
@@ -25267,8 +25265,8 @@ eval "$(wget -O- https://get.x-cmd.com)"
 - 修改策略以允許運行腳本: [`Set-ExecutionPolicy RemoteSigned -Scope CurrentUser`](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy)
 - 參考：[PowerShell 執行策略](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-7.4)、[Set-ExecutionPolicy 文檔](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy)
 :::
-:::
 ::::
+:::::
 
 ## 常見的安裝問題
 
@@ -30162,13 +30160,12 @@ url: /mod/btop/cookbook-1.md
 只需運行以下命令即可啓動 `btop`：
 
 ::::ul
-::: li 啓動 `x btop`
+:::li 啓動 `x btop`
 
 ```bash
 x btop
 ```
 :::
-
 ::::
 
 這將啓動 `btop` 並顯示實時系統資源使用情況。  你可以通過鼠標或鍵盤與 `btop` 交互，查看更詳細的信息。
@@ -30179,13 +30176,12 @@ x btop
 你可以使用 `--` 參數直接傳遞參數給 `btop` 命令：
 
 ::::ul
-::: li 通過 `--` 傳遞 `btop` 參數
+:::li 通過 `--` 傳遞 `btop` 參數
 
 ```bash
 x btop -- -h  # 等同於運行 btop -h，查看幫助信息
 ```
 :::
-
 ::::
 
 這允許你使用 `btop` 的所有功能和選項。
@@ -30197,10 +30193,10 @@ x btop -- -h  # 等同於運行 btop -h，查看幫助信息
 
 ::::ul
 :::li **自定義配置:**  允許用户自定義 `btop` 的顯示方式和參數。
+:::
 :::li **數據導出:**  將 `btop` 的監控數據導出到文件。
+:::
 ::::
-
-
 
 ##  與其他工具的集成
 
@@ -32189,8 +32185,10 @@ url: /mod/cb/cookbook-1.md
 ## Codeberg 一些問題
 
 ::::ul
-:::li偶爾無法訪問
-:::li缺乏 Discussion
+:::li 偶爾無法訪問
+:::
+:::li 缺乏 Discussion
+:::
 ::::
 
 ::: tip
@@ -32202,10 +32200,12 @@ Codeberg 的 Action 不是默認開啓, 但用户可能通過請求開啓.
 
 ::::ul
 :::li codeberg 就是基於 forgejo 結構的運營網站, x-cmd 早就提供供 forgejo 和 gitea 的 CLI
+:::
 :::li 因此, 我們在 fjo 模組上, 封裝了一個面向 codeberg 的模組 -- [cb 模組](/mod/cb.md)
+:::
 :::li 一方面在 概念 設計上與 github 類似, 因此 x-cmd 的 cb 模組與 gh 模組也保持了一定的類似性, 用户可以輕鬆遷移
+:::
 ::::
-
 
 ---
 url: /mod/cb/cookbook-2.md
@@ -34952,8 +34952,11 @@ x ccal
 
 ::::ul
 :::li **翻頁導航**: 使用快捷鍵 `Ctrl-p` 可以跳轉到上個月，`Ctrl-n` 跳轉到下個月。
+:::
 :::li **模糊搜索**: 輸入公曆日期（如 `2023-10-01`）、節日名（如 `中秋節`、`清明`）、甚至模糊關鍵詞，`fzf` 都能快速定位，極大提高查找效率。
+:::
 :::li **視圖切換**: 除了默認的日視圖，x-cmd 還提供了**月視圖**和**年視圖**，你可以使用 TAB 和 ENTER 在不同視圖之間切換。
+:::
 ::::
 
 ### 月度節氣與假期速覽 (月視圖)
@@ -36061,7 +36064,9 @@ c ,src           # 等同於 `x cd ,src` 命令
 
 ::::ul
 :::li `c ..` - 跳轉當上一層級目錄
+:::
 :::li `c -` - 切回上一次所在的目錄
+:::
 ::::
 
 ---
@@ -38926,12 +38931,15 @@ url: /mod/claw/cookbook-10.md
 ::::ul
 :::li 異常自動檢測
 在服務器上跑一個後台腳本，x claw 持續監控 CPU、內存、磁盤、API 響應時間——一旦有異常立刻觸發告警
+:::
 
 :::li 智能日誌分析
 發現異常後，x claw 抓取前後相關的日誌片段，調用大語言模型做根因分析——判斷是 OOM、流量激增還是死循環
+:::
 
 :::li 飛書富卡片通知
 x claw 把分析結果整理成結構化卡片：受影響的服務、時間戳、核心錯誤信息、x claw 的結論、建議動作——一覽無餘
+:::
 
 :::li 手機遠程控制
 告警觸發時，不用打開電腦——在飛書羣裏回一句指令，或點一下卡片按鈕，就能觸發服務器端腳本執行重啓等操作
@@ -39203,9 +39211,11 @@ url: /mod/claw/cookbook-6.md
 - **信息抓取 Skill**：從 X、Reddit、GitHub 等平台抓取最新熱點
 - **選題篩選 Skill**：生成 TOP10 值得關注的選題，每個選題包含"事件描述 + 核心角度 + 推薦標題"
 - **質量審核 Skill**：使用固定的方法論對選題進行審核把關，剔除角度不夠新穎、話題過於陳舊、或讀者可能不感興趣的選項
+:::
 
 :::li 文章生成機器人
 第二個 AI 扮演"編輯"角色，根據選題清單和設定的寫作風格，生成完整的文章初稿
+:::
 
 :::li 發佈機器人
 第三個 AI 使用 Agent Browser 自動登錄公眾號平台，發佈生成的文章，保存到草稿中
@@ -39233,9 +39243,11 @@ url: /mod/claw/cookbook-7.md
 ::::ul
 :::li 評論和私信篩選
 AI 使用 Agent Browser 自動讀取各平台的評論和私信，按預設規則分類
+:::
 
 :::li 視頻數據分析
 定期導出各平台視頻數據（播放量、點贊、評論、轉發），讓 AI 讀取並分析：哪些視頻表現好、為什麼好、用户反饋集中在哪些點
+:::
 
 :::li 自動回覆生成
 對於常見問題，AI 生成回覆草稿，確認後一鍵發送，保持高回覆率
@@ -39275,12 +39287,15 @@ AI 時代，信息量暴漲，但人腦容量有限，總是會忘。微信有�
 ::::ul
 :::li 內容降維截流
 在微信看到好文章，直接轉發給羣裏的 x claw 機器人，它會自動總結內容要點；刷到有用的 B 站視頻，也能丟給 AI 提取核心觀點
+:::
 
 :::li 智能自動歸檔
 AI 自動把內容分門別類，存到飛書雲文檔的對應目錄下，隨時查看或分享給朋友同事
+:::
 
 :::li 碎片信息整理
 聊天框裏隨手發一段想法或知識片段，AI 會自動識別意圖，整理成新文檔，或追加到已有的相關文檔裏
+:::
 
 :::li 記憶庫檢索
 需要什麼知識時，直接問 AI，AI 能調取歷史文檔內容作答——這是一個越用越懂你的知識庫
@@ -39317,12 +39332,15 @@ url: /mod/claw/cookbook-9.md
 ::::ul
 :::li 數據採集
 通過定時任務，每天早盤前自動從 X、Reddit、雪球等平台抓取金融熱點
+:::
 
 :::li AI 分析
 讓 AI 篩選出與我的持倉（新能源、半導體、消費）相關的新聞，過濾掉無關噪聲
+:::
 
 :::li 投資建議生成
 AI 結合情緒面與技術面形態，給出分級建議："值得重點關注 / 可觀望 / 暫不理會"
+:::
 
 :::li 飛書存檔
 最終結果自動寫入飛書多維表格，包含股票名稱、事件描述、情緒評分、建議操作等字段
@@ -44067,8 +44085,11 @@ Cosmopolitan 最主要解決的問題有以下幾點：
 
 ::::ul
 :::li **統一分發**：開發者只需構建一份二進制文件，就能在多個操作系統上直接運行，減少維護多平台構建系統的成本。
+:::
 :::li **零依賴**：無需虛擬機或解釋器，生成的是原生二進制文件，更輕量、更高效。
+:::
 :::li **性能保障**：相較於其他 libc 實現，Cosmopolitan 在字符串處理等基礎庫中採用了向量化優化，常見 CLI 工具甚至能獲得更高性能。
+:::
 ::::
 
 ## 運行 Cosmopolitan 應用程序
@@ -44106,6 +44127,7 @@ x cosmo -i lua ~/tools
 ```
 
 這樣用户可以在 `~/tools` 下找到 Lua 的可執行文件。
+:::
 
 :::li 在 PATH 中選擇安裝目錄並放置 `make`：
 
@@ -44114,6 +44136,7 @@ x cosmo -i make
 ```
 
 工具會以交互方式列出 PATH 中的所有目錄，用户選擇一個目錄後，程序會自動安裝 `make`，實現即開即用。
+:::
 ::::
 
 這種方式特別適合團隊環境，開發者可以快速在自己的開發機或容器環境中佈署一批常用工具。
@@ -44129,12 +44152,14 @@ x cosmo -i make
 ```bash
 x cosmo --use lua
 ```
+:::
 
 :::li 取消在全局環境中使用：
 
 ```bash
 x cosmo --unuse lua
 ```
+:::
 ::::
 
 這樣，用户無需手動修改 PATH，就能方便地在系統範圍內啓用或停用某個應用。
@@ -44148,24 +44173,28 @@ x cosmo --unuse lua
 ```bash
 x cosmo --which lua
 ```
+:::
 
 :::li 以交互方式查看所有可用的應用程序：
 
 ```bash
 x cosmo --ls
 ```
+:::
 
 :::li 列出全部支持的 Cosmo 應用：
 
 ```bash
 x cosmo --ll
 ```
+:::
 
 :::li 查看 Cosmopolitan 作者信息：
 
 ```bash
 x cosmo --author
 ```
+:::
 ::::
 
 這些功能讓 `x cosmo` 既能作為工具運行器，也能作為"Cosmo 應用索引器"，幫助用户快速定位與瞭解應用。
@@ -44175,11 +44204,14 @@ x cosmo --author
 
 ::::ul
 :::li **快速體驗跨平台應用**：新用户只需 `x cosmo <bin>`，即可體驗一個零依賴的跨平台程序。
+:::
 :::li **團隊開發環境**：團隊可用 `x cosmo -i` 批量安裝工具（如 `make`、`vim`、`lua`），避免因操作系統差異導致環境不一致。
+:::
 :::li **臨時使用工具**：對於偶爾需要的程序，可以 `x cosmo --use` 開啓全局，再 `x cosmo --unuse` 關閉，避免環境污染。
+:::
 :::li **容器和 CI/CD 環境**：在構建容器鏡像或 CI/CD 流水線時，直接通過 `x cosmo` 安裝二進制，減少依賴層，提升鏡像輕量性。
+:::
 ::::
-
 
 ## 典型應用場景
 
@@ -44191,7 +44223,6 @@ x cosmo --author
 
 3. **運維與應急響應**
    運維人員可以通過 `x cosmo` 快速在不同平台安裝必要工具（如 `curl`、`vim`），無需處理複雜的依賴問題，適合應急場景。
-
 
 ---
 url: /mod/cosmo/unuse.md
@@ -48711,7 +48742,9 @@ x dnf
 
 ::::ul
 :::li **實時搜索**: 輸入字符即可實時過濾軟件包列表。
+:::
 :::li **預覽信息**: 選中一個軟件包時，右側窗口會顯示 `dnf info` 的輸出，讓你快速瞭解包的詳情。
+:::
 :::li **選擇操作**: 按下回車鍵選中軟件包後，會彈出菜單讓你選擇下一步操作：
    - **Install**: 安裝選定的軟件包。
    - **Reinstall**: 重新安裝選定的軟件包。
@@ -48719,6 +48752,7 @@ x dnf
    - **Browse repo**: 在瀏覽器中打開該軟件包在 Fedora Packages 網站上的頁面。
    - **dnf --help**: 查看原生 dnf 的幫助。
    - **EXIT**: 退出。
+:::
 ::::
 
 這個交互式界面極大地簡化了查找和安裝新軟件的過程，尤其是在你不確定確切包名的時候。
@@ -48760,9 +48794,13 @@ x dnf mirror set ali
 
 ::::ol
 :::li **備份**: 備份當前的 `/etc/yum.repos.d/fedora.repo` 和 `/etc/yum.repos.d/fedora-updates.repo` 文件（以防你需要恢復）。
+:::
 :::li **修改配置**: 修改倉庫配置文件，註釋掉 `metalink` 行，啓用並修改 `baseurl` 指向阿里雲鏡像對應的地址。
+:::
 :::li **權限處理**: 如果當前用户沒有直接修改配置文件的權限，`x dnf` 會提示並使用 `sudo` 來執行修改操作。
+:::
 :::li **刷新緩存**: 自動執行 `dnf clean all` 和 `dnf makecache --refresh` 來清除舊緩存並應用新的鏡像源。
+:::
 ::::
 
 ::: warning
@@ -48774,7 +48812,6 @@ x dnf mirror set ali
 ## 總結
 
 `x dnf` 是原生 `dnf` 的一個強大助手，它通過提供交互式的軟件包瀏覽器和極其簡化的鏡像源管理功能，顯著提升了在 Fedora/CentOS 系統上進行包管理的效率和便捷性。無論是快速查找安裝軟件，還是優化下載速度，`x dnf` 都能為你節省大量時間和精力。現在就試試 `x dnf`，體驗更流暢的包管理吧！
-
 
 ---
 url: /mod/dnf/fz.md
@@ -49007,11 +49044,12 @@ x dns ls
 
 該命令默認以表格顯示結果。您可以使用以下參數以不同的格式輸出結果：
 
-::::ul
-:::: li `--json`: 以 JSON 格式輸出結果。
-:::: li `--yml`: 以 YAML 格式輸出結果。
-:::: li `--csv`: 以 CSV 格式輸出結果。
+:::::ul
+::::li `--json`: 以 JSON 格式輸出結果。
 ::::
+::::li `--yml`: 以 YAML 格式輸出結果。
+::::
+::::li `--csv`: 以 CSV 格式輸出結果。
 
 例如，要以 JSON 格式輸出結果：
 
@@ -49022,7 +49060,8 @@ x dns ls --json
 ::: tip
 使用 `--json` 參數可以方便地在腳本中處理結果。
 :::
-
+::::
+:::::
 
 ## 刷新 DNS 緩存
 
@@ -49059,7 +49098,7 @@ Current DNS Servers:
   8.8.4.4
 ```
 
-**`x dns ls:**
+**`x dns ls`:**
 
 ```
 +-----------------+-----------------+
@@ -59611,8 +59650,8 @@ x font i nerd/CascadiaCode     # 安裝 Cascadia Code Nerd Font
 `x font` 會自動檢測你的操作系統並調選下載源，安裝到對應系統的目錄，並使用 `fc-cache` 刷新字體目錄緩存
 :::
 
-:::li 列舉 Nerd Fonts (`nerd` ls`)
-如果你不確定有哪些 Nerd Fonts / `nerd 可供安裝，可以使用此命令查看支持的列表。
+:::li 列舉 Nerd Fonts (`nerd ls`)
+如果你不確定有哪些 Nerd Fonts / `nerd` 可供安裝，可以使用此命令查看支持的列表。
 ```bash
 x font nerd
 ## 或者
@@ -114283,11 +114322,12 @@ x tldr
 
 ::::ul
 :::li **系統切換**: 使用快捷鍵 `Ctrl-a` 可以快速切換顯示所有系統命令或僅顯示當前系統對應的命令，滿足不同平台的查詢需求。
+:::
 :::li **視圖切換**: 通過 `<TAB>` 或 `Ctrl-s` 快捷鍵，你可以在單行緊湊、關鍵信息和完整列表三種視圖模式間循環切換，找到最適合自己的瀏覽方式。
+:::
 :::li **實時預覽**: 右側面板會實時顯示選中命令的 tldr 內容，無需離開當前界面即可預覽具體用法，確認後再按 Enter 深入查看。
+:::
 ::::
-
-::::ul
 
 - **x tldr**
 
@@ -114297,7 +114337,6 @@ x tldr
 
   由於 tldr 數據源託管在 GitHub，國內訪問可能受限。x-cmd 團隊已將數據按語種用 xz 壓縮打包，並託管於 gitee，極大提升國內下載速度和體驗。
 
-::::
 
 ## 實戰演練：輕鬆掌握 Git 命令
 
