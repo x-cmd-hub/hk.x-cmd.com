@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://hk.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令列工具、開發技巧與技術洞察。</description>
-        <lastBuildDate>Sun, 27 Dec 2026 04:38:53 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 15:12:03 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,16 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © 李均豪(Li Junhao)</copyright>
         <atom:link href="https://hk.x-cmd.com/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Anthropic 工程師親口承認：Claude 客户端裏藏了木馬]]></title>
+            <link>https://hk.x-cmd.com/blog/261228-claude-desktop-umber-finch/</link>
+            <guid isPermaLink="false">https://hk.x-cmd.com/blog/261228-claude-desktop-umber-finch/</guid>
+            <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[登錄 30 秒後服務器解鎖加密模組：Windows 版 Claude Desktop 內置加密的 umber-finch.bin，登錄後等待 30 秒向服務器請求 device check token，拿到 grant 授權中的密…（2026-12-28 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>登錄 30 秒後服務器解鎖加密模組</strong>：Windows 版 Claude Desktop 內置加密的 <code>umber-finch.bin</code>，登錄後等待 30 秒向服務器請求 device check token，拿到 grant 授權中的密鑰才解鎖執行。</li><li><strong>可探測殺毒軟件、端口和鍵鼠計數</strong>：檢查項涉及系統語言、硬件 ID、磁盤加密狀態、已安裝殺毒軟件、本地開放端口及 5 秒內鍵鼠事件次數（只計次數，不記內容）；離線沙箱報告有 136 個字段，實測聯網會話下發 26 項檢查。</li><li><strong>官方承認測試並已關停</strong>：Claude Code 團隊工程師 Addy Osmani 稱測試用於識別賬號農場和違規轉售，沒有讀取聊天記錄；12 月 28 日又補充説自己未參與這項改動，得知當天便推動關閉。</li><li><strong>隱私政策未具體寫明這些檢查</strong>：12 月 10 日生效的隱私政策沒列出殺毒軟件狀態、開放端口和鍵鼠計數，客户端也沒有獨立關閉開關，關掉「使用統計」同樣無效。</li><li><strong>公司電腦需留意合規與告警</strong>：隨自動更新靜默進入的加密模組難過常規軟件安全審查，端口探測和殺毒軟件檢查還可能觸發企業終端安全告警。</li></ul><p><a href="https://hk.x-cmd.com/blog/261228-claude-desktop-umber-finch/">閱讀原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[Claude Code 之父又放大招：親授 12 條私藏用法，過去一年全變了]]></title>
             <link>https://hk.x-cmd.com/blog/261225-claude-code-12-workflows/</link>
@@ -2999,16 +3009,6 @@
             <pubDate>Fri, 14 Nov 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[OpenAI 發佈了 ChatGPT 的最新模型系列 GPT-5.1，包含 GPT-5.1 Instant 和 GPT-5.1 Thinking。GPT-5.1 Instant 更加“温暖”和“對話化”，並改進了指令遵循能力。GP…（2025-11-14 · X-CMD Blog）]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>OpenAI 發佈了 ChatGPT 的最新模型系列 GPT-5.1，包含 GPT-5.1 Instant 和 GPT-5.1 Thinking。GPT-5.1 Instant 更加“温暖”和“對話化”，並改進了指令遵循能力。GPT-5.1 Thinking 則在推理效率和清晰度上有所提升，能根據任務複雜度動態調整思考時間。此外，OpenAI 還增強了 ChatGPT 的個性化設置，允許用户更直觀地調整模型的語氣和風格，並支持跨對話的偏好設置。GPT-5.1 系列將逐步向所有用户開放，包括免費用户。</p><p><a href="https://hk.x-cmd.com/blog/251114/">閱讀原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Heroku 全面擁抱 .NET 10 LTS：零配置部署與現代化開發新體驗]]></title>
-            <link>https://hk.x-cmd.com/blog/251113/</link>
-            <guid isPermaLink="false">https://hk.x-cmd.com/blog/251113/</guid>
-            <pubDate>Thu, 13 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Heroku 正式宣佈支持 .NET 10 LTS 版本，開發者現在可以在 Heroku 上構建和運行 .NET 10 應用。新版本帶來了文件式應用（file-based apps）和 .slnx 解決方案文件等特性，簡化了部署流…（2025-11-13 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Heroku 正式宣佈支持 .NET 10 LTS 版本，開發者現在可以在 Heroku 上構建和運行 .NET 10 應用。新版本帶來了文件式應用（file-based apps）和 <code>.slnx</code> 解決方案文件等特性，簡化了部署流程。Heroku CI 也將自動支持 .NET 10 的測試平台。文章強調了 .NET 10 作為 LTS 版本的穩定性，並建議開發者規劃遷移，同時提供了遷移指南和資源。</p><p><a href="https://hk.x-cmd.com/blog/251113/">閱讀原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
