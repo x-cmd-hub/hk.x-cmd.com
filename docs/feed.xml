@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://hk.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令列工具、開發技巧與技術洞察。</description>
-        <lastBuildDate>Wed, 30 Dec 2026 05:49:37 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 14:10:04 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,36 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © 李均豪(Li Junhao)</copyright>
         <atom:link href="https://hk.x-cmd.com/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Anthropic 又整大活了！870 萬美元挖出 8.5 萬個漏洞]]></title>
+            <link>https://hk.x-cmd.com/blog/261230-anthropic-oss-scanner-85k-reports/</link>
+            <guid isPermaLink="false">https://hk.x-cmd.com/blog/261230-anthropic-oss-scanner-85k-reports/</guid>
+            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[870 萬美元掃了 594 個開源項目：Anthropic 的 OSS Scanner（2026 年 10 月推出）在約兩個月裏花了約 870 萬美元 API 費用，向維護者發出 85,077 份報告；截至 12 月 15 日已有…（2026-12-30 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>870 萬美元掃了 594 個開源項目</strong>：Anthropic 的 OSS Scanner（2026 年 10 月推出）在約兩個月裏花了約 870 萬美元 API 費用，向維護者發出 85,077 份報告；截至 12 月 15 日已有 21,337 份報告對應的問題修復（約 25%）。</li><li><strong>高危和嚴重共 12,253 份，佔 14%</strong>：報告分 Critical、High、Medium、Low、Other Bugs 五檔，Other Bugs 含普通代碼問題與加固建議，所以 8.5 萬份報告不能直接當成 8.5 萬個已確認漏洞。</li><li><strong>84% 附帶 Claude 檢查過的補丁</strong>：71,199 份報告帶至少一個通過二次檢查的補丁；已合併修復中 17% 原樣採用、49% 小幅修改、34% 大改或重寫。Claude 原樣補丁 85% 解決問題且無新問題，維護者自寫補丁為 62%（複雜問題可能留給人做，不能直接下全面超越的結論）。</li><li><strong>抽查質量高，但只是抽樣</strong>：外部專家抽查 100 份高危/嚴重報告，99 份符合 CVD 協調披露標準（另 1 份是真實漏洞但已公開）；186 個問題的嚴重程度評級與專家有 78% 一致。</li><li><strong>成本口徑</strong>：由 Defender Advantage Fund 支付，平均每份報告約 79 美元，單算高危/嚴重約 550 美元一份；費用包含驗證、補丁、去重、評級等十多個環節，官方承認成本尚未充分優化。</li></ul><p><a href="https://hk.x-cmd.com/blog/261230-anthropic-oss-scanner-85k-reports/">閱讀原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[緊急搶修！潛伏 26 年的 Linux 漏洞，波及全網所有主流發行版]]></title>
+            <link>https://hk.x-cmd.com/blog/261230-glibc-cve-2026-136270-lpe/</link>
+            <guid isPermaLink="false">https://hk.x-cmd.com/blog/261230-glibc-cve-2026-136270-lpe/</guid>
+            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[潛伏 26 年的 glibc 本地提權漏洞：CVE-2026-136270（CVSS 3.1 評分 7.8 High，Red Hat 評級 Important）影響 glibc 2.2 到 2.44，波及 Ubuntu、Debia…（2026-12-30 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>潛伏 26 年的 glibc 本地提權漏洞</strong>：CVE-2026-136270（CVSS 3.1 評分 7.8 High，Red Hat 評級 Important）影響 <code>glibc 2.2</code> 到 <code>2.44</code>，波及 Ubuntu、Debian、RHEL、Fedora、Amazon Linux 等主流發行版；攻擊者拿到普通賬號即可嘗試提權到 root，無需 root 密碼。</li><li><strong>本地提權，不是公網直連</strong>：攻擊者必須先通過弱口令、釣魚、Web 服務漏洞或 CI/CD 流水線失守拿到普通用户立足點。截至目前，尚無大規模在野利用或成片數據泄露的可靠證據。</li><li><strong>7 個歷史環節拼成攻擊鏈</strong>：從環境變量漏濾、UTF-7 改寫長度到 gettext 丟棄長度和 fprintf 格式串，單看都不顯眼，串起來卻能形成內存寫入。Wakefield 團隊藉助 AI Agent 約 2 小時就在 Debian 12 上完成了提權驗證。</li><li><strong>裝完補丁還要重載或重啓</strong>：運行中的進程可能仍在用內存裏的舊 glibc，更新軟件包後需重啓相關服務或整機；容器基礎鏡像和 CI/CD 環境也要重建檢查。CentOS 7 / RHEL 7 已停服，沒有常規官方補丁。</li><li><strong>運維優先做三件事</strong>：按發行版官方公告更新 glibc、確認關鍵進程已加載新庫、收緊普通賬號和 setuid 及 SSH/Web 入口；暫時升不了的老系統先做好隔離與權限收緊。</li></ul><p><a href="https://hk.x-cmd.com/blog/261230-glibc-cve-2026-136270-lpe/">閱讀原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[網速變慢、賬號被封，黑客正在盜賣你家寬帶]]></title>
+            <link>https://hk.x-cmd.com/blog/261230-residential-proxy-broadband-ip-risk/</link>
+            <guid isPermaLink="false">https://hk.x-cmd.com/blog/261230-residential-proxy-broadband-ip-risk/</guid>
+            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[家庭寬帶也是能賣錢的「身份」：住宅代理把普通家庭 IP 組織成代理池，按流量或時長出租；請求看起來像普通居民上網，比數據中心 IP 更難被風控識別；節點來源未必經過你同意：低價電視盒子預裝組件、免費軟件捆綁第三方 SDK、破解軟件…（2026-12-30 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>家庭寬帶也是能賣錢的「身份」</strong>：住宅代理把普通家庭 IP 組織成代理池，按流量或時長出租；請求看起來像普通居民上網，比數據中心 IP 更難被風控識別。</li><li><strong>節點來源未必經過你同意</strong>：低價電視盒子預裝組件、免費軟件捆綁第三方 SDK、破解軟件與受污染更新包、舊掛機軟件殘留自啓動，都可能讓寬帶在你不知情時替別人轉發流量。</li><li><strong>911 S5 的盤子有多大</strong>：美國司法部和 FBI 2024 年通報顯示，911 S5 涉及超過 1900 萬個受感染 IP、190 多個國家和地區，相關欺詐損失估算超過 59 億美元。</li><li><strong>IP 被濫用會反噬本人</strong>：如果這些出口被用來發起惡意請求，你的住宅 IP 會被風控標記，自己正常上網也可能頻繁遇到驗證碼和訪問限制。</li><li><strong>四步自查加隔離</strong>：看深夜持續上傳、查陌生自啓動與證書、用手機蜂窩網絡做對照、用訪客網絡或 VLAN 把 IoT 設備和主力電腦分開。</li></ul><p><a href="https://hk.x-cmd.com/blog/261230-residential-proxy-broadband-ip-risk/">閱讀原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[Anthropic 工程師親口承認：Claude 客户端裏藏了木馬]]></title>
             <link>https://hk.x-cmd.com/blog/261228-claude-desktop-umber-finch/</link>
@@ -2979,36 +3009,6 @@
             <pubDate>Mon, 17 Nov 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[AMD GAIA 項目發佈 v0.13.0 版本，引入了強大的 AI 編碼助手 GAIA Code Agent 和 Docker Agent，並重構了代理架構，使其可通過 API、MCP 和 CLI 等多種方式暴露，極大地增強了…（2025-11-17 · X-CMD Blog）]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>AMD GAIA 項目發佈 v0.13.0 版本，引入了強大的 AI 編碼助手 GAIA Code Agent 和 Docker Agent，並重構了代理架構，使其可通過 API、MCP 和 CLI 等多種方式暴露，極大地增強了 GAIA 的可擴展性和集成能力，為構建更智能、更自動化的開發工作流奠定了基礎。</p><p><a href="https://hk.x-cmd.com/blog/251117/">閱讀原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[TIOBE 指數 2025 年 11 月報告：C# 與 Java 的激烈角逐，誰將問鼎榜首？]]></title>
-            <link>https://hk.x-cmd.com/blog/251116/</link>
-            <guid isPermaLink="false">https://hk.x-cmd.com/blog/251116/</guid>
-            <pubDate>Sun, 16 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[TIOBE 指數 2025 年 11 月報告顯示，C# 正在快速崛起，與 Java 的差距縮小至不足 1%，可能首次超越 Java 成為 TIOBE 指數中的熱門語言。Python 增長放緩，而 C 和 C++ 排名有所波動。TI…（2025-11-16 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>TIOBE 指數 2025 年 11 月報告顯示，C# 正在快速崛起，與 Java 的差距縮小至不足 1%，可能首次超越 Java 成為 TIOBE 指數中的熱門語言。Python 增長放緩，而 C 和 C++ 排名有所波動。TIOBE 指數通過分析搜索引擎結果來衡量編程語言的流行度，旨在幫助開發者和企業做出技術決策。然而，該指數的可靠性也受到一些專家的質疑，他們認為其方法論可能存在偏差，並推薦 RedMonk 等其他更全面的流行度指標。</p><p><a href="https://hk.x-cmd.com/blog/251116/">閱讀原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[探索RHEL 10.1：離線AI助手、便捷AI加速器，以及更多創新升級]]></title>
-            <link>https://hk.x-cmd.com/blog/251115/</link>
-            <guid isPermaLink="false">https://hk.x-cmd.com/blog/251115/</guid>
-            <pubDate>Sat, 15 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Red Hat Enterprise Linux 10.1 (RHEL 10.1) 現已發佈，帶來了多項重要更新，包括：支持離線AI助手（需Red Hat Satellite訂閲），顯著提升了AI加速器驅動的可用性和兼容性（支持N…（2025-11-15 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Red Hat Enterprise Linux 10.1 (RHEL 10.1) 現已發佈，帶來了多項重要更新，包括：支持離線AI助手（需Red Hat Satellite訂閲），顯著提升了AI加速器驅動的可用性和兼容性（支持NVIDIA, AMD, Intel），引入了鏡像模式的“軟重啓”功能以減少停機時間，並提供了可復現的容器構建。此外，還更新了Go, LLVM, Rust, GCC, .NET, Valkey, Node.js等關鍵開發工具集，增強了後量子密碼學（PQC）支持，並簡化了RHEL鏡像構建流程。</p><p><a href="https://hk.x-cmd.com/blog/251115/">閱讀原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[對話新紀元：OpenAI GPT-5.1 登場，ChatGPT 變得更“懂”人類情感]]></title>
-            <link>https://hk.x-cmd.com/blog/251114/</link>
-            <guid isPermaLink="false">https://hk.x-cmd.com/blog/251114/</guid>
-            <pubDate>Fri, 14 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[OpenAI 發佈了 ChatGPT 的最新模型系列 GPT-5.1，包含 GPT-5.1 Instant 和 GPT-5.1 Thinking。GPT-5.1 Instant 更加“温暖”和“對話化”，並改進了指令遵循能力。GP…（2025-11-14 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>OpenAI 發佈了 ChatGPT 的最新模型系列 GPT-5.1，包含 GPT-5.1 Instant 和 GPT-5.1 Thinking。GPT-5.1 Instant 更加“温暖”和“對話化”，並改進了指令遵循能力。GPT-5.1 Thinking 則在推理效率和清晰度上有所提升，能根據任務複雜度動態調整思考時間。此外，OpenAI 還增強了 ChatGPT 的個性化設置，允許用户更直觀地調整模型的語氣和風格，並支持跨對話的偏好設置。GPT-5.1 系列將逐步向所有用户開放，包括免費用户。</p><p><a href="https://hk.x-cmd.com/blog/251114/">閱讀原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://hk.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
