@@ -311,6 +311,7 @@ x install <軟件名>
 - [terminal-bench](/terminal-bench): 終端環境中人工智能代理的基準測試（依賴 git 和 Docker）
 - [terminalGPT](/terminalgpt): 在終端中體驗類似 ChatGPT 的對話
 - [tgpt](/tgpt): tgpt 是一個跨平台的命令列界面（CLI）工具，允許你在終端中使用 AI 聊天機器人，無需 API 密鑰。
+- [thunderbolt](/thunderbolt): Thunderbird 推出的開源單文件終端 AI 代理（thunderbolt），可直接在終端中驅動 bash、read、write、edit、webfetch 等工具，並接入 Anthropic、OpenAI、Google、xAI 等自選模型；它是開源 AI 工作台 Thunderbolt 的命令列端
 - [tlm](/tlm): 基於 Ollama 的本地 CLI Copilot
 - [tmuxwatch](/tmuxwatch): 用於監視 tmux 會話的簡潔 TUI
 - [tokscale](/tokscale): tokscale 在終端 TUI 中統計各家 AI 編碼代理——Claude Code、Codex、Cursor、Gemini CLI、OpenCode 等數十種——的 token 用量與花費，按天給出成本報告，並可選上報全球排行榜。
@@ -375,6 +376,7 @@ x install <軟件名>
 - [flameshot](/flameshot): 功能強大但易於使用的屏幕截圖軟件
 - [immich](/immich): 高性能的照片和視頻自託管解決方案
 - [iterm2](/iterm2): iTerm2 是一個適用於 macOS 的終端模擬器，具有強大的功能。
+- [jasper](/jasper): 面向 GitHub 的靈活強大的議題閲讀器，可自由組合並實時追蹤各類 issue
 - [lunacy](/lunacy): 免費的設計軟件，通過人工智能工具和內置圖形讓您順順利利。
 - [notesmd-cli](/notesmd-cli): 無需運行 Obsidian 即可管理 Obsidian 筆記的第三方命令列工具（原名 Obsidian CLI）
 - [onedrive-cli](/onedrive-cli): 開源的第三方 OneDrive（個人版）命令列客户端，跨平台
@@ -533,6 +535,7 @@ x install <軟件名>
 
 - [ansible](/ansible): Ansible 是一個極其簡單的 IT 自動化平台，使您的應用程序和系統更易於部署和維護
 - [awsesh](/awsesh): AWS 會話與憑證管理器及 SDK
+- [cf](/cf): Cloudflare 官方的命令列工具，以 JSON 為默認輸出接口，可在終端中管理整個 Cloudflare API（Workers、D1、R2、KV、Pages 等）
 - [cloudlist](/cloudlist): Cloudlist 是一個用於從雲提供商獲取資產的多雲工具，只需很少的配置工作即可維護跨多個雲的集中資產列表
 - [cueitup](/cueitup): 簡潔有序地查看 AWS SQS 隊列中的消息
 - [gws](/gws): Google Workspace CLI——一款命令列工具，可用於管理雲端硬盤、Gmail、日曆、表格、文檔、聊天、管理後台等。它基於 Google Discovery Service 動態構建，並包含 AI 代理功能
@@ -1666,6 +1669,7 @@ x install <軟件名>
 - [q](/q): 一個小型命令列 DNS 客户端，支持 UDP、TCP、DoT、DoH、DoQ 和 ODoH
 - [qdns](/qdns): 命令列 DNS 客户端，支持 UDP、TCP、DoT、DoH、DoQ 和 ODoH
 - [quien](/quien): 更強大的 whois 與域名情報工具包
+- [rstream-go](/rstream-go): 通過出站隧道將本地服務發佈到公網或僅供私有訪問。命令列工具還提供 WebTTY 遠程終端和供編程智能體使用的 MCP 服務器。
 - [rustnet](/rustnet): 帶深度包檢測的終端按進程網絡監控，跨平台沙箱運行
 - [serviceman](/serviceman): 適用於 Mac、Linux 和 Windows 的跨平台 service management
 - [shadowsocks-rust](/shadowsocks-rust): Shadowsocks 是一個快速隧道代理，可以幫助您繞過防火牆
@@ -2481,6 +2485,7 @@ x install <軟件名>
 - [rustfs-cli](/rustfs-cli): 用 Rust 編寫的與 S3 兼容的命令列客户端
 - [rustfs](/rustfs): 用 Rust 構建的高性能分佈式對象存儲系統
 - [serve](/serve): 在本地設備或局域網上啓動靜態網站、單頁應用，甚至是單個靜態文件
+- [sumimi](/sumimi): 基於 DuckDB 的自託管網頁分析服務：單個可執行文件、單個實例目錄，磁盤佔用僅為 Umami 的 1/57.5，且兼容 Umami 的 HTTP API
 - [tomcat](/tomcat): Apache Tomcat
 - [zola](/zola): 單個二進制中的快速靜態站點生成器，所有內容都內置
 
