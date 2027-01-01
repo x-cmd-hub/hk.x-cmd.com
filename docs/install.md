@@ -312,6 +312,7 @@ x install <軟件名>
 - [terminalGPT](/terminalgpt): 在終端中體驗類似 ChatGPT 的對話
 - [tgpt](/tgpt): tgpt 是一個跨平台的命令列界面（CLI）工具，允許你在終端中使用 AI 聊天機器人，無需 API 密鑰。
 - [thunderbolt](/thunderbolt): Thunderbird 推出的開源單文件終端 AI 代理（thunderbolt），可直接在終端中驅動 bash、read、write、edit、webfetch 等工具，並接入 Anthropic、OpenAI、Google、xAI 等自選模型；它是開源 AI 工作台 Thunderbolt 的命令列端
+- [tingo](/tingo): 在本地轉寫中文會議錄音，標註説話人和時間戳，也可用大模型生成紀要（需要 Python 3.11+ 和 FFmpeg）
 - [tlm](/tlm): 基於 Ollama 的本地 CLI Copilot
 - [tmuxwatch](/tmuxwatch): 用於監視 tmux 會話的簡潔 TUI
 - [tokscale](/tokscale): tokscale 在終端 TUI 中統計各家 AI 編碼代理——Claude Code、Codex、Cursor、Gemini CLI、OpenCode 等數十種——的 token 用量與花費，按天給出成本報告，並可選上報全球排行榜。
